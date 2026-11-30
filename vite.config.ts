@@ -8,13 +8,13 @@ const base = process.env.BASE_PATH || '/'
 
 export default defineConfig({
   base,
-  define: { __APP_VERSION__: JSON.stringify('1.0.0') },
+  define: { __APP_VERSION__: JSON.stringify('1.1.0') },
   plugins: [
     react(),
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      injectRegister: 'auto',
+      injectRegister: false, // Registrierung in src/lib/sw.ts (sofortiges Update)
       includeAssets: ['favicon.svg', 'icons/*.png', 'splash/*.png'],
       manifest: {
         id: base,
@@ -40,6 +40,8 @@ export default defineConfig({
         navigateFallback: `${base}index.html`,
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         cleanupOutdatedCaches: true,
+        skipWaiting: true,
+        clientsClaim: true,
         runtimeCaching: [
           {
             // Cover-Bilder aus der iTunes-Suche (nur <img>-Anfragen; CORS-Fetches zum lokalen Speichern gehen direkt ins Netz,

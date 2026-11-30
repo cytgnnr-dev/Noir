@@ -5,8 +5,10 @@ import './index.css'
 import { loadLibrary } from './lib/library'
 import { player } from './lib/player'
 import { loadSettings } from './lib/settings'
+import { setupServiceWorker } from './lib/sw'
 
 async function boot() {
+  setupServiceWorker()
   try {
     await loadSettings()
     await loadLibrary()

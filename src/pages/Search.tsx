@@ -143,6 +143,7 @@ export function Search() {
           <div className="px-6 py-14 text-center text-mute text-sm leading-relaxed anim-fade">
             <IconSearch size={36} className="mx-auto mb-3 opacity-50" />
             Suche nach Songs und Künstlern, z. B. „PaulK Yukon“.<br />
+            <span className="block text-[11px] text-dim mb-2">NOIR v{__APP_VERSION__} · Quellen: Deezer, iTunes</span>
             Online-Ergebnisse liefern Infos, Cover und – wo verfügbar – Hörproben. Vollständig offline hörbar ist eigene,
             importierte Musik sowie Titel, deren Download der Anbieter erlaubt.
           </div>
