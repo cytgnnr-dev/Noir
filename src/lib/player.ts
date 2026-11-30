@@ -414,7 +414,7 @@ class Player {
       title: t.title,
       artist: t.artist,
       album: t.album,
-      artwork: art ? [{ src: art, sizes: '600x600', type: 'image/jpeg' }] : [{ src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' }],
+      artwork: art ? [{ src: art, sizes: '600x600', type: 'image/jpeg' }] : [{ src: `${import.meta.env.BASE_URL}icons/icon-512.png`, sizes: '512x512', type: 'image/png' }],
     })
   }
   private updatePositionState() {
