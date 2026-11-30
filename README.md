@@ -37,7 +37,8 @@ HTTPS ist Pflicht (Service Worker) – alle genannten Anbieter liefern das autom
 Die Anleitung steht auch in der App (Home-Banner und Einstellungen).
 
 ## Musik hinzufügen
-- **Bibliothek → Import** (oder Playlist → „Dateien importieren“): Dateien aus der Dateien-App/iCloud Drive wählen, Mehrfachauswahl möglich.
+- **Bibliothek → Dateien**: öffnet die Dateien-App (Downloads, iCloud Drive …), Mehrfachauswahl möglich.
+- **Bibliothek → Video**: öffnet die Galerie; von Videos (MP4/MOV) wird nur der Ton abgespielt. Titel/Künstler danach über „…“ → „Titel & Künstler ändern“ anpassen.
 - Formate: MP3, M4A/AAC, WAV, FLAC (iOS Safari spielt FLAC ab iOS 11), AIFF; OGG/Opus je nach Browser. Nicht abspielbare Formate werden beim Import gemeldet.
 - Titel, Künstler, Album, Jahr, Tracknummer und Cover werden aus den Tags gelesen (ID3, Vorbis, MP4). Ohne Tags: aus dem Dateinamen „Künstler - Titel“.
 - Duplikate (gleicher Name, Größe, Datum) werden übersprungen.

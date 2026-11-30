@@ -54,9 +54,10 @@ export function Home() {
 
       {lib.ready && all.length === 0 ? (
         <Empty icon={<IconMusic />} title="Deine Bibliothek ist leer"
-          text="Importiere Musikdateien (MP3, M4A, WAV, FLAC) aus der Dateien-App. Sie werden auf diesem Gerät gespeichert und laufen auch im Flugmodus.">
+          text="Importiere Musikdateien (MP3, M4A, WAV, FLAC) aus der Dateien-App oder Videos aus deiner Galerie (nur der Ton wird abgespielt). Alles bleibt auf diesem Gerät und läuft auch im Flugmodus.">
           <div className="flex flex-col gap-3 items-center">
-            <ImportButton className={btnPrimary} />
+            <ImportButton className={btnPrimary} label="Aus Dateien importieren" />
+            <ImportButton video label="Aus Videos (Galerie)" className={btnSecondary} />
             <button className={btnSecondary} onClick={() => ui.go('/search')}>Musik suchen</button>
           </div>
         </Empty>

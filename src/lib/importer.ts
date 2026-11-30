@@ -2,9 +2,12 @@ import { db, putCover, uid } from './db'
 import { addTracks, getLibrary, resizeImage } from './library'
 import type { Track } from './types'
 
+// Bewusst ohne "audio/*": iOS öffnet so direkt die Dateien-App statt der Fotomediathek.
 export const AUDIO_ACCEPT =
-  'audio/*,.mp3,.m4a,.aac,.wav,.flac,.ogg,.oga,.opus,.aif,.aiff,.caf'
-const EXT = /\.(mp3|m4a|aac|wav|flac|ogg|oga|opus|aiff?|caf|mp4)$/i
+  '.mp3,.m4a,.aac,.wav,.flac,.ogg,.oga,.opus,.aif,.aiff,.caf,audio/mpeg,audio/mp3,audio/mp4,audio/x-m4a,audio/aac,audio/wav,audio/x-wav,audio/flac,audio/x-flac,audio/aiff,audio/ogg'
+// Videos (z. B. aus der Galerie): es wird nur die Tonspur abgespielt
+export const VIDEO_ACCEPT = 'video/*,.mp4,.mov,.m4v'
+const EXT = /\.(mp3|m4a|aac|wav|flac|ogg|oga|opus|aiff?|caf|mp4|m4v|mov)$/i
 
 export interface ImportProgress {
   total: number
@@ -16,7 +19,7 @@ export interface ImportProgress {
 }
 
 export function isAudioFile(f: File) {
-  return f.type.startsWith('audio/') || EXT.test(f.name)
+  return f.type.startsWith('audio/') || f.type.startsWith('video/') || EXT.test(f.name)
 }
 
 /** Prüft, ob dieser Browser das Format abspielen kann. */
@@ -26,10 +29,11 @@ export function canPlay(f: File) {
   const map: Record<string, string> = {
     mp3: 'audio/mpeg', m4a: 'audio/mp4', mp4: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav',
     flac: 'audio/flac', ogg: 'audio/ogg', oga: 'audio/ogg', opus: 'audio/ogg; codecs=opus',
-    aif: 'audio/aiff', aiff: 'audio/aiff', caf: 'audio/x-caf',
+    aif: 'audio/aiff', aiff: 'audio/aiff', caf: 'audio/x-caf', m4v: 'video/mp4', mov: 'video/quicktime',
   }
   const types = [f.type, ext ? map[ext] : ''].filter(Boolean)
-  return types.some((t) => a.canPlayType(t) !== '')
+  const v = document.createElement('video')
+  return types.some((t) => a.canPlayType(t) !== '' || (t.startsWith('video/') && v.canPlayType(t) !== ''))
 }
 
 function durationViaAudio(blob: Blob): Promise<number> {

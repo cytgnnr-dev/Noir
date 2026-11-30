@@ -1,5 +1,5 @@
 import { useRef, useSyncExternalStore } from 'react'
-import { AUDIO_ACCEPT, importFiles, type ImportProgress } from '../lib/importer'
+import { AUDIO_ACCEPT, VIDEO_ACCEPT, importFiles, type ImportProgress } from '../lib/importer'
 import { addToPlaylist } from '../lib/library'
 import { ui } from '../lib/ui'
 import { IconImport } from './Icons'
@@ -26,8 +26,8 @@ export async function runImport(files: File[], playlistId?: string) {
   }
 }
 
-export function ImportButton({ playlistId, className = '', label = 'Musik importieren', folder }: {
-  playlistId?: string; className?: string; label?: string; folder?: boolean
+export function ImportButton({ playlistId, className = '', label = 'Musik importieren', folder, video }: {
+  playlistId?: string; className?: string; label?: string; folder?: boolean; video?: boolean
 }) {
   const ref = useRef<HTMLInputElement>(null)
   return (
@@ -36,7 +36,7 @@ export function ImportButton({ playlistId, className = '', label = 'Musik import
         <IconImport size={18} />
         <span>{label}</span>
       </button>
-      <input ref={ref} type="file" multiple hidden accept={folder ? undefined : AUDIO_ACCEPT} data-testid="import-input"
+      <input ref={ref} type="file" multiple hidden accept={folder ? undefined : video ? VIDEO_ACCEPT : AUDIO_ACCEPT} data-testid="import-input"
         {...(folder ? { webkitdirectory: '' } : {})}
         onChange={(e) => {
           const files = [...(e.target.files ?? [])]

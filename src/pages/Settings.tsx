@@ -86,7 +86,8 @@ export function Settings() {
           </div>
         )}
         <div className="mt-4 flex gap-2 flex-wrap">
-          <ImportButton className={`${btnSecondary} text-sm py-2`} />
+          <ImportButton className={`${btnSecondary} text-sm py-2`} label="Aus Dateien" />
+          <ImportButton video className={`${btnSecondary} text-sm py-2`} label="Aus Videos" />
           {!isIOS() && <ImportButton folder label="Ordner importieren" className={`${btnSecondary} text-sm py-2`} />}
         </div>
       </Card>

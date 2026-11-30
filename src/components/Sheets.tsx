@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { downloadTrack } from '../lib/downloads'
 import { fmtBytes, fmtTime } from '../lib/format'
-import { addToPlaylist, createPlaylist, deleteTracks, removeFromPlaylist, toggleFavorite, useLibrary } from '../lib/library'
+import { addToPlaylist, createPlaylist, deleteTracks, removeFromPlaylist, toggleFavorite, updateTrack, useLibrary } from '../lib/library'
 import { player, usePlayer } from '../lib/player'
 import { ui, useUi, type SheetKind } from '../lib/ui'
 import { Cover, MosaicCover } from './Cover'
@@ -64,6 +64,18 @@ function TrackSheet({ trackId, playlistId, playlistIndex }: { trackId: string; p
       <SheetButton icon={<IconLibrary />} label="Zum Album" onClick={() => ui.go(`/album/${encodeURIComponent(t.album)}/${encodeURIComponent(t.albumArtist || t.artist)}`)} />
       {t.externalUrl && (
         <SheetButton icon={<IconExternal />} label="Beim Anbieter öffnen" onClick={() => window.open(t.externalUrl, '_blank', 'noopener')} />
+      )}
+      {t.source === 'local' && (
+        <SheetButton icon={<IconMusic />} label="Titel & Künstler ändern" onClick={() => {
+          const title = prompt('Titel', t.title)
+          if (title === null) return
+          const artist = prompt('Künstler', t.artist)
+          if (artist === null) return
+          const album = prompt('Album', t.album)
+          void updateTrack(t.id, { title: title.trim() || t.title, artist: artist.trim() || t.artist, album: album?.trim() || t.album })
+          close()
+          ui.toast('Gespeichert')
+        }} />
       )}
       <SheetButton icon={<IconList />} label="Songinfo" onClick={() => setInfo(!info)} />
       {info && (

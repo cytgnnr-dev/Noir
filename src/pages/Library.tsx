@@ -62,12 +62,13 @@ export function Library() {
 
   return (
     <div className="pb-6">
-      <PageHeader title="Bibliothek" right={<ImportButton label="Import" className="flex items-center gap-1.5 text-sm bg-s3 rounded-full px-3.5 py-1.5" />} />
+      <PageHeader title="Bibliothek" right={<div className="flex gap-2"><ImportButton video label="Video" className="flex items-center gap-1.5 text-sm bg-s3 rounded-full px-3 py-1.5" /><ImportButton label="Dateien" className="flex items-center gap-1.5 text-sm bg-s3 rounded-full px-3 py-1.5" /></div>} />
       {lib.ready && all.length === 0 ? (
         <Empty icon={<IconLibrary />} title="Noch keine Musik"
-          text="Tippe auf „Musik importieren“ und wähle Dateien aus der Dateien-App, iCloud Drive oder einem anderen Speicherort. Am Mac/PC kannst du auch einen ganzen Ordner wählen.">
+          text="„Aus Dateien“ öffnet die Dateien-App (z. B. Downloads oder iCloud Drive). „Aus Videos“ öffnet deine Galerie, abgespielt wird nur der Ton. Am PC kannst du auch einen ganzen Ordner wählen.">
           <div className="flex flex-col gap-3 items-center">
-            <ImportButton className={btnPrimary} />
+            <ImportButton className={btnPrimary} label="Aus Dateien importieren" />
+            <ImportButton video label="Aus Videos (Galerie)" className={btnSecondary} />
             <ImportButton folder label="Ordner importieren (Desktop)" className={btnSecondary} />
           </div>
         </Empty>

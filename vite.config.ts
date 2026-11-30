@@ -8,7 +8,7 @@ const base = process.env.BASE_PATH || '/'
 
 export default defineConfig({
   base,
-  define: { __APP_VERSION__: JSON.stringify('1.1.0') },
+  define: { __APP_VERSION__: JSON.stringify('1.2.0') },
   plugins: [
     react(),
     tailwindcss(),
