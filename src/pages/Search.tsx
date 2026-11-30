@@ -120,6 +120,7 @@ export function Search() {
         </div>
       </div>
 
+      <p className="px-4 -mt-1 mb-2 text-[11px] text-dim">NOIR v{__APP_VERSION__} · Quellen: Deezer, iTunes</p>
       {!online && (
         <div className="mx-4 mb-3 flex items-center gap-3 rounded-xl bg-s2 p-3 text-sm text-mute">
           <IconCloudOff size={20} className="shrink-0" />Offline – Online-Suche nicht verfügbar. Deine lokale Bibliothek wird weiterhin durchsucht.
@@ -143,7 +144,6 @@ export function Search() {
           <div className="px-6 py-14 text-center text-mute text-sm leading-relaxed anim-fade">
             <IconSearch size={36} className="mx-auto mb-3 opacity-50" />
             Suche nach Songs und Künstlern, z. B. „PaulK Yukon“.<br />
-            <span className="block text-[11px] text-dim mb-2">NOIR v{__APP_VERSION__} · Quellen: Deezer, iTunes</span>
             Online-Ergebnisse liefern Infos, Cover und – wo verfügbar – Hörproben. Vollständig offline hörbar ist eigene,
             importierte Musik sowie Titel, deren Download der Anbieter erlaubt.
           </div>
