@@ -1,4 +1,4 @@
-export type TrackSource = 'local' | 'itunes' | 'jamendo'
+export type TrackSource = 'local' | 'itunes' | 'deezer' | 'jamendo'
 
 /**
  * Ein Song in der Bibliothek.

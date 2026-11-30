@@ -29,7 +29,7 @@ function SheetSwitch({ sheet }: { sheet: SheetKind }) {
   }
 }
 
-const srcLabel = { local: 'Eigene Datei', itunes: 'Apple iTunes (Hörprobe)', jamendo: 'Jamendo (Creative Commons)' }
+const srcLabel = { local: 'Eigene Datei', itunes: 'Apple iTunes (Hörprobe)', deezer: 'Deezer (Hörprobe)', jamendo: 'Jamendo (Creative Commons)' }
 
 function TrackSheet({ trackId, playlistId, playlistIndex }: { trackId: string; playlistId?: string; playlistIndex?: number }) {
   const lib = useLibrary()

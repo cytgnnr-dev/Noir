@@ -63,10 +63,18 @@ export function Search() {
       const ps = activeProviders().filter((p) => filter === 'all' || p.id === filter)
       const settled = await Promise.allSettled(ps.map((p) => p.search(term, ac.signal)))
       if (ac.signal.aborted) return
-      const ok = settled.flatMap((s) => (s.status === 'fulfilled' ? s.value : []))
-      const errs = settled.filter((s) => s.status === 'rejected').map((s) => (s as PromiseRejectedResult).reason?.message ?? 'Fehler')
+      // Zusammenführen und Dubletten (gleicher Künstler + Titel) entfernen
+      const seen = new Set<string>()
+      const key = (r: SearchResult) => `${norm(r.artist)}|${norm(r.title).trim()}`
+      const ok = settled.flatMap((s) => (s.status === 'fulfilled' ? s.value : [])).filter((r) => {
+        const k = key(r)
+        if (seen.has(k)) return false
+        seen.add(k)
+        return true
+      })
+      const errs = settled.flatMap((s, i) => (s.status === 'rejected' ? [`${ps[i].name.split(' ')[0]}: ${s.reason?.message ?? 'Fehler'}`] : []))
       setResults(ok)
-      setError(errs.length && !ok.length ? `Suche fehlgeschlagen: ${errs.join(', ')}` : null)
+      setError(errs.length && !ok.length ? `Suche fehlgeschlagen (${errs.join(' · ')}). Prüfe die Internetverbindung oder Inhaltsblocker.` : null)
       setLoading(false)
     }, 350)
     return () => { clearTimeout(timer); ac.abort() }

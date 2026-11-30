@@ -58,11 +58,11 @@ Speicher: Einstellungen → Speicher zeigt Belegung, größte Dateien und Lösch
 ## Musikquellen (Recherche)
 | Anbieter | Suche | Volle Wiedergabe | Offline-Speicherung | Kosten/Schlüssel |
 |---|---|---|---|---|
+| **Deezer API** (eingebaut, per JSONP) | ✅ >100 Mio. Titel | ❌ nur 30-s-Hörproben | ❌ | kostenlos, kein Schlüssel |
 | **Apple iTunes Search API** (eingebaut) | ✅ | ❌ nur 30-s-Hörproben | ❌ | kostenlos, kein Schlüssel |
 | **Jamendo API** (eingebaut, optional) | ✅ | ✅ (CC-Musik) | ✅ wenn Künstler Download erlaubt | kostenlos, Client-ID nötig |
 | Spotify Web API | ✅ | ❌ (nur mit Premium im Spotify-SDK, nicht auf iOS-Web) | ❌ | Konto nötig |
 | Apple Music (MusicKit JS) | ✅ | nur mit Abo, DRM | ❌ | Apple-Developer 99 $/Jahr |
-| Deezer API | ✅ | ❌ 30 s | ❌ | kein CORS → bräuchte Server |
 | Tidal / YouTube | – | ❌ für Fremd-Apps | ❌ | – |
 
 NOIR umgeht keine DRM- oder Downloadsperren. Neue Quellen: `src/lib/providers/` – Interface `MusicProvider` implementieren und in `index.ts` registrieren.

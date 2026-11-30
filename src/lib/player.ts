@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { getAudioBlob, kvGet, kvSet } from './db'
 import { coverUrlSync, getLibrary, loadCoverUrl, recordPlay } from './library'
+import { freshDeezerPreview } from './providers/deezer'
 import { EQ_FREQS, getSettings } from './settings'
 import type { PlayerSnapshot, RepeatMode, Track } from './types'
 
@@ -180,9 +181,15 @@ class Player {
       this.remote.load()
       this.local.src = this.objectUrl
     } else {
+      let url = (how === 'stream' ? t.streamUrl : t.previewUrl)!
+      const exp = Number(/exp=(\d+)/.exec(url)?.[1] ?? 0) * 1000
+      if (how === 'preview' && t.source === 'deezer' && t.sourceId && exp < Date.now() + 60_000) {
+        url = (await freshDeezerPreview(t.sourceId)) ?? url
+        if (token !== this.loadToken) return
+      }
       this.el = this.remote
       this.local.removeAttribute('src')
-      this.remote.src = (how === 'stream' ? t.streamUrl : t.previewUrl)!
+      this.remote.src = url
     }
     this.set({ mode: how })
     this.el.volume = this.state.volume

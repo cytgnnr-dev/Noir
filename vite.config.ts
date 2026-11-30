@@ -44,7 +44,7 @@ export default defineConfig({
           {
             // Cover-Bilder aus der iTunes-Suche (nur <img>-Anfragen; CORS-Fetches zum lokalen Speichern gehen direkt ins Netz,
             // sonst würde eine gecachte opaque Antwort den CORS-Fetch scheitern lassen)
-            urlPattern: ({ url, request }) => /^https:\/\/is\d-ssl\.mzstatic\.com\//i.test(String(url)) && request.mode === 'no-cors',
+            urlPattern: ({ url, request }) => /^https:\/\/(is\d-ssl\.mzstatic\.com|cdn-images\.dzcdn\.net|e-cdns-images\.dzcdn\.net)\//i.test(String(url)) && request.mode === 'no-cors',
             handler: 'CacheFirst',
             options: {
               cacheName: 'artwork',
