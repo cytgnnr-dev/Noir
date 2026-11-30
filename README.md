@@ -13,6 +13,9 @@ node scripts/icons.mjs   # App-Icons + iOS-Startbildschirme neu erzeugen
 ```
 
 ## Deployment (kostenlos)
+
+**Aktuell live:** https://cytgnnr-dev.github.io/Noir/ (GitHub Pages, Quelle: Branch `gh-pages`). Jeder Push auf `main` baut und veröffentlicht automatisch (`.github/workflows/pages.yml`).
+
 Die App ist rein statisch (`dist/`). Variante A ist empfohlen, weil jede Änderung automatisch online geht.
 
 **A) GitHub + Vercel**
