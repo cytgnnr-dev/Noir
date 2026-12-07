@@ -9,3 +9,7 @@ cd src
 python3 build.py && node render.cjs book.html ../BITCH_OF_CONTENT.pdf
 ```
 Requires Python 3 and Node with Playwright (Chromium). Fonts: Bodoni Moda, Anton, Inter (SIL OFL, licences in `src/fonts/`).
+
+## Test website
+`website/index.html` – single-file landing page (test only, no real checkout).
+Rebuild: `python3 website/build_site.py website/cover.jpg` (reads quiz + captions from `src/part1.py` / `src/part4.py`, fills `website/template.html`).

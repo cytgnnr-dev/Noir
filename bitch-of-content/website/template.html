@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitch of Content</title>
+<meta name="claude:search" content="Test landing page for the ebook Bitch of Content, a TikTok growth guide for slideshow creators. Visitors swipe a sample slideshow on a phone mock-up, take a content-era quiz, copy sample captions and read the chapter list and FAQ. Y2K luxury magazine look in baby pink, hot pink, black and chrome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a cheeky Y2K magazine selling an ebook
+   IDEA the page behaves like a glossy magazine issue: masthead, coverlines, quiz page, cut-out captions
+   PICTURE a swipeable phone showing the book's real slideshow example, beside the cover
+   COLOUR baby pink ground, black ink, hot pink accent, cream panels, chrome type; one palette in both themes
+   TYPE Anton masthead + Bodoni Moda titles + Inter text
+   LAYOUT laptop: cover | phone | pitch in one band; phone: title, phone, cover, buttons */
+:root{color-scheme:light;--baby:#f9d3e3;--hot:#ff2e8f;--ink:#0e0b0c;--cream:#fbf4ec;--soft:#5b4650}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--baby);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px);font-weight:800}
+h3{font-size:22px;font-weight:800}
+h2 i,h1 i{font-weight:500}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--ink);color:#fff}
+.hotb{background:var(--hot);color:#fff}
+.cream{background:var(--cream)}
+nav{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff;padding:10px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:.02em;text-decoration:none;margin-right:auto}
+.logo span{font-family:"Bodoni Moda",serif;font-style:italic;font-weight:500;color:var(--hot);margin:0 4px}
+nav a.l{text-decoration:none;font-size:15px;opacity:.85;padding:10px 0}
+nav a.l:hover{opacity:1;color:var(--baby)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:#fff;font:800 16px Inter,sans-serif;cursor:pointer;text-decoration:none;box-shadow:4px 4px 0 var(--hot);transition:transform .15s}
+.btn:hover{transform:translate(-1px,-1px)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--hot)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none}
+.btn.pink{background:var(--hot);border-color:var(--hot);box-shadow:4px 4px 0 var(--ink)}
+.btn.sm{min-height:44px;padding:0 16px;font-size:14px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+/* hero */
+.hero .in{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,.75fr) minmax(0,1.1fr);gap:clamp(20px,3vw,44px);align-items:center}
+.cov{position:relative;transform:rotate(-3deg);max-width:340px;justify-self:center}
+.cov img{border-radius:6px;box-shadow:10px 12px 0 var(--ink)}
+.burst{position:absolute;right:-18px;top:-22px;width:112px;height:112px}
+.mast{font-family:Anton,Impact,sans-serif;font-size:clamp(56px,7.4vw,104px);line-height:.92;letter-spacing:.01em;margin:0;background:linear-gradient(180deg,#fff 0%,#c9c9d2 38%,#6d6d78 52%,#f4f4f8 64%,#9d9daa 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.mast em{display:block;font-family:"Bodoni Moda",serif;font-style:italic;font-weight:500;font-size:.42em;-webkit-text-stroke:0;color:var(--hot);background:none;line-height:1.1}
+.tag{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:6px 16px;font-weight:800;font-size:14px;margin:14px 0 12px}
+.pitch p{font-size:17px;max-width:34em;margin:0 0 18px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+/* phone */
+.phone{width:min(100%,290px);margin:0 auto;aspect-ratio:9/18.5;background:var(--ink);border-radius:40px;padding:10px;box-shadow:0 0 0 2px #444 inset,8px 10px 0 var(--hot);position:relative}
+.scr{position:relative;height:100%;border-radius:31px;overflow:hidden;background:#222}
+.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:58px 22px 90px;text-align:center}
+.sl p{margin:0;background:#fff;color:var(--ink);font:800 17px/1.3 Inter,sans-serif;padding:8px 12px;border-radius:8px;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.sl small{display:block;margin-top:10px;font-size:13px;color:#fff;opacity:.9;font-weight:600}
+.dots{position:absolute;bottom:70px;left:0;right:0;display:flex;gap:5px;justify-content:center}
+.dots i{width:6px;height:6px;border-radius:50%;background:#fff;opacity:.45}
+.dots i.on{opacity:1}
+.ptop{position:absolute;top:14px;left:0;right:0;text-align:center;color:#fff;font-size:13px;font-weight:600;opacity:.92}
+.pbot{position:absolute;bottom:14px;left:14px;right:14px;color:#fff;font-size:13px;line-height:1.35}
+.pbot b{display:block}
+.pnav{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.pnav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:#fff;font:800 18px Inter;cursor:pointer}
+.cap{font-size:13px;text-align:center;color:var(--soft);margin-top:8px}
+/* contents */
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 36px;margin-top:28px;counter-reset:c}
+.toc div{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid #ffffff33}
+.toc b{font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--hot);font-size:24px;flex:none;width:1.6em}
+.toc span{font-family:"Bodoni Moda",serif;font-size:19px}
+.toc em{display:block;font-family:Inter;font-style:normal;font-size:14px;opacity:.7}
+.extra{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{border:1.5px solid #fff;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+/* formula */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lead{font-size:17px;margin:14px 0 0}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:2px solid var(--ink)}
+th{background:var(--ink);color:#fff;text-align:left;padding:10px 12px;font-size:14px}
+td{padding:10px 12px;border-top:1px solid #e8d6de;vertical-align:top}
+td:first-child{font-family:Anton,sans-serif;color:var(--hot);font-size:20px;width:3em}
+ul.r{padding:0;list-style:none;margin:18px 0 0}
+ul.r li{padding-left:26px;position:relative;margin:8px 0}
+ul.r li::before{content:"✦";position:absolute;left:0;color:var(--hot)}
+/* quiz */
+.quiz{max-width:860px;margin:26px auto 0}
+.q{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px 20px;margin-bottom:14px}
+.q h3{font-size:19px;margin-bottom:10px}
+.q h3 span{font-family:Anton,sans-serif;font-weight:400;color:var(--hot);margin-right:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--cream);border:1.5px solid transparent;border-radius:12px;padding:11px 14px;margin:6px 0;font:15px/1.4 Inter,sans-serif;color:var(--ink);cursor:pointer;min-height:44px}
+.opt:hover{border-color:var(--ink)}
+.opt[aria-pressed=true]{background:var(--ink);color:#fff}
+.opt i{flex:none;font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center}
+.opt[aria-pressed=true] i{background:var(--hot)}
+.res{background:var(--ink);color:#fff;border-radius:18px;padding:24px;margin-top:20px;box-shadow:8px 8px 0 var(--hot)}
+.res h3{font-size:34px;color:var(--baby);margin:4px 0 8px}
+.res p{margin:0 0 10px}
+.prog{height:10px;background:#fff;border:2px solid var(--ink);border-radius:9px;overflow:hidden;margin-top:10px}
+.prog div{height:100%;background:var(--hot);width:0;transition:width .3s}
+/* captions */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 18px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;font:600 15px Inter,sans-serif;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.caps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.cp{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border:2px dashed var(--ink);border-radius:12px;padding:10px 10px 10px 16px;font-size:16px}
+.cp button{flex:none;min-height:44px;min-width:64px;border-radius:10px;border:0;background:var(--baby);font:800 13px Inter;cursor:pointer;color:var(--ink)}
+.cp button.ok{background:var(--hot);color:#fff}
+/* insight + faq */
+.ins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:24px}
+.card{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:18px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.card p{margin:8px 0 0}
+details{border-bottom:2px solid var(--ink);padding:6px 0}
+summary{cursor:pointer;font-family:"Bodoni Moda",serif;font-weight:800;font-size:20px;padding:12px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-family:Anton,sans-serif;color:var(--hot);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 14px;max-width:62ch}
+/* buy */
+.buy .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.price{font-family:Anton,sans-serif;font-size:clamp(64px,9vw,110px);line-height:1}
+.price small{font-family:Inter;font-size:16px;font-weight:600;display:block;opacity:.85}
+.inc{list-style:none;padding:0;margin:0;font-size:17px}
+.inc li{padding:10px 0;border-bottom:1px solid #ffffff55}
+.dlg{background:#fff;color:var(--ink);border-radius:16px;padding:18px;margin-top:18px;border:2px solid var(--ink)}
+footer{background:var(--ink);color:#fff;padding:36px max(5vw,16px);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer p{margin:0;max-width:60ch;opacity:.8}
+@media(max-width:980px){.hero .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pitch{grid-column:1/-1;grid-row:1}}
+@media(max-width:820px){.two,.buy .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .in{grid-template-columns:minmax(0,1fr)}.cov{max-width:230px;margin:10px auto;order:3}nav a.l{display:none}table{font-size:14px}th,td{padding:8px}.burst{width:86px;height:86px;right:-6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.prog div{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+<a class="logo" href="#top">BITCH<span>of</span>CONTENT</a>
+<a class="l" href="#inside">Inside</a><a class="l" href="#quiz">Quiz</a><a class="l" href="#captions">Captions</a><a class="l" href="#faq">FAQ</a>
+<a class="btn pink sm" href="#buy">Get the guide</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="in">
+<div class="cov">
+<img src="__COVER__" alt="Cover of the ebook Bitch of Content, the TikTok growth guide" width="744" height="1053">
+<svg class="burst" viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#ff2e8f" stroke="#0e0b0c" stroke-width="2" points="__BURST__"/><text x="50" y="47" text-anchor="middle" font-family="Anton,Impact" font-size="17" fill="#fff">50</text><text x="50" y="63" text-anchor="middle" font-family="Anton,Impact" font-size="11" fill="#fff">PAGES</text></svg>
+</div>
+<div>
+<div class="phone" aria-label="Sample slideshow you can swipe">
+<div class="scr">
+<div class="track" id="track" tabindex="0"></div>
+<div class="ptop">Following · <b>For You</b></div>
+<div class="dots" id="dots"></div>
+<div class="pbot"><b>@yourname</b>signs you’re the mum friend 🫶 which one are you?</div>
+</div></div>
+<div class="pnav"><button id="prev" aria-label="Previous slide">‹</button><button id="next" aria-label="Next slide">›</button></div>
+<div class="cap">The 6-slide example from chapter 4. Swipe it.</div>
+</div>
+<div class="pitch">
+<h1 class="mast">BITCH<em>of</em>CONTENT</h1>
+<div class="tag">The TikTok growth guide · Create. Post. Grow. Repeat.</div>
+<p>A 50-page magazine-style ebook for slideshow creators: how to find your niche, build slideshows people swipe to the end, write captions that get comments and read your analytics without crying.</p>
+<div class="row"><a class="btn pink" href="#buy">Get the guide</a><a class="btn ghost" href="#quiz">Take the quiz</a></div>
+<p class="note">No promises of going viral. TikTok is unpredictable — this guide gives you a system, not a lottery ticket.</p>
+</div>
+</div></header>
+
+<section class="band dark" id="inside"><div class="in">
+<h2>14 issues in one guide</h2>
+<p class="lead" style="max-width:40em;opacity:.85">Each chapter opens like a magazine cover and ends with an exercise you can do the same day.</p>
+<div class="toc" id="toc"></div>
+<div class="extra"><span class="chip">Quiz: what’s your content era?</span><span class="chip">Real-world creator insights</span><span class="chip">80 ready-to-use captions</span><span class="chip">Checklists &amp; weekly plan</span></div>
+</div></section>
+
+<section class="band cream" id="formula"><div class="in two">
+<div>
+<h2>A slideshow, <i>slide by slide</i></h2>
+<p class="lead">Straight from chapter 4: the example “Signs you’re the mum friend of the group”. Slide 1 names a role people instantly assign to someone, so they want to tag that friend. Recognition grows with every swipe, and the last slide flips from funny to slightly emotional.</p>
+<ul class="r"><li>One idea per slide.</li><li>Text you can read in about two seconds.</li><li>Keep text away from the edges and the bottom.</li><li>Write like you talk to your best friend.</li></ul>
+</div>
+<div class="scroll"><table><thead><tr><th>Slide</th><th>Its job</th><th>Text on the slide</th></tr></thead><tbody id="ftab"></tbody></table></div>
+</div></section>
+
+<section class="band" id="quiz"><div class="in">
+<h2 style="text-align:center">What’s your <i>content era?</i></h2>
+<p class="lead" style="text-align:center">The magazine quiz from the book. Six questions, tap one answer each.</p>
+<div class="quiz">
+<div class="prog" aria-hidden="true"><div id="bar"></div></div>
+<p class="note" id="cnt" style="text-align:center">0 of 6 answered</p>
+<div id="qs"></div>
+<div id="res" aria-live="polite"></div>
+<div class="row" style="justify-content:center;margin-top:16px"><button class="btn ghost" id="reset">Start over</button></div>
+</div>
+</div></section>
+
+<section class="band cream" id="captions"><div class="in">
+<h2>Steal these <i>captions</i></h2>
+<p class="lead">A taste of the 80-caption bonus collection. Copy the structure, add your own details.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="caps" id="caps"></div>
+</div></section>
+
+<section class="band hotb" id="insights"><div class="in">
+<h2>Real-world creator insights</h2>
+<div class="ins">
+<div class="card"><h3>Built on slideshows</h3><p>The insights section is based on the author’s own account, grown with relatable slideshow content — the kind where people think “this is literally me”.</p></div>
+<div class="card"><h3>Honest about results</h3><p>Reach picked up noticeably within roughly the first week. No follower counts, no screenshots, no made-up numbers — because your results will be different anyway.</p></div>
+<div class="card"><h3>What you take away</h3><p>Why relatable beats perfect, how to turn one idea into a series, and why consistency matters more than any single post.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="faq"><div class="in" style="max-width:860px">
+<h2 style="margin-bottom:14px">Questions, <i>answered</i></h2>
+<div id="faqs"></div>
+</div></section>
+
+<section class="band dark buy" id="buy"><div class="in">
+<div>
+<h2>Ready for your <i>main character era?</i></h2>
+<p class="price">TBA <small>Price not set yet · test page</small></p>
+<button class="btn pink" id="buyb">Buy the ebook</button>
+<div class="dlg" id="dlg" hidden role="status"><b>This is a test website.</b> There is no real checkout yet, nothing was charged and no order was placed.</div>
+</div>
+<ul class="inc"><li>50-page PDF ebook</li><li>14 chapters + magazine quiz</li><li>80 captions in 8 categories</li><li>Exercises, checklists and a weekly plan</li><li>Instant download (once checkout is live)</li></ul>
+</div></section>
+
+<footer><div class="in">
+<p><b style="font-family:Anton;font-weight:400;font-size:20px;letter-spacing:.02em">BITCH <i style="font-family:'Bodoni Moda';color:#ff2e8f">of</i> CONTENT</b><br>Test website. Not affiliated with or endorsed by TikTok. Results vary; no guarantee of views, followers or income.</p>
+<p>Contact: not set yet</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CH=[["Welcome to Bitch of Content","The welcome issue"],["Understanding TikTok & its algorithm","The algorithm issue"],["Finding your niche & aesthetic","The identity issue"],["Creating the perfect slideshow","The slideshow issue"],["Choosing pictures & visual stories","The picture issue"],["Captions that make people engage","The caption issue"],["Choosing the right sounds","The sound issue"],["The first seconds: capturing attention","The hook issue"],["Understanding TikTok analytics","The numbers issue"],["Turning views into followers","The fan club issue"],["Building a consistent content strategy","The strategy issue"],["Common mistakes & what to avoid","The no-no issue"],["Bonus: exclusive caption collection","The bonus issue"],["Final words","The last issue"]];
+$('toc').innerHTML=CH.map((c,i)=>`<div><b>${String(i+1).padStart(2,'0')}</b><span>${esc(c[0])}<em>${esc(c[1])}</em></span></div>`).join('');
+const SL=[["Hook: name the person","“signs you’re the mum friend (be honest)”","#ff2e8f,#ff8fc0"],["Easy recognition","“your bag contains plasters, snacks and a phone charger”","#3a2a32,#8a6a78"],["Escalation","“you text ‘home safe?’ to everyone after a night out”","#141428,#5a4a8a"],["Specific detail","“you’ve said ‘drink some water’ at least 6 times tonight”","#1a0f1f,#ff2e8f"],["Bigger detail","“you have everyone’s allergies memorised”","#c98a5a,#f3d2b0"],["Twist / payoff","“and nobody ever asks if YOU got home safe 🥲”","#2a2030,#9a7a90"]];
+$('ftab').innerHTML=SL.map((s,i)=>`<tr><td>${i+1}</td><td>${esc(s[0])}</td><td>${esc(s[1])}</td></tr>`).join('');
+const tr=$('track');
+tr.innerHTML=SL.map((s,i)=>`<div class="sl" style="background:linear-gradient(160deg,${s[2]})"><div><p>${esc(s[1].replace(/[“”]/g,''))}</p><small>${i+1}/6</small></div></div>`).join('');
+$('dots').innerHTML=SL.map(()=>'<i></i>').join('');
+const dots=[...$('dots').children];
+let cur=0;
+const mark=()=>{cur=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,i)=>d.classList.toggle('on',i===cur))};
+const go=n=>{n=Math.max(0,Math.min(SL.length-1,n));tr.scrollTo({left:n*tr.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+tr.addEventListener('scroll',mark,{passive:true});
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+mark();
+const QZ=__QZ__;
+const RES={A:["The Hidden Gem","Your content is good — it just isn’t getting stopped for. You need sharper hooks and more specific first slides.","Read first: chapters 8, 6 and 4"],B:["The Chaos Queen","Energy: unmatched. Direction: missing. Viewers don’t know why to follow. You need a niche and a system.","Read first: chapters 3, 11 and 10"],C:["The Perfectionist","Your drafts are a museum. Done beats perfect — the algorithm can’t recommend a post that doesn’t exist.","Read first: chapters 11, 12 and 9"]};
+let ans={};try{ans=JSON.parse(localStorage.getItem('boc-quiz')||'{}')||{}}catch(e){ans={}}
+const save=()=>{try{localStorage.setItem('boc-quiz',JSON.stringify(ans))}catch(e){}};
+const drawQ=()=>{
+$('qs').innerHTML=QZ.map((q,i)=>`<div class="q"><h3><span>${String(i+1).padStart(2,'0')}</span>${esc(q[0])}</h3>${q.slice(1).map((a,j)=>{const L='ABC'[j];return `<button class="opt" data-q="${i}" data-a="${L}" aria-pressed="${ans[i]===L}"><i>${L}</i><span>${esc(a)}</span></button>`}).join('')}</div>`).join('');
+const n=Object.keys(ans).length;
+$('bar').style.width=(n/QZ.length*100)+'%';
+$('cnt').textContent=`${n} of ${QZ.length} answered`;
+if(n<QZ.length){$('res').innerHTML='';return}
+const c={A:0,B:0,C:0};Object.values(ans).forEach(v=>c[v]++);
+const top=Math.max(c.A,c.B,c.C);const win=Object.keys(c).filter(k=>c[k]===top);
+$('res').innerHTML=`<div class="res"><div>Your content era${win.length>1?'s (a hybrid!)':''}:</div>${win.map(k=>`<h3>${esc(RES[k][0])}</h3><p>${esc(RES[k][1])}</p><p><b>${esc(RES[k][2])}</b></p>`).join('')}<p style="opacity:.7;font-size:14px">A’s: ${c.A} · B’s: ${c.B} · C’s: ${c.C}</p></div>`;
+};
+$('qs').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;ans[b.dataset.q]=b.dataset.a;save();drawQ()});
+$('reset').onclick=()=>{ans={};save();drawQ()};
+drawQ();
+const CAPS=__CAPS__;
+let tab=0;
+const drawC=()=>{
+$('tabs').innerHTML=CAPS.map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-t="${i}">${esc(c[0])}</button>`).join('');
+$('caps').innerHTML=CAPS[tab][1].map(t=>`<div class="cp"><span>${esc(t)}</span><button data-c="${esc(t)}">Copy</button></div>`).join('');
+};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=+b.dataset.t;drawC()});
+$('caps').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copied';b.classList.add('ok')}catch(err){b.textContent='Select it';}setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1600)});
+drawC();
+const FAQ=[["Will this make me go viral?","No one can promise that, and this guide doesn’t. TikTok performance is unpredictable: the same post can flop on Monday and take off on Friday. What the guide gives you is a repeatable system that improves your odds over time."],["Who is it for?","Beginners and small creators who want to grow with slideshow content: lifestyle, fashion, relatable humour, study, fitness and similar niches. You don’t need to film yourself talking."],["What format is it?","A 50-page PDF in a magazine layout, readable on your phone, tablet or laptop."],["Do I need a big following to start?","No. Most of the book assumes you are starting from zero or close to it."],["Is this an official TikTok product?","No. It is an independent guide and is not affiliated with or endorsed by TikTok."],["Can I buy it here?","Not yet. This is a test website; the buy button only shows a message and takes no payment."]];
+$('faqs').innerHTML=FAQ.map((f,i)=>`<details${i===0?' open':''}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+$('buyb').onclick=()=>{$('dlg').hidden=false;$('dlg').scrollIntoView({block:'nearest'})};
+}
+</script>
+</body>
+</html>
