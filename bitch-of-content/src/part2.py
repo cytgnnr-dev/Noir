@@ -4,7 +4,7 @@ from engine import *
 CH = '03 · Niche & Aesthetic'
 chapter_cover(3, 'Finding Your Niche<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">&amp; Aesthetic</em>', 'The Identity Issue',
               [('THE NICHE FORMULA', 'One sentence that tells people why to follow'), ('NICHES THAT WORK', 'Real examples for slideshow creators'),
-               ('YOUR AESTHETIC KIT', 'Colours, edits, fonts &amp; mood — locked in')], 'ch3', 'Finding Your Niche and Aesthetic', deco='star')
+               ('YOUR AESTHETIC KIT', 'Colours, edits, fonts &amp; mood — locked in')], 'ch3', 'Finding Your Niche and Aesthetic', deco='star', badge='FIND YOUR|VIBE')
 
 page(head('Your niche', 'Be someone’s <em>favourite,</em> not everyone’s okay.',
           'A niche isn’t a cage. It’s a promise: “follow me and you’ll get more of this feeling.”') + '''
@@ -52,14 +52,14 @@ page(head('Your aesthetic', 'Make them recognise you <em>before</em> they read y
 CH = '04 · The Slideshow'
 chapter_cover(4, 'Creating the<br><em style="font-style:italic;font-weight:500">Perfect Slideshow</em>', 'The Slideshow Issue',
               [('THE ANATOMY', 'First slide, middle slides, last slide'), ('THE FORMULA', 'A slide-by-slide blueprint you can copy'),
-               ('FORMATS THAT SLAY', 'Eight slideshow styles to rotate')], 'ch4', 'Creating the Perfect Slideshow', hot=True, deco='bow')
+               ('FORMATS THAT SLAY', 'Eight slideshow styles to rotate')], 'ch4', 'Creating the Perfect Slideshow', hot=True, deco='bow', badge='MUST|READ!')
 
 page(head('Anatomy of a slideshow', 'Three jobs, <em>one swipe</em> at a time.',
           'A great slideshow isn’t a pile of pretty pictures. It’s a tiny story where every slide earns the next swipe.') + f'''
 <div style="display:flex;justify-content:space-around;margin:2mm 0 5mm">
-{phone('things that make<br>you look expensive<br>(on a budget) ✨', 'cream', dots=6, on=0, label='<b>Slide 1</b> · The hook')}
-{phone('2. matching<br>your jewellery<br>metals', 'baby', dots=6, on=2, label='<b>Slides 2–5</b> · The value')}
-{phone('6. and confidence.<br>that one’s free 💅', 'pink', dots=6, on=5, label='<b>Last slide</b> · The payoff')}
+{phone('things that make<br>you look expensive<br>(on a budget) ✨', 'cream', emo='💎', dots=6, on=0, label='<b>Slide 1</b> · The hook')}
+{phone('2. matching<br>your jewellery<br>metals', 'baby', emo='💍', dots=6, on=2, label='<b>Slides 2–5</b> · The value')}
+{phone('6. and confidence.<br>that one’s free 💅', 'pink', emo='👑', dots=6, on=5, label='<b>Last slide</b> · The payoff')}
 </div>
 <div class="g3">
  <div class="card"><span class="n">01</span><h3>The hook slide</h3><p class="small">Stops the scroll and makes a promise. Clear text, a strong picture, an idea people want to see completed.</p></div>
@@ -116,7 +116,7 @@ page(head('Formats', 'Eight slideshow formats <em>to rotate</em>',
 CH = '05 · Visual Stories'
 chapter_cover(5, 'Choosing Pictures<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">&amp; Visual Stories</em>', 'The Picture Issue',
               [('THE PICTURE TEST', 'Six questions before a photo makes the cut'), ('VISUAL STORYTELLING', 'Setup, tension, twist, payoff'),
-               ('PLAY IT SAFE', 'Whose photos can you actually use?')], 'ch5', 'Choosing Pictures and Building Visual Stories', deco='diamond')
+               ('PLAY IT SAFE', 'Whose photos can you actually use?')], 'ch5', 'Choosing Pictures and Building Visual Stories', deco='diamond', badge='SAY|CHEESE')
 
 page(head('Picture perfect', 'Not every pretty picture <em>deserves a slide.</em>') + '''
 <div class="cols">
@@ -139,10 +139,10 @@ page(head('Picture perfect', 'Not every pretty picture <em>deserves a slide.</em
 
 page(head('Visual storytelling', 'Turn your camera roll <em>into a story.</em>') + f'''
 <div style="display:flex;justify-content:space-between;margin:1mm 0 4mm">
-{phone('me: this week<br>i’m becoming<br>a morning person', 'cream', dots=4, on=0, label='<b>Setup</b>')}
-{phone('monday 6am:<br>thriving ☀️', 'baby', dots=4, on=1, label='<b>Build</b>')}
-{phone('wednesday:<br>negotiating with<br>my alarm', 'pink', dots=4, on=2, label='<b>Tension</b>')}
-{phone('friday:<br>who was she?', 'dark', 'ovw', dots=4, on=3, label='<b>Payoff</b>')}
+{phone('me: this week<br>i’m becoming<br>a morning person', 'cream', emo='☀️', dots=4, on=0, label='<b>Setup</b>')}
+{phone('monday 6am:<br>thriving ☀️', 'baby', emo='🧘‍♀️', dots=4, on=1, label='<b>Build</b>')}
+{phone('wednesday:<br>negotiating with<br>my alarm', 'pink', emo='⏰', dots=4, on=2, label='<b>Tension</b>')}
+{phone('friday:<br>who was she?', 'dark', 'ovw', emo='🫠', dots=4, on=3, label='<b>Payoff</b>')}
 </div>
 <div class="cols">
 <p>Your slides should feel like a sequence, not a random dump. The simplest structure borrows from every good story: <b>setup</b> (here’s the situation), <b>build</b> (it develops), <b>tension</b> (something goes wrong or gets more extreme) and <b>payoff</b> (the twist, the punchline or the lesson).</p>
@@ -191,7 +191,7 @@ page(head('Lessons I live by', 'Six slideshow lessons <em>from the inside</em>')
 CH = '06 · Captions'
 chapter_cover(6, 'Captions That Make<br><em style="font-style:italic;font-weight:500">People Engage</em>', 'The Caption Issue',
               [('TWO KINDS OF CAPTIONS', 'Text on the slide vs. the description'), ('CAPTION FORMULAS', 'Copy, paste, personalise'),
-               ('COMMENTS WITHOUT BEGGING', 'Engagement that isn’t bait')], 'ch6', 'Captions That Make People Engage', hot=True, deco='heart')
+               ('COMMENTS WITHOUT BEGGING', 'Engagement that isn’t bait')], 'ch6', 'Captions That Make People Engage', hot=True, deco='heart', badge='COPY &amp;|PASTE')
 
 page(head('Caption basics', 'Words that make people <em>stay, type and send.</em>') + '''
 <div class="g2" style="gap:5mm;margin-bottom:3mm">

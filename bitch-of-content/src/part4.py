@@ -4,7 +4,7 @@ from engine import *
 CH = '12 · Mistakes'
 chapter_cover(12, 'Common Mistakes<br><em style="font-style:italic;font-weight:500">&amp; What to Avoid</em>', 'The No-No Issue',
               [('CONTENT MISTAKES', 'Generic, cluttered, forgettable'), ('STRATEGY MISTAKES', 'Chasing, deleting, disappearing'),
-               ('MINDSET MISTAKES', 'Comparing, panicking, giving up early')], 'ch12', 'Common Mistakes and What to Avoid', hot=True, deco='heart')
+               ('MINDSET MISTAKES', 'Comparing, panicking, giving up early')], 'ch12', 'Common Mistakes and What to Avoid', hot=True, deco='heart', badge='AVOID|THESE!')
 
 MIST = [
     ('Being generic', '“Outfit inspo” with nothing that makes it yours.', 'Add a who and a feeling: outfits <i>for</i> someone, <i>for</i> a moment.'),
@@ -41,7 +41,7 @@ page(head('Oops, continued', 'Strategy &amp; mindset <em>mistakes</em>') + mcard
 CH = '13 · Caption Collection'
 chapter_cover(13, 'Bonus: Exclusive<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">Caption Collection</em>', 'The Bonus Issue',
               [('80 CAPTIONS', 'Hooks, POVs, comment starters &amp; more'), ('EIGHT CATEGORIES', 'From outfits to “part 2”'),
-               ('MAKE THEM YOURS', 'Copy the structure, add your details')], 'ch13', 'Bonus: Exclusive Caption Collection', deco='bow')
+               ('MAKE THEM YOURS', 'Copy the structure, add your details')], 'ch13', 'Bonus: Exclusive Caption Collection', deco='bow', badge='80|CAPTIONS')
 
 CAPS = [
     ('Slideshow hooks', 'for slide one', [
@@ -115,7 +115,7 @@ page(head('Bonus', 'The caption collection <em>61–80</em>') +
 CH = '14 · Final Words'
 chapter_cover(14, 'Final<br><em style="font-style:italic;font-weight:500">Words</em>', 'The Last Issue',
               [('THE REAL SECRET', 'There isn’t one — and that’s good news'), ('YOUR NEXT 30 DAYS', 'A simple plan to start today'),
-               ('CREATE. POST. GROW.', 'Repeat.')], 'ch14', 'Final Words', hot=True, deco='star')
+               ('CREATE. POST. GROW.', 'Repeat.')], 'ch14', 'Final Words', hot=True, deco='star', badge='XOXO')
 
 page(head('Before you go', 'Now go be a <em>bitch of content.</em>') + '''
 <div class="cols">

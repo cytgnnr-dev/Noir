@@ -4,7 +4,7 @@ from engine import *
 CH = '07 · Sounds'
 chapter_cover(7, 'Choosing the<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">Right Sounds</em>', 'The Sound Issue',
               [('TRENDING OR TIMELESS?', 'When to ride a trend and when to skip it'), ('MOOD MATCHING', 'The sound is half the meaning'),
-               ('THE SMALL PRINT', 'Business accounts &amp; music rights')], 'ch7', 'Choosing the Right Sounds', deco='star')
+               ('THE SMALL PRINT', 'Business accounts &amp; music rights')], 'ch7', 'Choosing the Right Sounds', deco='star', badge='TURN IT|UP!')
 
 page(head('Sound on', 'The sound is <em>half the vibe.</em>',
           'Same slides, different sound, completely different post. Your audio tells people how to feel before they’ve read a word.') + '''
@@ -41,14 +41,14 @@ page(head('Step by step', 'How to choose a sound <em>in five minutes</em>') + ol
 CH = '08 · First Seconds'
 chapter_cover(8, 'The First Seconds:<br><em style="font-style:italic;font-weight:500">Capturing Attention</em>', 'The Hook Issue',
               [('THE SCROLL TEST', 'What people decide in a heartbeat'), ('SEVEN HOOK TYPES', 'With slideshow examples'),
-               ('BEFORE &amp; AFTER', 'Turning weak openers into scroll-stoppers')], 'ch8', 'The First Seconds: Capturing Attention', hot=True, deco='diamond')
+               ('BEFORE &amp; AFTER', 'Turning weak openers into scroll-stoppers')], 'ch8', 'The First Seconds: Capturing Attention', hot=True, deco='diamond', badge='STOP THE|SCROLL')
 
 page(head('The scroll test', 'You have one moment. <em>Use it.</em>',
           'People don’t decide to watch your post. They decide not to scroll past it. Those are very different jobs.') + f'''
 <div class="g2" style="grid-template-columns:1fr 1.25fr;gap:7mm;align-items:start">
 <div style="display:flex;gap:4mm;justify-content:center">
-{phone('cute outfit ideas', 'cream', dots=5, on=0, label='<b>Weak</b> · vague')}
-{phone('outfits for when<br>you want to look<br>rich but you have<br>£12 💅', 'baby', dots=5, on=0, label='<b>Strong</b> · specific')}
+{phone('cute outfit ideas', 'cream', emo='👗', dots=5, on=0, label='<b>Weak</b> · vague')}
+{phone('outfits for when<br>you want to look<br>rich but you have<br>£12 💅', 'baby', emo='🛍️', dots=5, on=0, label='<b>Strong</b> · specific')}
 </div>
 <div>
 <p>On the For You feed, people are relaxed, half-distracted and one thumb movement away from leaving. In the first moment they ask one question: <i>is this for me?</i> Your first slide — or the first second of a video — has to answer “yes” immediately.</p>
@@ -86,7 +86,7 @@ page(head('Hook types', 'Seven hooks <em>that stop thumbs</em>') + table(
 CH = '09 · Analytics'
 chapter_cover(9, 'Understanding<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">TikTok Analytics</em>', 'The Numbers Issue',
               [('WHERE TO LOOK', 'The metrics that actually matter'), ('DIAGNOSE A POST', 'What the numbers are trying to tell you'),
-               ('THE WEEKLY REVIEW', 'A 20-minute routine that makes you smarter')], 'ch9', 'Understanding TikTok Analytics', deco='heart')
+               ('THE WEEKLY REVIEW', 'A 20-minute routine that makes you smarter')], 'ch9', 'Understanding TikTok Analytics', deco='heart', badge='NERD|ALERT')
 
 page(head('Your numbers', 'Analytics are gossip <em>about your audience.</em>',
           'Not a report card. Not a judgement on your worth. Just very useful information — if you know how to read it.') + '''
@@ -126,7 +126,7 @@ page(head('Diagnosis', 'What your numbers <em>are trying to tell you</em>') + ta
 CH = '10 · Views to Followers'
 chapter_cover(10, 'Turning Views<br><em style="font-style:italic;font-weight:500">into Followers</em>', 'The Fan Club Issue',
               [('WHY VIEWS DON’T FOLLOW', 'The missing reason to stay'), ('PROFILE GLOW-UP', 'Name, bio, picture, pinned posts'),
-               ('THE COMEBACK FACTOR', 'Series, replies &amp; community')], 'ch10', 'Turning Views into Followers', hot=True, deco='bow')
+               ('THE COMEBACK FACTOR', 'Series, replies &amp; community')], 'ch10', 'Turning Views into Followers', hot=True, deco='bow', badge='FAN|CLUB')
 
 page(head('Why views don’t follow', 'A view is a date. <em>A follow is a relationship.</em>',
           'People follow when they expect more of something they enjoyed. Your job is to make that expectation obvious.') + '''
@@ -165,7 +165,7 @@ page(head('Profile glow-up', 'Make your profile <em>a landing page.</em>') + '''
 CH = '11 · Content Strategy'
 chapter_cover(11, 'Building a Consistent<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">Content Strategy</em>', 'The Strategy Issue',
               [('CONTENT PILLARS', 'Three to four themes you can rotate forever'), ('THE 70/20/10 MIX', 'Protect what works, keep experimenting'),
-               ('YOUR WEEKLY PLAN', 'A batching routine that saves your sanity')], 'ch11', 'Building a Consistent Content Strategy', deco='star')
+               ('YOUR WEEKLY PLAN', 'A batching routine that saves your sanity')], 'ch11', 'Building a Consistent Content Strategy', deco='star', badge='PLAN|IT!')
 
 page(head('Strategy', 'Consistency is <em>a system,</em> not a personality trait.') + '''
 <div class="cols">

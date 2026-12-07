@@ -20,10 +20,11 @@ COVER = f'''
   <div style="font-size:7.8pt;color:#1a0f13;margin:1mm 0 5mm;line-height:1.4">How to stop the scroll and start the comments</div>
   <div style="font-family:Bodoni;font-style:italic;font-size:15pt;line-height:1.1;color:#1a0f13">+ the exclusive<br>caption collection</div>
 </div>
-<div style="position:absolute;left:122mm;top:186mm;transform:rotate(7deg)">{phone('POV: you finally<br>stopped posting<br>for nobody', 'cream', dots=6, on=0)}</div>
+<div style="position:absolute;left:122mm;top:186mm;transform:rotate(7deg)">{phone('POV: you finally<br>stopped posting<br>for nobody', 'cream', emo='📱', dots=6, on=0)}</div>
 <div style="position:absolute;left:108mm;top:178mm;transform:rotate(-14deg)">{bow('24mm', '#fff')}</div>
 <div style="position:absolute;left:170mm;top:252mm;transform:rotate(12deg)">{diamond('16mm', '#eef0f3')}</div>
 <div style="position:absolute;left:24mm;top:52mm">{sparkle('9mm', '#fff')}</div>
+<div style="position:absolute;left:165mm;top:146mm">{starburst('80|CAPTIONS|INSIDE', '31mm', '#0e0b0c', '#fff', 12, fs=12)}</div>
 <div style="position:absolute;left:176mm;top:90mm">{sparkle('7mm', '#fff')}</div>
 <div style="position:absolute;left:160mm;top:140mm">{star('5mm', '#1a0f13')}</div>
 <div style="position:absolute;left:96mm;top:262mm">{sparkle('5mm', '#fff')}</div>
@@ -61,10 +62,8 @@ def contents(n):
                      f'<span style="font-family:Anton;font-size:15pt;color:#ff2e8f">{t[0]}</span>'
                      f'<span style="font-family:Bodoni;font-weight:500;font-size:14.5pt;color:#fff">{t[1]}</span>'
                      f'<span style="text-align:right;font-weight:800;font-size:7.4pt;letter-spacing:.2em;color:#f9d3e3">{i:02d}</span></a>')
-    try:
-        sp = find_page('insights')
-    except KeyError:
-        sp = 0
+    sp = find_page('insights')
+    qz = find_page('quiz')
     return f'''
 <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 40% at 80% 10%,#3a1d2a 0%,#0e0b0c 65%)"></div>
 <div style="position:absolute;top:14mm;left:18mm;width:120mm">{chrome('CONTENTS', 150, '100%', vb=(760, 165), anchor='start', spacing=4)}</div>
@@ -73,7 +72,10 @@ def contents(n):
 <div style="position:absolute;top:56mm;left:18mm;right:18mm">{rows}
 <a href="#p{sp}" style="display:flex;justify-content:space-between;align-items:center;margin-top:5mm;background:#ff2e8f;border-radius:4mm;padding:3mm 5mm;color:#fff">
 <span><span style="font-weight:800;font-size:6.4pt;letter-spacing:.28em">SPECIAL SECTION &nbsp;</span><span style="font-family:Bodoni;font-style:italic;font-size:13pt">Real-World Creator Insights: Growing With Slideshows</span></span>
-<span style="font-weight:800;font-size:7.4pt;letter-spacing:.2em">{sp:02d}</span></a></div>
+<span style="font-weight:800;font-size:7.4pt;letter-spacing:.2em">{sp:02d}</span></a>
+<a href="#p{qz}" style="display:flex;justify-content:space-between;align-items:center;margin-top:2.5mm;background:#f9d3e3;border-radius:4mm;padding:3mm 5mm;color:#0e0b0c">
+<span><span style="font-weight:800;font-size:6.4pt;letter-spacing:.28em">THE MAGAZINE QUIZ &nbsp;</span><span style="font-family:Bodoni;font-style:italic;font-size:13pt">What’s your content era?</span></span>
+<span style="font-weight:800;font-size:7.4pt;letter-spacing:.2em">{qz:02d}</span></a></div>
 <div style="position:absolute;bottom:10mm;left:18mm;right:18mm;display:flex;justify-content:space-between;font-size:6.2pt;letter-spacing:.28em;color:#a8949b">
 <span>CREATE. POST. GROW. REPEAT.</span><span class="pill" style="background:#fff;color:#0e0b0c"><i></i>{n:02d}</span></div>'''
 
@@ -84,7 +86,7 @@ page(contents, cls='black', bare=True)
 CH = '01 · Welcome'
 chapter_cover(1, 'Welcome to<br><em style="font-style:italic;font-weight:500;color:#ff2e8f">Bitch of Content</em>', 'The Welcome Issue',
               [('THE HONEST TRUTH', 'Why nobody can promise you a viral video'), ('THE MINDSET', 'Thinking like a creator, not a lottery player'),
-               ('HOW TO USE THIS GUIDE', 'Read it, do it, repeat it')], 'ch1', 'Welcome to Bitch of Content', deco='bow')
+               ('HOW TO USE THIS GUIDE', 'Read it, do it, repeat it')], 'ch1', 'Welcome to Bitch of Content', deco='bow', badge='START|HERE!')
 
 page(head('Hello, gorgeous', 'Welcome to <em>the club.</em>',
           'You’re here because you want your content to actually go somewhere. Good. Let’s be honest with each other from page one.') + '''
@@ -120,11 +122,40 @@ page(head('How this works', 'Your guide, <em>your rules.</em>') + '''
 <div><p class="small"><b>3.</b> How many posts a week can you really manage?</p>''' + lines(2) + '</div></div>'),
      chapter=CH)
 
+
+# ================================================================ QUIZ
+QZ = [
+    ('It’s posting day. What’s happening?', 'The slideshow is ready, it’s great — and then it gets 200 views.', 'You post whatever you made today. Yesterday a recipe, today a rant.', 'It’s been in drafts for 9 days. The font isn’t right yet.'),
+    ('Your first slide usually says…', 'Something beautiful but vague, like “autumn mood”.', 'Whatever’s trending this week.', 'You’ve rewritten it 14 times and still hate it.'),
+    ('Your profile grid looks like…', 'A gorgeous gallery nobody visits.', 'Six different accounts in a trench coat.', 'Three posts. Very curated. Very lonely.'),
+    ('When a post flops, you…', 'Feel confused — it was SO good.', 'Change your whole niche the next day.', 'Take it as a sign to stop posting for a while.'),
+    ('Your captions are mostly…', 'Aesthetic one-liners and a sparkle emoji.', 'Whatever comes to mind, plus #fyp.', 'Long, careful, edited — if you post at all.'),
+    ('Your analytics…', 'You check views, then close the app sadly.', 'What analytics?', 'You’d need posts to have analytics, babe.'),
+]
+qrows = ''.join(
+    f'<div class="nb" style="margin-bottom:3.2mm"><div style="font-family:Bodoni;font-weight:700;font-size:12.5pt;color:#0e0b0c;margin-bottom:1.2mm"><span style="font-family:Anton;color:#ff2e8f;margin-right:2mm">{k:02d}</span>{q}</div>'
+    + ''.join(f'<div style="display:flex;gap:2mm;font-size:8.2pt;line-height:1.35;margin:0 0 .9mm 8mm"><span style="flex:none;width:4.4mm;height:4.4mm;border-radius:50%;background:#0e0b0c;color:#fff;font-weight:800;font-size:6.4pt;display:flex;align-items:center;justify-content:center">{L}</span><span>{a}</span></div>'
+              for L, a in zip('ABC', ans)) + '</div>'
+    for k, (q, *ans) in enumerate(QZ, start=1))
+RES = [('A', 'The Hidden Gem', 'Your content is good — it just isn’t getting stopped for. You need sharper hooks and more specific first slides.', 'Ch. 08 · 06 · 04'),
+       ('B', 'The Chaos Queen', 'Energy: unmatched. Direction: missing. Viewers don’t know why to follow. You need a niche and a system.', 'Ch. 03 · 11 · 10'),
+       ('C', 'The Perfectionist', 'Your drafts are a museum. Done beats perfect — the algorithm can’t recommend a post that doesn’t exist.', 'Ch. 11 · 12 · 09')]
+rcards = ''.join(f'<div class="card" style="padding:3.6mm 4.2mm"><div style="display:flex;align-items:center;gap:2mm;margin-bottom:1.2mm"><span style="font-family:Anton;font-size:9pt;background:#ff2e8f;color:#fff;border-radius:2mm;padding:.4mm 2mm">MOSTLY {L}</span></div>'
+                 f'<h3 style="margin:0 0 1mm">{t}</h3><p class="small" style="margin:0 0 1.5mm">{d}</p><p class="tiny" style="margin:0"><b style="color:#ff2e8f;background:none">Start with:</b> {c}</p></div>' for L, t, d, c in RES)
+page(f"""<div style="display:flex;justify-content:space-between;align-items:flex-start">
+<div><div class="kicker">{sparkle('2.6mm')}The magazine quiz</div><h2 style="font-size:34pt">What’s your <em>content era?</em></h2>
+<p class="lead" style="max-width:120mm;margin-bottom:4mm">Be honest. Circle one answer per question, count your letters — and find out which chapters to read twice.</p></div>
+<div style="margin-top:-2mm">{starburst('TAKE THE|QUIZ!', '30mm', '#ff2e8f', '#fff', 8, fs=15)}</div></div>
+<div style="columns:2;column-gap:8mm">{qrows}</div>
+<h4 style="margin-top:1mm">Your <b>results</b></h4><div class="g3" style="gap:3.5mm">{rcards}</div>
+<p class="tiny" style="margin-top:3mm">A tie? Congratulations, you’re a hybrid. Read both — and take the quiz again in 30 days.</p>""",
+     cls='pink', chapter='Quiz · Your Content Era', toc=('Q', 'Quiz: What’s your content era?'), anchor='quiz')
+
 # ================================================================ 02 ALGORITHM
 CH = '02 · The Algorithm'
 chapter_cover(2, 'Understanding TikTok<br><em style="font-style:italic;font-weight:500">&amp; Its Algorithm</em>', 'The Algorithm Issue',
               [('HOW THE FYP WORKS', 'What TikTok actually says about its recommendations'), ('THE SIGNALS', 'Watch time, swipes, shares, saves &amp; more'),
-               ('MYTH BUSTING', 'Shadowbans, hashtags &amp; the follower myth')], 'ch2', 'Understanding TikTok and Its Algorithm', hot=True, deco='diamond')
+               ('MYTH BUSTING', 'Shadowbans, hashtags &amp; the follower myth')], 'ch2', 'Understanding TikTok and Its Algorithm', hot=True, deco='diamond', badge='MYTHS|BUSTED')
 
 RINGS = '''<svg viewBox="0 0 520 200" width="100%" xmlns="http://www.w3.org/2000/svg">
 <g fill="none" stroke-width="1.2"><circle cx="100" cy="100" r="92" stroke="#f9d3e3"/><circle cx="100" cy="100" r="66" stroke="#ff8fc4"/><circle cx="100" cy="100" r="40" stroke="#ff2e8f"/></g>

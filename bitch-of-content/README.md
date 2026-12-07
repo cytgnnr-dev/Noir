@@ -1,6 +1,6 @@
 # BITCH OF CONTENT — The TikTok Growth Guide
 
-- `BITCH_OF_CONTENT.pdf` — finished ebook (A4, 49 pages)
+- `BITCH_OF_CONTENT.pdf` — finished ebook (A4, 50 pages)
 - `BITCH_OF_CONTENT_TikTok_Cover_1080x1920.png` — promo image for TikTok (9:16)
 
 ## Rebuild
