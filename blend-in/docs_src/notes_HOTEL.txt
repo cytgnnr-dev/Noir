@@ -1,0 +1,521 @@
+# Area notes GRAND HOTEL. Keys: O L M S H V T X
+@HOT_B_LOBBY
+O: Grand lobby 100 x 70, double height (ceiling 40): imperial staircase (central flight + two side flights to the F2 gallery), crystal chandelier, reception desk (zone C, west), lounge (zone D, east), main doors HD01-HD03 to the driveway (exit V5).
+L: Chandelier (PointLight #FFE7B5 Brightness 2, Range 40) + wall sconces; warm, high contrast under the stair.
+M: White marble floor #F4F1EA with gold inlay, burgundy carpet runner on stairs #7A1F2B, walnut reception #5C3A21, gold railings #C9A227.
+S: Piano bar loop (3D near the lounge), reception bell, luggage cart wheels, crowd walla.
+H: The gallery above (F2) overlooks the whole lobby; staircase is a choke point.
+V: Read newspaper at piano bar, sit at lounge, queue at reception (CheckIn idle).
+T: Reception key board is HO04 candidate A; chandelier is non-colliding overhead.
+@HOT_K_HALL
+O: GF elevator hall with three guest elevators (north) and links to service elevator, both stair cores and the GF service corridor.
+L: Brass wall sconces, warm.
+M: Carpet #7A1F2B with gold pattern, mirror panels.
+S: Elevator dings; soft muzak.
+H: Elevator doors reveal who arrives; NPCs constantly use elevators.
+V: Ride an elevator with NPCs (they ride too) to change floors unseen.
+T: Elevators are server platforms; ELEV_G1-3 serve GF-F4, ELEV_SVC serves B1-F4.
+@HOT_E_REST
+O: Restaurant THE GILDED FORK: table sets, long bar, host stand, piano; door HD12 to the terrace (exit V4).
+L: Low warm table lamps (#FFD9A0), dim overall.
+M: Dark wood floor #4A2E1F, white tablecloths, brass bar.
+S: Piano loop, cutlery, waiter chatter.
+H: Seated diners must Eat; watch the bar stools.
+V: Sit + Eat; order drink at the bar.
+T: Waiters NPC route R_H02 loops kitchen-restaurant.
+@HOT_F_KITCHEN
+O: Professional kitchen: prep island, range line (HO05 gas main), walk-in cooler (Hide), dish station, CHEF uniform rack.
+L: Bright cool strip lights.
+M: Stainless steel, red quarry tile #9C3B2A.
+S: Pans, fryer, extractor fan (masks footsteps 20 studs).
+H: Staff zone; check the walk-in cooler.
+V: Take CHEF uniform for staff-door immunity; hide in cooler (cold effect: screen frost after 20 s).
+T: Walk-in cooler is a Hide that limits stay to 45 s.
+@HOT_SCW
+O: Staff corridor west behind reception (back office) connecting kitchen, bell storage and service core.
+L: Fluorescent.
+M: Vinyl, painted walls #D8D8D0.
+S: Printer and phone sounds.
+H: Staff area; few NPCs.
+V: Disguised shortcut between kitchen and lobby back.
+T: Staff AccessZone.
+@HOT_SPA_LOBBY
+O: Spa reception between lobby and spa.
+L: Soft indirect cove light (#FFF1E0).
+M: Pale stone #E5DED3, bamboo panels.
+S: Wind chimes, soft ambient pads.
+H: Entrance to spa: one way in from the lobby side.
+V: Book treatment idle at desk.
+T: -
+@HOT_R_POOL
+O: Indoor pool AZURE under a glass roof: pool water 40 x 40, loungers, lifeguard chair, towel rack (SWIMMER disguise).
+L: Daylight through glass roof + underwater lights (#3FD2FF).
+M: Blue mosaic tile #2E86C1, white deck #F4F1EA.
+S: Water lapping, splashes, echo reverb.
+H: Swimmers are hard to read; the lifeguard chair gives an overview.
+V: Take a towel (SWIMMER) and lie on a lounger or swim.
+T: Water is Collide P (players swim, NPCs avoid); pool plant objective HO02 adds fog.
+@HOT_S_SPA
+O: Spa SERENITY: treatment beds, sauna (Hide), robe rack (SPA_GUEST disguise), wall fountain.
+L: Dim warm candle-like lights.
+M: Teak #8B5E3C, stone, white towels.
+S: Water fountain, soft music.
+H: Sauna is an obvious hide; steam blurs vision inside.
+V: Wear robe and lie on a treatment bed.
+T: Sauna hide: steam VFX when occupied (subtle).
+@HOT_O_HKSTOR
+O: Housekeeping main storage: linen shelving, hamper cart (Hide), HOUSEKEEPER uniform rack.
+L: Fluorescent.
+M: Vinyl, white linen.
+S: Washer rumble from below.
+H: Uniform pickup point.
+V: HOUSEKEEPER disguise lets you enter guest rooms naturally.
+T: -
+@HOT_LUGGAGE
+O: Luggage room: shelving and steamer trunk (Hide).
+L: Dim.
+M: Wood, leather cases.
+S: Quiet.
+H: Trunk hide.
+V: Trunk hide.
+T: -
+@HOT_BELL
+O: Bell desk storage behind reception: bell rack.
+L: Fluorescent.
+M: Brass luggage carts.
+S: Cart squeak.
+H: Staff zone.
+V: Push luggage cart (bellhop behaviour).
+T: -
+@HOT_ICE_GF
+O: Vending nook GF with ice/snack machines.
+L: Machine glow.
+M: Tile.
+S: Machine hum, can drop.
+H: Short dead-end nook.
+V: Buy snack idle.
+T: -
+@HOT_N_CORR
+O: GF service corridor (north strip) linking security, break room, lockers, engineering, plant, receiving.
+L: Fluorescent, one flicker.
+M: Concrete, pipes.
+S: Pipe hum.
+H: Staff spine; few NPCs.
+V: Disguised route to exits V1 and V2.
+T: Staff AccessZone.
+@HOT_RECEIVING
+O: Receiving dock room: pallet (Hide), keypad (HO09 input) for the roll-up door HD36 (exit V2).
+L: High-bay.
+M: Concrete, yellow markings.
+S: Roll-up door clatter.
+H: Exit V2 camp.
+V: Enter rota code (HO09).
+T: -
+@HOT_N_BREAK
+O: Employee break room: table, coffee station, staff rota board (HO09 code).
+L: Fluorescent.
+M: Laminate.
+S: Coffee machine.
+H: Survivors reading the rota stand still at a wall.
+V: Read rota (code for receiving keypad).
+T: Code randomised per round (seeded).
+@HOT_T_SEC
+O: Hotel security room: monitor wall, console (HO06 CCTV loop). Hunter spawn (holding room).
+L: Monitor glow, dark.
+M: Carpet, black consoles.
+S: Radio chatter.
+H: Start point; camera ability.
+V: HO06 loops cameras 30 s.
+T: Restricted; Hunter blackout during hiding phase.
+@HOT_LOCKERS
+O: Staff lockers: locker bank (Hide).
+L: Fluorescent.
+M: Blue lockers.
+S: Locker clank.
+H: Locker hide.
+V: Locker hide.
+T: -
+@HOT_ENGINEER
+O: Engineering workshop: workbench and fuse drawer (HO03 pickup).
+L: Workshop lamps.
+M: Steel, pegboard.
+S: Tool clatter.
+H: Fuse pickup point.
+V: Take fuse, carry to the AV rack on F2.
+T: Carried fuse is visible in hand.
+@HOT_PLANT
+O: Pool plant and east exit: pool pump (HO02) and emergency push-bar (exit V1 via HD37).
+L: Dim industrial.
+M: Steel tanks, blue pipes.
+S: Pump roar.
+H: Exit V1 camp.
+V: Shut pool pump (HO02).
+T: -
+@HOT_STAIR_A
+O: Stair A (west) B1-F4, enclosed fire stair.
+L: Dim fluorescent.
+M: Concrete, steel rail.
+S: Footstep echo.
+H: Echo reveals runners.
+V: Fast vertical travel without elevators.
+T: Rise 1, tread 1.5, width 8.
+@HOT_STAIR_B
+O: Stair B (east) B1-F4.
+L: Dim fluorescent.
+M: Concrete.
+S: Footstep echo.
+H: Echo.
+V: Vertical travel.
+T: -
+@HOT_ELEV_G*
+O: Guest elevator (GF-F4), 12 x 12 cab.
+L: Cab light warm.
+M: Brass, mirror.
+S: Ding, muzak.
+H: Wait at arrival.
+V: Ride with NPCs.
+T: Server-driven platform; doors open 3 s.
+@HOT_ELEV_SVC
+O: Service elevator B1-F4.
+L: Fluorescent cab.
+M: Steel.
+S: Motor whine.
+H: Staff only.
+V: Disguised vertical travel.
+T: Staff access.
+@HOT_GAL
+O: F2 gallery (lobby gallery) wrapping the lobby void on west, north and east sides; the imperial staircase side flights arrive here.
+L: Chandelier light from the lobby; picture lights over portraits (#FFE2B0).
+M: Burgundy carpet #7A1F2B, gold railings #C9A227 (height 3.5), cream wall panels.
+S: Lobby ambience rising (piano, bell, walla).
+H: Best overview of the lobby and staircase; watch the stair arrivals.
+V: Portrait Inspect idle; railing lean like NPCs.
+T: Railings collidable; waypoints keep 1-stud clearance.
+@HOT_K_HALL2
+O: F2 elevator hall: guest elevators, links to both stair cores, west and east corridors.
+L: Brass sconces.
+M: Carpet with gold pattern, mirror panels.
+S: Elevator ding, distant ballroom music.
+H: All elevator arrivals to F2 pass here.
+V: Step out with NPC groups heading to the ballroom.
+T: Same detail kit as GF elevator hall.
+@HOT_F2_WCORR
+O: F2 west corridor leading to the ballroom foyer, pantry and stair A.
+L: Sconces every 20 studs.
+M: Carpet runner, wallpaper.
+S: Ballroom music bleed (louder after HO07).
+H: Funnel toward the ballroom; easy to tail someone.
+V: Walk with gala-guest NPCs.
+T: -
+@HOT_F2_ECORR
+O: F2 east corridor to conference rooms A/B, business lounge, AV room and stair B.
+L: Sconces.
+M: Carpet runner.
+S: Quiet office ambience.
+H: Fewer NPCs than the west side.
+V: Conference NPCs move in groups at slideshow start (HO08).
+T: -
+@HOT_Q_BALLROOM
+O: Ballroom CRYSTAL HALL: stage, banquet tables, 30 x 30 dance floor, two chandeliers, DJ desk (HO07 gala music).
+L: Chandeliers; dimmed (Brightness 0.3) until the fuse HO03 is installed, then full.
+M: Parquet #A0785A, white table linen, crystal.
+S: Gala music after HO07; applause on stage events.
+H: Dancing crowd: look for dancers who stop when you approach.
+V: Dance emote on the dance floor; sit + eat at banquet tables.
+T: Dance floor is a decal region; NPCs choose Dance animation inside it.
+@HOT_Q_FOYER
+O: Ballroom pre-function foyer with sofa.
+L: Warm downlights.
+M: Carpet, velvet sofa #5B1E3A.
+S: Muffled music from the ballroom.
+H: Gate between corridor and ballroom.
+V: Sit and wait like a guest.
+T: -
+@HOT_Q_PANTRY
+O: Banquet pantry: shelving and food carts (Hide under cart); service door toward the service core.
+L: Bright fluorescent.
+M: Stainless steel.
+S: Trolley clatter, dishes.
+H: Staff zone - undisguised players are suspicious.
+V: Hide under a cart; CHEF disguise fits here.
+T: Staff AccessZone.
+@HOT_P_CONF_A
+O: Conference room A SUMMIT: 30-long table, wall screen.
+L: Office panels (#F4F7FF).
+M: Carpet tile #4A4F57, wood table.
+S: Projector fan.
+H: Seated NPCs during meetings.
+V: Sit at the table.
+T: -
+@HOT_P_CONF_B
+O: Conference room B HORIZON: table and projector laptop (HO08 slideshow).
+L: Lights dim to 40 % while the slideshow plays.
+M: Carpet tile, wood table.
+S: Slideshow chime and presenter voice loop (non-verbal synth).
+H: Dim room during HO08: get close to identify.
+V: Start slideshow: conference NPCs gather for 20 s (crowd cover).
+T: Obj_Slideshow triggers NPC gather event.
+@HOT_P_BIZ
+O: Business lounge: desk with PC, sofa.
+L: Warm task lamps.
+M: Leather, walnut.
+S: Keyboard clacks.
+H: One seated NPC usually; a second one may be a player.
+V: Use PC idle; sit on sofa.
+T: -
+@HOT_O_HK2
+O: Housekeeping closet F2 (supplies).
+L: Fluorescent.
+M: Wire shelving, white linen.
+S: -
+H: Staff zone; small, quick check.
+V: Disguised pass-through.
+T: Staff AccessZone.
+@HOT_AV
+O: AV equipment room: AV rack (HO03 fuse install point).
+L: Dark with LED indicators.
+M: Steel racks.
+S: Equipment fan hum.
+H: Survivors carrying the visible fuse come here.
+V: Install fuse (hold 4 s): restores ballroom and gallery lights.
+T: Obj_Fuse two-stage objective (pickup in HOT_ENGINEER).
+@HOT_NOOKW*
+O: Service nook west on each upper floor next to the service core.
+L: Single downlight.
+M: Vinyl.
+S: -
+H: Staff nook; dead-end.
+V: Short break from corridor sightlines (disguised).
+T: Staff AccessZone.
+@HOT_NOOKE2
+O: Vending nook F2.
+L: Machine glow.
+M: Tile.
+S: Machine hum.
+H: Dead-end nook.
+V: Buy snack idle.
+T: -
+@HOT_O_HK3
+O: Housekeeping closet F3 with long supply shelving.
+L: Fluorescent.
+M: Shelving, linen.
+S: -
+H: Staff zone.
+V: Linen bag for HO12 is taken from the cart here.
+T: -
+@HOT_O_HK4
+O: Housekeeping closet F4: supply shelving and master key hook (HO04 candidate B).
+L: Fluorescent.
+M: Shelving.
+S: Key jingle on pickup.
+H: Keycard candidate - check if seeded here.
+V: Take master key if seeded.
+T: -
+@HOT_CHUTE3
+O: Linen chute room F3 (HO12 drop point).
+L: Dim.
+M: Steel chute hatch.
+S: Bag whoosh down the shaft (audible in B1 laundry).
+H: Drop reveals position briefly (sound).
+V: Drop linen bag to complete HO12.
+T: Obj_ChuteDrop: bag must come from a HK cart.
+@HOT_CHUTE4
+O: Linen chute room F4 (alternative HO12 drop point).
+L: Dim.
+M: Steel chute hatch.
+S: Whoosh.
+H: As F3.
+V: As F3.
+T: -
+@HOT_NOOKE3
+O: Ice and vending F3.
+L: Machine glow.
+M: Tile.
+S: Ice clatter.
+H: Dead-end nook.
+V: Get-ice idle.
+T: -
+@HOT_NOOKE4
+O: Ice and vending F4.
+L: Machine glow.
+M: Tile.
+S: Ice clatter.
+H: Dead-end nook.
+V: Get-ice idle.
+T: -
+@HOT_H_*
+O: Standard guest room (template HT-STD): 20 wide, 30 deep (south rows) or 28 deep (north rows); bathroom pod by the door, wardrobe, armchair, desk + chair, king bed, two nightstands, wall TV.
+L: Warm bedside lamps + ceiling downlight; window daylight from the far wall.
+M: Carpet in floor accent (F3 #2E6E8E, F4 #B08D3C), wood furniture #8B5E3C, white bedding.
+S: TV murmur, AC hum.
+H: Check bathroom, wardrobe and under bed - three hides per room; 28 rooms = 84 hides, so use footsteps and door sounds.
+V: HOUSEKEEPER disguise makes entering rooms natural; NPC guests also enter rooms.
+T: Generated by tools/gen_hotel_rooms.py; north rows rotated 180 deg; room door at XMin + 15.
+@HOT_I_SUITE_W
+O: Suite 411 AURORA (west end F4): lounge with sofa and coffee table, grand piano, bar, king bed (Hide under), tub, wardrobe (Hide), wall safe (HO04 candidate C).
+L: Warm lamps, city-night window glow.
+M: Cream carpet, black lacquer piano, marble bar.
+S: Piano idle music when played.
+H: Two hides + safe; big room, check corners.
+V: Crack safe (3-digit dial minigame) if seeded; play piano idle.
+T: -
+@HOT_I_SUITE_E
+O: Suite 412 SOLSTICE (east end F4): lounge, telescope, bar, bed (Hide under), tub, wardrobe (Hide).
+L: Warm lamps.
+M: Cream carpet, brass telescope.
+S: Quiet.
+H: Two hides.
+V: Telescope LookThrough gives zoom view out of the window (flavour).
+T: -
+@HOT_U_GARAGE
+O: Service garage B1: parked van (cover), gate control box (HO11) that opens the ramp gate (exit V3).
+L: Sodium vapour lights (#FFB347), dim.
+M: Concrete, oil stains, yellow bollards.
+S: Engine drip, fan.
+H: Van gives cover - walk around it.
+V: HO11 opens exit V3 early (still locked until escape phase).
+T: -
+@HOT_U_SPINE
+O: B1 service spine linking garage, laundry, storage and the service core.
+L: Fluorescent.
+M: Concrete, pipes.
+S: Pipe hum.
+H: Staff zone; long sightline.
+V: Disguised route.
+T: Staff AccessZone.
+@HOT_M_LAUNDRY
+O: Laundry: washers, dryers, folding table, linen cart (Hide), steam press (HO10).
+L: Bright fluorescent.
+M: Steel machines, tile.
+S: Washer rumble (masks footsteps 25 studs).
+H: Noise masks approach: visual check needed.
+V: Fix steam valve (HO10); hide in linen cart.
+T: Chute bags (HO12) land here.
+@HOT_U_MECH
+O: Boiler and mechanical room.
+L: Dim with boiler glow.
+M: Steel, insulation.
+S: Boiler roar.
+H: Large machine blocks view.
+V: Pass-through only.
+T: -
+@HOT_U_STORE
+O: General storage with crate stack (Hide).
+L: Dim.
+M: Wood crates.
+S: -
+H: Crate hide.
+V: Crate hide.
+T: -
+@HOT_U_LINEN
+O: Linen store with shelving.
+L: Dim.
+M: Shelving, linen.
+S: -
+H: Small room.
+V: Pass-through.
+T: -
+@HOT_U_NCORR
+O: B1 north corridor linking generator, waste, cold storage and wine cellar.
+L: Dim fluorescent.
+M: Concrete.
+S: Generator bleed.
+H: Few NPCs; anyone here is suspect.
+V: Disguised route.
+T: Staff AccessZone.
+@HOT_U_GEN
+O: Generator room (HO01 restart).
+L: Red pulse while off.
+M: Steel, grating.
+S: Loud restart (alerts Hunter, radius 120).
+H: Restart pings location.
+V: Restart generator (3-step minigame).
+T: Obj_Generator.
+@HOT_U_WASTE
+O: Waste room with bin row.
+L: Dim.
+M: Concrete.
+S: -
+H: Dead-end.
+V: Pass-through.
+T: -
+@HOT_U_COLD
+O: Cold storage with shelving.
+L: Cold blue (#BFE3F0).
+M: Steel.
+S: Refrigeration hum.
+H: Dead-end.
+V: -
+T: -
+@HOT_U_WINE
+O: Wine cellar with long wine rack (Hide behind).
+L: Low warm (#FFB870).
+M: Brick, oak racks.
+S: Silence (footsteps loud).
+H: Quiet room - footsteps give players away.
+V: Hide behind the rack.
+T: -
+@HOT_U_RAMP
+O: Garage ramp from B1 (Y -16 at X -120) to grade (Y 0 at X -200); exit V3 at the top.
+L: Sodium lights.
+M: Concrete with grooves.
+S: Wind at the top.
+H: Long open ramp: no cover.
+V: Exit V3 when the gate is open.
+T: Ramp is a single wedge part 80 long.
+@HOT_X_DRIVE
+O: Driveway and porte-cochere: fountain, canopy, limousine; main escape zone V5 beyond lobby doors HD01-HD03.
+L: Sunlight.
+M: Paving #BDB6A8, gold canopy trim.
+S: Fountain splash, traffic.
+H: Main door camp.
+V: Main exit.
+T: EscapeZone 40 x 10 x 10.
+@HOT_X_SVCYARD
+O: Service yard behind receiving; escape zone V2 (door HD36).
+L: Sunlight.
+M: Concrete.
+S: Truck idle.
+H: Receiving camp.
+V: Exit V2 (needs HO09 code earlier for the roll-up door).
+T: -
+@HOT_X_EPAD
+O: East fire exit pad beyond the pool plant (exit V1, door HD37).
+L: Sunlight.
+M: Concrete.
+S: -
+H: Plant room camp.
+V: Exit V1.
+T: -
+@HOT_X_TERRACE
+O: Restaurant terrace beyond HD12 (exit V4).
+L: Sunlight.
+M: Stone deck.
+S: Birds.
+H: Restaurant camp.
+V: Exit V4.
+T: -
+@HOT_X_RAMPTOP
+O: Top of the garage ramp (exit V3).
+L: Sunlight.
+M: Concrete.
+S: Wind.
+H: Long ramp sightline.
+V: Exit V3.
+T: -
+@HOT_J_CORR3
+O: F3 guest corridor (10 wide, Z -20..-10) serving rooms 301-318, housekeeping closet, chute room and ice nook.
+L: Sconces every 20 studs (#FFE2B0).
+M: Carpet runner, wallpaper accent #2E6E8E.
+S: Muffled TVs behind doors; door click sounds.
+H: Long corridor: open doors in sequence; HK cart is a hide.
+V: Enter a room like a guest; hide in the HK cart hamper.
+T: Room doors at room XMin + 15.
+@HOT_J_CORR4
+O: F4 guest corridor serving rooms 401-410 and suites 411/412.
+L: Sconces.
+M: Carpet runner, accent #B08D3C.
+S: Quiet; suite piano audible when played.
+H: Both suites at the corridor ends are dead-ends.
+V: Walk with guest NPCs to rooms.
+T: -

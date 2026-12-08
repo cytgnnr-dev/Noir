@@ -1,0 +1,321 @@
+# Area notes THE MUSEUM (HALCYON MUSEUM). Keys: O L M S H V T X
+@MUS_B_LOBBY
+O: Rotunda lobby: north band 100 x 20 (Z 40..60) plus central hall 60 x 50 (Z 60..110) under a coffered dome to Y 64; statue THE WAYFARER, reception desk, two grand stairs (24 risers) to the mezzanine, grand doors UD01 (exit Q1).
+L: Oculus light shaft (Beam) onto the statue, statue lantern PointLight (#FFD27A), wall uplights; bright centre, darker under the stairs.
+M: Marble #E8DCC8 and #F4F1EA, compass-rose floor mosaic in gold #C9A227, bronze statue #8C6A3F, walnut reception.
+S: Large-hall reverb, crowd walla, footsteps on marble (louder than carpet), reception bell.
+H: Mezzanine above gives a full view; grand doors are the main final-phase camp.
+V: Get-map idle at reception; NPC tour groups start here (R_U01, R_U07).
+T: Grand stair parts are walkable steps; arrivals on mezzanine at Z 57.
+@MUS_UF_MEZZ
+O: Rotunda mezzanine (UF, Z 40..60) with balustrade; connects grand stairs, Dino balcony (UU01), Art Gallery (UU02) and the Vault door (UU03).
+L: Dome light from above; wall sconces.
+M: Marble, balustrade height 3.5.
+S: Lobby reverb from below.
+H: Overlooks the whole lobby; central junction of UF.
+V: Railing lean idle; walk with NPCs to the gallery.
+T: Balustrade X -21.8..21.8 leaves stair arrivals open.
+@MUS_D_DINO
+O: Dinosaur Hall 100 x 140, ceiling 40: T-REX APEX, BRACHIOSAURUS TITAN (to Y 38), triceratops, stegosaurus, raptor diorama, ankylosaurus, fossil dig pit (MU02), hanging pteranodons, balcony posts at X -62; exit Q5 via UD34.
+L: Dramatic spots on skeletons (SpotLight 45 deg #FFF1D6), dim floor between exhibits; T-rex roar event flickers lights.
+M: Dark slate floor #3A3F47, bone #D8CFC0, sand pit #E3C98F, fern set dressing.
+S: Ambient jungle bed (-20 dB), T-rex roar every 60 s (camera shake within 30 studs), kids walla.
+H: Huge hall with many sightline breaks; the balcony overlooks it from UF.
+V: Look-at-exhibit idles everywhere; dig at the pit (MU02); roar event covers running.
+T: Skeletons are MeshParts with simplified collision boxes (Box fidelity).
+@MUS_D_BALC
+O: Dino Hall overlook balcony (UF, 12 wide along X -62..-50) with railing and a viewing binocular.
+L: Spill light from the hall spots.
+M: Steel deck, railing #3A3F47.
+S: Hall ambience from below.
+H: Overview of the whole Dino Hall: Hunter favourite.
+V: Binocular LookThrough idle; dead-end to the north.
+T: Railing at X -62; posts below support it.
+@MUS_E_ANCIENT
+O: Ancient History Hall 100 x 100: temple gate pillars with lintel, sarcophagus case, KAELITH calendar stone (MU05), pottery cases, bronze warriors, floor mosaic; exit Q3 via UD35.
+L: Warm amber spots (#FFC27A), dark corners.
+M: Sandstone #C9A66B, slate floor, glass cases.
+S: Wind/flute ambient bed (non-melodic), stone grind when rings turn.
+H: Gate funnels movement; warrior statues look like standing people at distance.
+V: Align calendar rings (MU05); statues give pose cover.
+T: Calendar stone minigame: 3 rings, 6 positions each, seeded solution.
+@MUS_F_SPACE
+O: Space Hall 100 x 112, ceiling 40: rocket AURORA V (38 tall), lunar lander HERON, rover PATHMAKER, walk-through station module (Hide), hanging orbiter KESTREL, planet plinths, spacesuit cases, mission control (MU03).
+L: Dark hall with starfield ceiling (Neon #0B1026), blue spots on exhibits.
+M: Black floor #111318, white rocket, gold foil lander.
+S: Low synth drone, countdown + steam during MU03.
+H: Dark hall: rely on movement; module interior is a hide.
+V: Launch sim (MU03) fills the hall with smoke for 15 s (vision cover).
+T: Smoke is ParticleEmitter with low count on Low quality; module Hide_Tunnel.
+@MUS_H_SCIENCE
+O: Interactive Science Hall 100 x 70: Foucault pendulum, plasma orb (MU11), wind tunnel, bubble lab, mirror light maze (Hide), gear wall.
+L: Bright cool (#EAF6FF) with coloured accents per station.
+M: Rubber floor tiles, acrylic, brushed steel.
+S: Plasma crackle, wind tunnel roar (masks footsteps 20 studs), bubbles pop.
+H: Light maze shows 4 mirror copies of whoever is inside.
+V: Use stations like NPC kids; maze hide.
+T: Pendulum bob Collide P (players pass, NPCs avoid).
+@MUS_I_GIFT
+O: Gift shop: souvenir wall shelf, display table, giant plush T-rex (Hide), till (MU12 keycard).
+L: Bright retail.
+M: Light wood #C8A27A, plush green.
+S: Shop music low.
+H: Plush hide is obvious.
+V: Browse; take keycard from the till drawer (MU12) - opens Restricted doors.
+T: Entry from lobby UD02 and from Dino Hall UD07.
+@MUS_J_CAFE
+O: Cafe FOSSIL & FOAM: counter with pastry case, three bistro tables.
+L: Warm pendants.
+M: Wood #8B5E3C, black metal chairs.
+S: Espresso machine, cups.
+H: Seated NPCs.
+V: Order and sit (Sit + Eat).
+T: -
+@MUS_STAIR_W
+O: Staff stair west (B1, GF, UF), enclosed.
+L: Dim fluorescent.
+M: Concrete, yellow nosings.
+S: Footstep echo.
+H: Echo reveals runners.
+V: Connects spine, science hall, B1 and UF staff areas.
+T: Staff access: suspicion without disguise.
+@MUS_STAIR_E
+O: Staff stair east (B1, GF, UF).
+L: Dim fluorescent.
+M: Concrete.
+S: Footstep echo.
+H: Echo.
+V: Connects science hall, space hall, B1 and UF staff areas.
+T: Staff access.
+@MUS_GUARD
+O: Guard post: desk + radio, GUARD uniform locker.
+L: Fluorescent.
+M: Vinyl, grey lockers.
+S: Radio chatter.
+H: Uniform pickup point.
+V: GUARD disguise: patrol routes (R_U08) let a disguised survivor walk anywhere public.
+T: Staff access.
+@MUS_FIRSTAID
+O: First aid room with curtained cot (Hide behind curtain).
+L: Clinical white.
+M: White tile, blue curtain.
+S: Quiet.
+H: Curtain hide.
+V: Curtain hide.
+T: -
+@MUS_N_STAFF
+O: GF staff corridor (Z -70..-58) linking stairs, guard, first aid, lockers, freight, electrical.
+L: Fluorescent.
+M: Vinyl, painted block.
+S: Pipe hum.
+H: Staff spine; few NPCs.
+V: Disguised route.
+T: Staff AccessZone.
+@MUS_LOCKERS
+O: Staff lockers and break: locker bank (Hide), break table, DOCENT blazer rack.
+L: Fluorescent.
+M: Blue lockers #5A7D9A.
+S: Locker clank.
+H: Uniform pickup point.
+V: DOCENT disguise; locker hide.
+T: -
+@MUS_FREIGHT
+O: Freight elevator 16 x 16 (B1, GF, UF).
+L: Cab fluorescent.
+M: Steel.
+S: Motor whine.
+H: Arrival ambush.
+V: Fast staff vertical travel.
+T: Server platform; doors UB06/UB13 (B1), UD22 (GF), UU13 (UF).
+@MUS_ELECTRICAL
+O: Electrical room: main breaker panel (MU01).
+L: Dim, orange panel light.
+M: Steel cabinets.
+S: Transformer buzz; breaker clunk on reset (audible 60 studs).
+H: Objective camp.
+V: Reset breakers (MU01).
+T: -
+@MUS_N_SVC
+O: North service corridor (Z -110..-102) from restoration to Space Hall; exit Q4 at the east end (UD27).
+L: Fluorescent.
+M: Concrete.
+S: Pipe hum.
+H: Exit Q4 camp; long sightline.
+V: Disguised route to Q4.
+T: Staff AccessZone.
+@MUS_K_LOAD
+O: Loading bay and crate storage: shipping crates (Hide), forklift, keypad (MU09) for roll-up door UD32 (exit Q2).
+L: High-bay.
+M: Concrete, yellow markings.
+S: Roll-up rattle.
+H: Exit Q2 camp.
+V: Enter archive code at keypad (MU09).
+T: -
+@MUS_L_RESTORE
+O: Restoration workshop: easel with damaged painting (MU04), fossil prep bench, lab-coat hooks (CONSERVATOR disguise).
+L: Daylight lamps + UV lamp.
+M: Wood, white walls.
+S: Quiet tools.
+H: MU04 needs a walk to the Art Gallery afterwards (carry painting visible).
+V: CONSERVATOR disguise; restore painting.
+T: -
+@MUS_SPINE
+O: West staff spine (Z -38..-30) linking Dino Hall (UD33), loading, restoration and stair W.
+L: Fluorescent.
+M: Concrete.
+S: Pipe hum.
+H: Staff spine.
+V: Disguised route.
+T: Staff AccessZone.
+@MUS_O_ARCHIVE
+O: Underground archives (B1): rolling stacks west and east, terminal (MU07 search records -> MU09 code).
+L: Motion lights (turn on near players/NPCs).
+M: Grey steel stacks #8D8F91.
+S: Stack crank creaks.
+H: Stacks create narrow aisles; motion lights reveal movement.
+V: Search records (MU07).
+T: Motion lights are client-side tweens triggered by proximity.
+@MUS_O_READING
+O: Archive reading room with reading table and green lamps.
+L: Green banker lamps.
+M: Dark wood.
+S: Silence.
+H: Quiet room.
+V: Read idle.
+T: -
+@MUS_B1_CORR
+O: B1 corridor (Z -70..-58) linking stairs, freight, archives, deep storage, cold vault, pump room.
+L: Dim fluorescent.
+M: Concrete.
+S: Drips.
+H: Few NPCs.
+V: Disguised route.
+T: Staff AccessZone.
+@MUS_K_DEEP
+O: Deep storage: crate stacks (Hide), mummy crate (Hide, lid creaks).
+L: Dark.
+M: Wood crates.
+S: Creaks.
+H: Many hides.
+V: Crate hides.
+T: -
+@MUS_O_COLD
+O: Fossil cold vault (VaultDoor UB10, Restricted): plaster fossil jackets on racks.
+L: Cold blue.
+M: Concrete, plaster.
+S: Refrigeration hum.
+H: Dead-end vault.
+V: Restricted - keycard needed.
+T: -
+@MUS_PUMP
+O: Pump room: sump pumps (MU08 drain).
+L: Dim.
+M: Steel pipes.
+S: Pump gurgle.
+H: Objective camp.
+V: Drain sump (MU08).
+T: -
+@MUS_G_ART
+O: Art Gallery (UF) 100 x 100: freestanding partition walls, benches, two sculptures, paintings on walls and partitions (one is the MU04 forgery slot).
+L: Gallery track spots (#FFF6E6), even.
+M: White walls, oak floor.
+S: Quiet, footsteps loud.
+H: Partitions block sightlines; quiet room reveals running.
+V: Sit on bench and look at art.
+T: -
+@MUS_P_VAULT
+O: Restricted exhibition THE OBSIDIAN VAULT: HEART OF VELLMAR gem in a laser case (MU10), laser floor grid, four relic pedestals.
+L: Dark with red laser lines.
+M: Obsidian black #1A1A1A, glass.
+S: Laser hum; alarm on beam break.
+H: Laser break pings the Hunter.
+V: Vault heist (MU10) when lasers are off (4 s cycle).
+T: Entry via VaultDoor UU03 and keycard door UU04.
+@MUS_UF_STAFF
+O: UF staff corridor (Z -30..-20) linking vault (UU04), security, curator and stairs.
+L: Fluorescent.
+M: Vinyl.
+S: Quiet.
+H: Staff only.
+V: Disguised route.
+T: Staff AccessZone.
+@MUS_M_SEC
+O: Security control room: CCTV monitor wall, console (MU06 loop footage). Hunter spawn (holding room).
+L: Monitor glow.
+M: Carpet, black consoles.
+S: Radio chatter.
+H: Start point; camera ability.
+V: Loop footage (MU06) - risky.
+T: Keycard doors UU09/UU10; Hunter blackout during hiding phase.
+@MUS_CURATOR
+O: Curator office: desk and globe.
+L: Desk lamp.
+M: Wood.
+S: Clock tick.
+H: Small room.
+V: Pass-through.
+T: -
+@MUS_UF_NCORR
+O: UF north corridor linking offices, server room, freight and stairs.
+L: Fluorescent.
+M: Carpet tile.
+S: Quiet.
+H: Staff only.
+V: Disguised route.
+T: Staff AccessZone.
+@MUS_OFFICES
+O: Administration offices: desk pods.
+L: Office panels.
+M: Carpet tile.
+S: Keyboard clacks.
+H: Seated office NPCs.
+V: Sit at desk.
+T: -
+@MUS_SERVER
+O: Server room (keycard door UU14): server racks.
+L: Dark with LED blink.
+M: Steel racks.
+S: Fan hum.
+H: Dead-end.
+V: -
+T: -
+@MUS_X_PLAZA
+O: Museum plaza with portico columns, front steps and HALCYON MUSEUM letters; main escape zone Q1.
+L: Sunlight.
+M: Marble, paving.
+S: Pigeons, traffic.
+H: Grand door camp.
+V: Main exit.
+T: EscapeZone 60 x 10 x 20.
+@MUS_X_DOCK
+O: Loading dock apron with art transport truck; escape zone Q2 (UD32).
+L: Sunlight.
+M: Concrete.
+S: Truck idle.
+H: Loading bay camp.
+V: Exit Q2.
+T: -
+@MUS_X_EPAD_E
+O: East fire exit pad beyond Ancient Hall (exit Q3, UD35).
+L: Sunlight.
+M: Concrete.
+S: -
+H: Ancient hall camp.
+V: Exit Q3.
+T: -
+@MUS_X_EPAD_NE
+O: North-east service exit pad (exit Q4, UD27).
+L: Sunlight.
+M: Concrete.
+S: -
+H: Service corridor camp.
+V: Exit Q4.
+T: -
+@MUS_X_EPAD_W
+O: West fire exit pad beyond Dino Hall (exit Q5, UD34).
+L: Sunlight.
+M: Concrete.
+S: -
+H: Dino hall camp.
+V: Exit Q5.
+T: -

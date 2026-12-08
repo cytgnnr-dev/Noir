@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="840" font-family="Arial" font-size="9">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="20" font-size="16" font-weight="bold">BLEND IN - GRAND HOTEL - floor F4 (Y=56) - north up, 1 stud = 3 px, grid 10 studs</text>
+<line x1="30.0" y1="60.0" x2="30.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="60.0" y1="60.0" x2="60.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="90.0" y1="60.0" x2="90.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="120.0" y1="60.0" x2="120.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="150.0" y1="60.0" x2="150.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="180.0" y1="60.0" x2="180.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="210.0" y1="60.0" x2="210.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="240.0" y1="60.0" x2="240.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="270.0" y1="60.0" x2="270.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="300.0" y1="60.0" x2="300.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="330.0" y1="60.0" x2="330.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="360.0" y1="60.0" x2="360.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="390.0" y1="60.0" x2="390.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="420.0" y1="60.0" x2="420.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="450.0" y1="60.0" x2="450.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="480.0" y1="60.0" x2="480.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="510.0" y1="60.0" x2="510.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="540.0" y1="60.0" x2="540.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="570.0" y1="60.0" x2="570.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="600.0" y1="60.0" x2="600.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="630.0" y1="60.0" x2="630.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="660.0" y1="60.0" x2="660.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="690.0" y1="60.0" x2="690.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="720.0" y1="60.0" x2="720.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="750.0" y1="60.0" x2="750.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="780.0" y1="60.0" x2="780.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="810.0" y1="60.0" x2="810.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="840.0" y1="60.0" x2="840.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="870.0" y1="60.0" x2="870.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="900.0" y1="60.0" x2="900.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="930.0" y1="60.0" x2="930.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="960.0" y1="60.0" x2="960.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="990.0" y1="60.0" x2="990.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1020.0" y1="60.0" x2="1020.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="1050.0" y1="60.0" x2="1050.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1080.0" y1="60.0" x2="1080.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1110.0" y1="60.0" x2="1110.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1140.0" y1="60.0" x2="1140.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1170.0" y1="60.0" x2="1170.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="1200.0" y1="60.0" x2="1200.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1230.0" y1="60.0" x2="1230.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1260.0" y1="60.0" x2="1260.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1290.0" y1="60.0" x2="1290.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1320.0" y1="60.0" x2="1320.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="60.0" x2="1320.0" y2="60.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="90.0" x2="1320.0" y2="90.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="120.0" x2="1320.0" y2="120.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="150.0" x2="1320.0" y2="150.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="180.0" x2="1320.0" y2="180.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="210.0" x2="1320.0" y2="210.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="240.0" x2="1320.0" y2="240.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="270.0" x2="1320.0" y2="270.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="300.0" x2="1320.0" y2="300.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="330.0" x2="1320.0" y2="330.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="360.0" x2="1320.0" y2="360.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="390.0" x2="1320.0" y2="390.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="420.0" x2="1320.0" y2="420.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="450.0" x2="1320.0" y2="450.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="480.0" x2="1320.0" y2="480.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="510.0" x2="1320.0" y2="510.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="540.0" x2="1320.0" y2="540.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="570.0" x2="1320.0" y2="570.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="600.0" x2="1320.0" y2="600.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="630.0" x2="1320.0" y2="630.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="660.0" x2="1320.0" y2="660.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="690.0" x2="1320.0" y2="690.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="720.0" x2="1320.0" y2="720.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="750.0" x2="1320.0" y2="750.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="780.0" x2="1320.0" y2="780.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="810.0" x2="1320.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<text x="722.0" y="358.0" fill="#999">0,0</text>
+<rect x="540.0" y="216.0" width="54" height="84" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="846.0" y="216.0" width="54" height="84" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="657.0" y="264.0" width="36" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="702.0" y="264.0" width="36" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="747.0" y="264.0" width="36" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="702.0" y="216.0" width="36" height="36" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="480.0" y="300.0" width="480" height="30" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="594.0" y="216.0" width="108" height="48" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="738.0" y="216.0" width="108" height="48" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="594.0" y="264.0" width="63" height="36" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="783.0" y="264.0" width="63" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="480.0" y="216.0" width="60" height="84" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="480.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="540.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="600.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="660.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="720.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="780.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="840.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="900.0" y="330.0" width="60" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="900.0" y="216.0" width="60" height="84" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="360.0" y="216.0" width="120" height="204" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="960.0" y="216.0" width="120" height="204" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<text x="567.0" y="258.0" text-anchor="middle" fill="#234" font-size="8">STAIR_A</text>
+<text x="873.0" y="258.0" text-anchor="middle" fill="#234" font-size="8">STAIR_B</text>
+<text x="675.0" y="282.0" text-anchor="middle" fill="#234" font-size="8">ELEV_G1</text>
+<text x="720.0" y="282.0" text-anchor="middle" fill="#234" font-size="8">ELEV_G2</text>
+<text x="765.0" y="282.0" text-anchor="middle" fill="#234" font-size="8">ELEV_G3</text>
+<text x="720.0" y="234.0" text-anchor="middle" fill="#234" font-size="8">ELEV_SVC</text>
+<text x="720.0" y="315.0" text-anchor="middle" fill="#234" font-size="8">J_CORR4</text>
+<text x="648.0" y="240.0" text-anchor="middle" fill="#234" font-size="8">O_HK4</text>
+<text x="792.0" y="240.0" text-anchor="middle" fill="#234" font-size="8">CHUTE4</text>
+<text x="625.5" y="282.0" text-anchor="middle" fill="#234" font-size="8">NOOKW4</text>
+<text x="814.5" y="282.0" text-anchor="middle" fill="#234" font-size="8">NOOKE4</text>
+<text x="510.0" y="258.0" text-anchor="middle" fill="#234" font-size="8">H_401</text>
+<text x="510.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_402</text>
+<text x="570.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_403</text>
+<text x="630.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_404</text>
+<text x="690.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_405</text>
+<text x="750.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_406</text>
+<text x="810.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_407</text>
+<text x="870.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_408</text>
+<text x="930.0" y="375.0" text-anchor="middle" fill="#234" font-size="8">H_409</text>
+<text x="930.0" y="258.0" text-anchor="middle" fill="#234" font-size="8">H_410</text>
+<text x="420.0" y="318.0" text-anchor="middle" fill="#234" font-size="8">I_SUITE_W</text>
+<text x="1020.0" y="318.0" text-anchor="middle" fill="#234" font-size="8">I_SUITE_E</text>
+<line x1="559.5" y1="300.0" x2="574.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="567.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H401</text>
+<line x1="865.5" y1="300.0" x2="880.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="873.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H402</text>
+<line x1="666.0" y1="300.0" x2="684.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="675.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H403</text>
+<line x1="711.0" y1="300.0" x2="729.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="720.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H404</text>
+<line x1="756.0" y1="300.0" x2="774.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="765.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H405</text>
+<line x1="702.0" y1="225.0" x2="702.0" y2="243.0" stroke="#e08a00" stroke-width="4"/>
+<text x="705.0" y="234.0" fill="#e08a00" font-size="7">H406</text>
+<line x1="618.0" y1="264.0" x2="633.0" y2="264.0" stroke="#e08a00" stroke-width="4"/>
+<text x="625.5" y="261.0" fill="#e08a00" font-size="7" text-anchor="middle">H407</text>
+<line x1="618.0" y1="300.0" x2="633.0" y2="300.0" stroke="#e08a00" stroke-width="4"/>
+<text x="625.5" y="297.0" fill="#e08a00" font-size="7" text-anchor="middle">H408</text>
+<line x1="807.0" y1="300.0" x2="822.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="814.5" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H409</text>
+<line x1="807.0" y1="264.0" x2="822.0" y2="264.0" stroke="#e08a00" stroke-width="4"/>
+<text x="814.5" y="261.0" fill="#e08a00" font-size="7" text-anchor="middle">H410</text>
+<line x1="517.5" y1="300.0" x2="532.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="525.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H411</text>
+<line x1="517.5" y1="330.0" x2="532.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="525.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H412</text>
+<line x1="577.5" y1="330.0" x2="592.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="585.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H413</text>
+<line x1="637.5" y1="330.0" x2="652.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="645.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H414</text>
+<line x1="697.5" y1="330.0" x2="712.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="705.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H415</text>
+<line x1="757.5" y1="330.0" x2="772.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="765.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H416</text>
+<line x1="817.5" y1="330.0" x2="832.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="825.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H417</text>
+<line x1="877.5" y1="330.0" x2="892.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="885.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H418</text>
+<line x1="937.5" y1="330.0" x2="952.5" y2="330.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="945.0" y="327.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H419</text>
+<line x1="937.5" y1="300.0" x2="952.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="945.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">H420</text>
+<line x1="480.0" y1="306.0" x2="480.0" y2="324.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="483.0" y="315.0" fill="#2a9d3c" font-size="7">H421</text>
+<line x1="960.0" y1="306.0" x2="960.0" y2="324.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="963.0" y="315.0" fill="#2a9d3c" font-size="7">H422</text>
+<rect x="480.0" y="303.0" width="480.0" height="24.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_C4_RUNNER Carpet runner (Gold damask)</title></rect>
+<rect x="825.0" y="265.5" width="18.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_ICE4 Ice machine</title></rect>
+<rect x="786.0" y="217.5" width="12.0" height="3.0" fill="#e74c3c" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_CHUTE4_H Laundry chute hatch</title></rect>
+<rect x="603.0" y="217.5" width="90.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_HK4_CART Linen shelving</title></rect>
+<rect x="628.5" y="250.5" width="3.0" height="3.0" fill="#e74c3c" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_HK4_KEY Master key candidate (hook)</title></rect>
+<rect x="402.0" y="384.0" width="36.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_SOFA L-sofa (Aurora suite)</title></rect>
+<rect x="411.0" y="364.5" width="18.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_COFFEE Coffee table (onyx)</title></rect>
+<rect x="372.0" y="333.0" width="18.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_PIANO White grand piano</title></rect>
+<rect x="441.0" y="400.5" width="30.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_BAR Suite wet bar</title></rect>
+<rect x="387.0" y="222.0" width="36.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_BED Canopy king bed</title></rect>
+<rect x="444.0" y="222.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_TUB Jacuzzi tub</title></rect>
+<rect x="361.5" y="264.0" width="7.5" height="24.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SW_WARD Walk-in wardrobe unit</title></rect>
+<rect x="361.5" y="313.5" width="6.0" height="3.0" fill="#e74c3c" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SW_SAFE Wall safe (master key candidate)</title></rect>
+<rect x="1002.0" y="384.0" width="36.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_SOFA L-sofa (Solstice suite)</title></rect>
+<rect x="1011.0" y="364.5" width="18.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_COFFEE Coffee table (travertine)</title></rect>
+<rect x="1054.5" y="340.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_TELESCOPE Brass telescope at window</title></rect>
+<rect x="969.0" y="400.5" width="30.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_BAR Suite wet bar</title></rect>
+<rect x="1017.0" y="222.0" width="36.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_BED Platform king bed</title></rect>
+<rect x="972.0" y="222.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_TUB Freestanding tub</title></rect>
+<rect x="1071.0" y="264.0" width="7.5" height="24.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_SE_WARD Walk-in wardrobe unit</title></rect>
+<rect x="481.5" y="268.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="531.0" y="271.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_WARD Wardrobe (double door)</title></rect>
+<rect x="487.5" y="256.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_ARMCH Armchair</title></rect>
+<rect x="531.0" y="252.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_DESK Writing desk + lamp</title></rect>
+<rect x="525.0" y="258.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_DCHAIR Desk chair</title></rect>
+<rect x="495.0" y="217.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_BED King bed (hide under)</title></rect>
+<rect x="486.0" y="217.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_NS_W Nightstand + lamp</title></rect>
+<rect x="528.0" y="217.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R401_NS_E Nightstand + phone</title></rect>
+<rect x="486.0" y="267.6" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R401_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="481.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="531.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_WARD Wardrobe (double door)</title></rect>
+<rect x="487.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_ARMCH Armchair</title></rect>
+<rect x="531.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_DESK Writing desk + lamp</title></rect>
+<rect x="525.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_DCHAIR Desk chair</title></rect>
+<rect x="495.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_BED King bed (hide under)</title></rect>
+<rect x="486.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_NS_W Nightstand + lamp</title></rect>
+<rect x="528.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R402_NS_E Nightstand + phone</title></rect>
+<rect x="486.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R402_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="541.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="591.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_WARD Wardrobe (double door)</title></rect>
+<rect x="547.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_ARMCH Armchair</title></rect>
+<rect x="591.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_DESK Writing desk + lamp</title></rect>
+<rect x="585.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_DCHAIR Desk chair</title></rect>
+<rect x="555.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_BED King bed (hide under)</title></rect>
+<rect x="546.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_NS_W Nightstand + lamp</title></rect>
+<rect x="588.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R403_NS_E Nightstand + phone</title></rect>
+<rect x="546.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R403_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="601.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="651.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_WARD Wardrobe (double door)</title></rect>
+<rect x="607.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_ARMCH Armchair</title></rect>
+<rect x="651.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_DESK Writing desk + lamp</title></rect>
+<rect x="645.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_DCHAIR Desk chair</title></rect>
+<rect x="615.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_BED King bed (hide under)</title></rect>
+<rect x="606.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_NS_W Nightstand + lamp</title></rect>
+<rect x="648.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R404_NS_E Nightstand + phone</title></rect>
+<rect x="606.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R404_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="661.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="711.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_WARD Wardrobe (double door)</title></rect>
+<rect x="667.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_ARMCH Armchair</title></rect>
+<rect x="711.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_DESK Writing desk + lamp</title></rect>
+<rect x="705.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_DCHAIR Desk chair</title></rect>
+<rect x="675.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_BED King bed (hide under)</title></rect>
+<rect x="666.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_NS_W Nightstand + lamp</title></rect>
+<rect x="708.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R405_NS_E Nightstand + phone</title></rect>
+<rect x="666.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R405_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="721.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="771.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_WARD Wardrobe (double door)</title></rect>
+<rect x="727.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_ARMCH Armchair</title></rect>
+<rect x="771.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_DESK Writing desk + lamp</title></rect>
+<rect x="765.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_DCHAIR Desk chair</title></rect>
+<rect x="735.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_BED King bed (hide under)</title></rect>
+<rect x="726.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_NS_W Nightstand + lamp</title></rect>
+<rect x="768.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R406_NS_E Nightstand + phone</title></rect>
+<rect x="726.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R406_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="781.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="831.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_WARD Wardrobe (double door)</title></rect>
+<rect x="787.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_ARMCH Armchair</title></rect>
+<rect x="831.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_DESK Writing desk + lamp</title></rect>
+<rect x="825.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_DCHAIR Desk chair</title></rect>
+<rect x="795.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_BED King bed (hide under)</title></rect>
+<rect x="786.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_NS_W Nightstand + lamp</title></rect>
+<rect x="828.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R407_NS_E Nightstand + phone</title></rect>
+<rect x="786.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R407_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="841.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="891.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_WARD Wardrobe (double door)</title></rect>
+<rect x="847.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_ARMCH Armchair</title></rect>
+<rect x="891.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_DESK Writing desk + lamp</title></rect>
+<rect x="885.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_DCHAIR Desk chair</title></rect>
+<rect x="855.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_BED King bed (hide under)</title></rect>
+<rect x="846.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_NS_W Nightstand + lamp</title></rect>
+<rect x="888.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R408_NS_E Nightstand + phone</title></rect>
+<rect x="846.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R408_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="901.5" y="331.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="951.0" y="340.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_WARD Wardrobe (double door)</title></rect>
+<rect x="907.5" y="364.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_ARMCH Armchair</title></rect>
+<rect x="951.0" y="360.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_DESK Writing desk + lamp</title></rect>
+<rect x="945.0" y="366.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_DCHAIR Desk chair</title></rect>
+<rect x="915.0" y="382.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_BED King bed (hide under)</title></rect>
+<rect x="906.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_NS_W Nightstand + lamp</title></rect>
+<rect x="948.0" y="412.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R409_NS_E Nightstand + phone</title></rect>
+<rect x="906.0" y="361.5" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R409_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="901.5" y="268.5" width="27.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_BATH Bathroom pod (shower, WC, sink)</title></rect>
+<rect x="951.0" y="271.5" width="7.5" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_WARD Wardrobe (double door)</title></rect>
+<rect x="907.5" y="256.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_ARMCH Armchair</title></rect>
+<rect x="951.0" y="252.0" width="7.5" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_DESK Writing desk + lamp</title></rect>
+<rect x="945.0" y="258.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_DCHAIR Desk chair</title></rect>
+<rect x="915.0" y="217.5" width="30.0" height="36.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_BED King bed (hide under)</title></rect>
+<rect x="906.0" y="217.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_NS_W Nightstand + lamp</title></rect>
+<rect x="948.0" y="217.5" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R410_NS_E Nightstand + phone</title></rect>
+<rect x="906.0" y="267.6" width="18.0" height="0.8999999999999999" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_R410_TV Wall TV (on bathroom pod back)</title></rect>
+<rect x="837.0" y="312.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S10 Survivor spawn 10</title></rect>
+<rect x="417.0" y="312.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S11 Survivor spawn 11</title></rect>
+<rect x="1017.0" y="312.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S12 Survivor spawn 12</title></rect>
+<line x1="720.0" y1="282.0" x2="720.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="720.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_EL2_F4</title></circle>
+<line x1="567.0" y1="258.0" x2="567.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="567.0" cy="258.0" r="2.2" fill="#1f6fd1"><title>H_SA_F4</title></circle>
+<line x1="873.0" y1="258.0" x2="873.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="873.0" cy="258.0" r="2.2" fill="#1f6fd1"><title>H_SB_F4</title></circle>
+<line x1="495.0" y1="315.0" x2="525.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="495.0" y1="315.0" x2="420.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="495.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_SW</title></circle>
+<line x1="525.0" y1="315.0" x2="567.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="525.0" y1="315.0" x2="525.0" y2="348.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="525.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_65</title></circle>
+<line x1="567.0" y1="315.0" x2="645.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="567.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_A</title></circle>
+<line x1="645.0" y1="315.0" x2="720.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="645.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_25</title></circle>
+<line x1="720.0" y1="315.0" x2="765.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="720.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_C</title></circle>
+<line x1="765.0" y1="315.0" x2="873.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="765.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_15</title></circle>
+<line x1="873.0" y1="315.0" x2="945.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="873.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_B</title></circle>
+<line x1="945.0" y1="315.0" x2="1020.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="945.0" y1="315.0" x2="945.0" y2="282.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="945.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_C4_75</title></circle>
+<line x1="525.0" y1="348.0" x2="513.0" y2="366.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="525.0" cy="348.0" r="2.2" fill="#1f6fd1"><title>H_R402_D</title></circle>
+<circle cx="513.0" cy="366.0" r="2.2" fill="#1f6fd1"><title>H_R402_I</title></circle>
+<line x1="945.0" y1="282.0" x2="933.0" y2="264.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="945.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_R410_D</title></circle>
+<circle cx="933.0" cy="264.0" r="2.2" fill="#1f6fd1"><title>H_R410_I</title></circle>
+<line x1="420.0" y1="315.0" x2="420.0" y2="351.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="420.0" y1="315.0" x2="420.0" y2="270.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="420.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_SW_C</title></circle>
+<circle cx="420.0" cy="351.0" r="2.2" fill="#1f6fd1"><title>H_SW_LIV</title></circle>
+<circle cx="420.0" cy="270.0" r="2.2" fill="#1f6fd1"><title>H_SW_BED</title></circle>
+<line x1="1020.0" y1="315.0" x2="1020.0" y2="351.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="1020.0" y1="315.0" x2="1020.0" y2="270.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="1020.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_SE_C</title></circle>
+<circle cx="1020.0" cy="351.0" r="2.2" fill="#1f6fd1"><title>H_SE_LIV</title></circle>
+<circle cx="1020.0" cy="270.0" r="2.2" fill="#1f6fd1"><title>H_SE_BED</title></circle>
+<g transform="translate(1090.0,720.0)" font-size="10"><rect width="250" height="110" fill="#fff" stroke="#999"/><rect x="8" y="8" width="12" height="8" fill="#e9f2fb" stroke="#333"/><text x="26" y="16">Public room</text><rect x="8" y="22" width="12" height="8" fill="#fdf1dc" stroke="#333"/><text x="26" y="30">Staff room</text><rect x="8" y="36" width="12" height="8" fill="#f9dede" stroke="#333"/><text x="26" y="44">Restricted room</text><rect x="8" y="50" width="12" height="8" fill="#e2f6e6" stroke="#333"/><text x="26" y="58">Exterior / escape</text><rect x="130" y="8" width="12" height="8" fill="#8e44ad"/><text x="148" y="16">Hiding spot</text><rect x="130" y="22" width="12" height="8" fill="#e74c3c"/><text x="148" y="30">Objective</text><rect x="130" y="36" width="12" height="8" fill="#27ae60"/><text x="148" y="44">Spawn</text><circle cx="136" cy="54" r="3" fill="#1f6fd1"/><text x="148" y="58">NPC waypoint</text><line x1="8" y1="76" x2="20" y2="76" stroke="#2a9d3c" stroke-width="4"/><text x="26" y="80">Door public</text><line x1="8" y1="92" x2="20" y2="92" stroke="#e08a00" stroke-width="4"/><text x="26" y="96">Door staff</text><line x1="130" y1="76" x2="142" y2="76" stroke="#c0392b" stroke-width="4"/><text x="148" y="80">Door restricted</text><line x1="130" y1="92" x2="142" y2="92" stroke="#7d3cc0" stroke-width="4"/><text x="148" y="96">Door locked/exit</text></g>
+</svg>

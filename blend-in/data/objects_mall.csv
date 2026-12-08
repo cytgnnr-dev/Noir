@@ -86,7 +86,7 @@ MALL,MALL_E_TRASH_01,MALL_E_FOOD,Tray return + trash station,Fixture,2,4,2,45,2,
 MALL,MALL_E_TRASH_03,MALL_E_FOOD,Trash bin,Prop,2,4,2,100,2,-3,0,Metal,#2E3138,Y,,,1,0,0,
 MALL,MALL_E_K1_COUNTER,MALL_E_K1,Serving counter BURGER BARN,Fixture,16,4,3,55,2,-86,0,SmoothPlastic,#C0392B,Y,Order,FoodCounter,1,0,0,Menu board above
 MALL,MALL_E_K2_COUNTER,MALL_E_K2,Serving counter NOODLE NOVA,Fixture,16,4,3,79,2,-86,0,SmoothPlastic,#E67E22,Y,Order,FoodCounter,1,0,0,
-MALL,MALL_E_K3_COUNTER,MALL_E_K3,Serving counter PIZZA PLANET PIE,Fixture,16,4,3,103,2,-86,0,SmoothPlastic,#27AE60,Y,Order,FoodCounter,1,0,0,
+MALL,MALL_E_K3_COUNTER,MALL_E_K3,Serving counter SLICE ORBIT,Fixture,16,4,3,103,2,-86,0,SmoothPlastic,#27AE60,Y,Order,FoodCounter,1,0,0,
 MALL,MALL_E_K4_COUNTER,MALL_E_K4,Serving counter TACO TORNADO,Fixture,16,4,3,127,2,-86,0,SmoothPlastic,#FFC845,Y,Order,FoodCounter,1,0,0,
 MALL,MALL_E_K5_COUNTER,MALL_E_K5,Serving counter SWIRL SCOOPS,Fixture,16,4,3,151,2,-86,0,SmoothPlastic,#E84393,Y,Order,FoodCounter,1,0,0,
 MALL,MALL_E_K1_FRIDGE,MALL_E_K1,Kitchen fridge,Fixture,4,8,3,43.5,4,-98,0,Metal,#B8BDC4,Y,,,1,0,0,

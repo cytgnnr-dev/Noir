@@ -1,0 +1,482 @@
+# Area notes MEGA MALL. Keys: O overview, L lighting, M materials, S sound, H hunter, V survivor, T technical, X consistency.
+@MALL_A_VEST
+O: Glass airlock between plaza and entrance hall; two sliding double doors on the outer wall (exit K5 when opened by escape logic).
+L: Daylight through glass; 2 recessed downlights (Brightness 1, Range 16, #FFF4E0).
+M: Glass walls (Transparency 0.6), Granite floor #6B6F75, black coir mat decal.
+S: Automatic door whoosh on open; outside traffic ambience bleeds in (-12 dB).
+H: Natural choke point in final escape; standing here sees the whole hall.
+V: Only route to exit K5; arriving here early just exposes you.
+T: Doors are Locked until escape phase; doors use TweenService slide 0.6 s; server-authoritative.
+@MALL_A_HALL
+O: Double-height entrance hall with info desk and directory; first space every round starts near.
+L: Large skylight band + 6 pendant lights (#FFF1D6, Brightness 1.2); bright and even (no shadows to hide in).
+M: Polished granite floor #D9D4CC with brass inlay; white plaster walls; info desk walnut #5C3A21.
+S: Crowd walla loop (stereo, -14 dB), info desk bell, occasional PA chime from MO10.
+H: High NPC density; watch for players who stop at the directory repeatedly or walk against flow.
+V: Easy blend (NPC idles at directory/bench); ATM and bench give natural idle animations.
+T: Spawns NPC staff at info desk; directory interaction opens map UI (client only).
+@MALL_BLOOM
+O: Florist shop in a south-west nook off the entrance hall; dense flower stands.
+L: Warm spot lights on stands (SpotLight 30 deg, #FFE3B0); slightly dim corners.
+M: Wood stands #8B5E3C, terracotta pots, green foliage MeshParts (low poly, 1 texture atlas).
+S: Soft acoustic music loop from shop speaker, water spray hiss every 20 s.
+H: Narrow aisles: easy to corner someone; check behind the flower arch.
+V: Flower arch and stands break line of sight from the hall.
+T: Foliage uses CanCollide false + invisible collision box; RenderFidelity Automatic.
+@MALL_BOOKS
+O: Bookstore PAGETURN in south-east nook; shelves and a reading armchair.
+L: Warm reading lamps (PointLight Range 10); darker than the hall.
+M: Wood shelves #6E4B2E, carpet #4A3B5C, book spines via one texture.
+S: Quiet; page-turn foley near NPCs; muffled hall ambience.
+H: NPCs sit/read here for long times; a player reading too short or too long stands out.
+V: Sit on armchair (Sit waypoint) and use the Read emote.
+T: Bookshelf books are a single MeshPart per shelf (draw-call budget).
+@MALL_B_ATRIUM
+O: Central two-storey hall 80 x 140 with PRISM FOUNTAIN, 4 escalators, kiosks, columns at X +-20; void open to the skylight at Y 48.
+L: Daylight from skylight (ShadowMap); 2 large pendant rings; fountain underwater lights cycling 60 s.
+M: Terrazzo floor #E8E2D6 with teal stripes, brushed steel escalators, glass balustrades above.
+S: Fountain water loop (3D, RollOff 40), escalator hum, crowd walla, kiosk vendor barks.
+H: Best overview from bridges above; escalators are predictable choke points.
+V: Biggest NPC crowd; follow an NPC route loop to blend; kiosks give stop points.
+T: Escalators are conveyor parts (AssemblyLinearVelocity) - collision group Escalator; NPCs path via landing waypoints only.
+X: Escalator footprints exempt from door-clearance check (they are not doors).
+@MALL_B_NLAND
+O: North landing GF beside elevator and stair core; fire alarm panel (MO02).
+L: Fluorescent strips (#EAF2FF); emergency sign glow green.
+M: Vinyl tile #BFC3C7, painted block walls #D8D8D0.
+S: Elevator ding, stair door slams.
+H: Fire panel objective makes survivors stop here; watch it.
+V: Elevator and stair give two escape directions.
+T: Fire panel triggers sprinkler VFX (client) + alarm sound 10 s when completed.
+@MALL_ELEV
+O: Glass passenger elevator shaft 12 x 12 between GF and UF.
+L: Cab light #FFFFFF; glass lets Hunter see inside.
+M: Glass + steel #B8BDC4.
+S: Motor hum, ding at arrival.
+H: Glass cab: anyone inside is visible from atrium; ambush at arrival.
+V: Fast vertical move but exposed; NPCs also use it so it is not suspicious.
+T: Elevator is a server-driven platform (PrismaticConstraint); doors open 3 s; capacity 6.
+@MALL_STAIR_N
+O: Enclosed stair core north (GF-UF), rise 20 in 2 flights.
+L: Dim fluorescent (#D8E4FF Brightness 0.6).
+M: Concrete #8D8F91, steel handrail yellow #FFC845.
+S: Echoing footsteps (reverb SoundGroup).
+H: Footstep echo reveals runners; dead-end risk for survivors.
+V: Shortest route to UF security side; use when escalators are watched.
+T: Stairs are wedge+part steps (rise 1, tread 1.5).
+@MALL_WC_N
+O: Public restrooms north; stalls and sinks.
+L: Cool white (#F0F6FF).
+M: Ceramic tile #E6EEF2, stainless sinks.
+S: Hand dryer, flushing loops.
+H: NPCs spawn/leave here; a player loitering here too long is suspicious.
+V: Stall doors close; short-term hiding is allowed but not a Hide object (Hunter can open).
+T: NPC spawn point in WC (NPCs appear as if leaving the restroom).
+@MALL_JANITOR
+O: Small janitor closet near the service corridor; cart and mop sink.
+L: Single bare bulb (PointLight #FFE9B0) - darkest GF room.
+M: Concrete floor, painted shelving.
+S: Dripping tap loop.
+H: Staff access: non-STAFF players entering raise suspicion.
+V: Janitor cart can be pushed as a disguise prop (JANITOR role).
+T: Staff door penalty handled by AccessZone volume.
+@MALL_C_CLOTH
+O: Clothing store THREADLINE 70 x 64: window platform, mannequins, round racks, wall racks, counter, fitting cabins.
+L: Track spots on racks (#FFF3E0), bright window display.
+M: Light oak floor #C8A27A, white walls, black metal racks.
+S: Pop music from store speakers (in-store only, RollOff 30), hanger clinks.
+H: Mannequins look like players at distance; check fitting cabins.
+V: Fitting cabin = Hide spot; mannequin poses provide cover; Pose emote near mannequins.
+T: Mannequins are R15 rigs with fixed pose (same look as NPC bodies).
+@MALL_C_STOR
+O: Clothing stockroom behind the shop; shelving, boxes, keycard candidate spot (MO05).
+L: Fluorescent, dimmer.
+M: Concrete, cardboard boxes #B98A54.
+S: Muffled store music.
+H: Staff room; keycard spot draws survivors.
+V: Box pile hide spot.
+T: Keycard spot active only if chosen by seed.
+@MALL_W_PASS
+O: West passage from atrium to parking lobby.
+L: Even fluorescent ceiling panels.
+M: Terrazzo, signage panels.
+S: Echo of footsteps; parking ambience bleeds.
+H: Long straight corridor - running players very visible.
+V: NPC traffic to parking gives cover.
+T: -
+@MALL_J_LOBBY
+O: Parking lobby with ticket machine (MO03) and bench; leads to the parking lot through door MD21 (exit K4).
+L: Daylight via glass front, cool tone.
+M: Glass, concrete floor #A7A9AC.
+S: Car engines, beeps from outside.
+H: Ticket machine objective draws survivors; doorway sightline to parking.
+V: Benches let you wait like an NPC.
+T: Barrier MO04 is outside in MALL_X_PARK.
+@MALL_WC_W
+O: Restrooms west near parking.
+L: Cool white.
+M: Tile.
+S: Dryer, flush.
+H: NPC spawn location.
+V: Brief break from sightlines.
+T: NPC spawn.
+@MALL_F_SUPER
+O: Supermarket FRESHWAY: aisle shelving, checkouts, fridges, produce, freezer island.
+L: Very bright flat fluorescent (#F7FAFF Brightness 1.4) - no shadows.
+M: Vinyl tile #EDEDED, coloured shelf edges #2E8B57.
+S: Fridge hum, scanner beeps at checkout, trolley wheels.
+H: Aisles create long sightlines; checkout area is a choke point.
+V: Shopping basket prop; NPCs browse aisles constantly; receipt printer MO09. Door MD23 on the west wall is exit K3 to the service yard.
+T: Shelf contents are one MeshPart per shelf; StreamingEnabled model per aisle row.
+@MALL_F_STOR
+O: Supermarket stockroom with racks and pallet hide.
+L: Dim fluorescent.
+M: Concrete, pallets wood.
+S: Compressor hum.
+H: Dead-end; check behind pallets.
+V: Pallet hide spot.
+T: -
+@MALL_F_OFFICE
+O: Small supermarket office.
+L: Desk lamp.
+M: Carpet tile.
+S: Phone ring occasional.
+H: Staff room.
+V: Quick shortcut.
+T: -
+@MALL_D_ELEC
+O: Electronics store VOLTEDGE: TV wall, phone and laptop tables, game kiosk, headphone bar.
+L: Cool LED (#DDEBFF) plus TV wall glow cycling colours.
+M: Glossy white floor #F2F2F2, black fixtures.
+S: Demo video audio from TV wall, game kiosk beeps.
+H: TV wall back-light silhouettes people standing in front of it.
+V: Use game kiosk (Play emote) or headphone bar to idle.
+T: TV wall uses SurfaceGui with low-res looping texture animation (client).
+@MALL_D_STOR
+O: Electronics stockroom; router (MO12) and keycard candidate.
+L: Dim.
+M: Concrete, metal shelving.
+S: Server fan.
+H: Two objectives here - patrol point.
+V: Router objective (hold 6 s).
+T: -
+@MALL_E_PASS
+O: East passage linking the atrium to the east wing (toys, pets, books side) and the east exit corridor.
+L: Recessed fluorescent panels (#F4F7FF Brightness 1); no dark corners.
+M: Terrazzo #E8E2D6, wall signage panels #2E3138.
+S: Food-court clatter bleeds from the north; footstep echo.
+H: Long straight sightline from the atrium: a running player is obvious.
+V: Walk with NPC flow toward the food court or toy store; do not stop mid-corridor.
+T: No objects; circulation only. Keep 16-stud clear width for NPC crowds.
+@MALL_K_EXITE
+O: East exit corridor ending at fire door MD35 (exit K1) with emergency push-bar.
+L: Low fluorescent + green exit sign glow (SurfaceLight #3CFF7A).
+M: Painted concrete block #CFCFC4, vinyl floor #9EA3A8.
+S: Push-bar alarm horn when used in the final phase (3D, 80 studs).
+H: Classic exit camp in the final phase: dead-end corridor.
+V: Exit K1 opens only when escape logic opens it; arrive with NPC cover, not alone.
+T: ExitDoorController listens to RoundManager.ExitsOpened; push-bar is a ProximityPrompt (HoldDuration 1).
+@MALL_TOYS
+O: Toy store TOYVANA: perimeter shelves, walk-in mascot costume BRICKY BEAR (Hide).
+L: Bright primary-colour spots; window display lit.
+M: Rubber floor tiles in red/blue/yellow, plastic shelving.
+S: Music box loop, random toy squeaks.
+H: Always check the mascot; a mascot that moves when nobody is near is a player.
+V: Hide in the mascot suit (Hide_Mascot lets you walk slowly while hidden, 6 studs/s).
+T: Mascot hide is a wearable accessory model; walking speed clamp server-side.
+@MALL_WC_E
+O: Public restrooms east.
+L: Cool white (#F0F6FF).
+M: Ceramic tile #E6EEF2.
+S: Hand dryer, flush.
+H: NPCs spawn here (they appear to exit the restroom).
+V: Short break from sightlines; not a Hide object.
+T: NPC spawn point for east-wing NPCs.
+@MALL_SVC
+O: Service corridor (8 wide) behind kitchens and storage; links lockers, mech, waste, freight, janitor.
+L: Dim fluorescent, one fixture flickers (scripted every 7-11 s).
+M: Bare concrete #8D8F91, painted pipes (red fire main, blue water).
+S: Pipe hum, distant generator; footsteps echo.
+H: Few NPCs - anyone here is suspect unless wearing STAFF/JANITOR disguise.
+V: Fast hidden route between staff rooms; use only disguised.
+T: Whole room is a Staff AccessZone (suspicion meter +); exit sign wall decal.
+@MALL_I_STOR
+O: Central storage 100 x 30: wall racks, pallet and crate hides, forklift, package pickup (MO08); door MD56 is exit K2 to the dock.
+L: High-bay lights (Brightness 0.8); dark aisles between racks.
+M: Concrete with yellow floor markings, steel racks #3A5F8F, pallets wood.
+S: Forklift reverse beeps (prop idle), compressor hum.
+H: Several hides close together: sweep systematically; exit K2 is here too.
+V: Crate and pallet hides; package delivery to MALL_FREIGHT.
+T: Forklift is static Prop (no driving).
+@MALL_WASTE
+O: Waste and recycling room: compactor and dumpster hide.
+L: Single caged light, dim.
+M: Concrete, green dumpster #2E6B3F.
+S: Compactor crunch every 30 s (masks footsteps).
+H: The dumpster is an obvious hide; open it.
+V: Dumpster hide (Hide_Crate).
+T: -
+@MALL_LOCKERS
+O: Staff locker room: locker bank hide, bench, STAFF uniform rack.
+L: Fluorescent #EAF2FF.
+M: Blue lockers #5A7D9A, tile floor.
+S: Locker clank on open/close.
+H: Watch the uniform rack; a new STAFF NPC appearing from here may be a player.
+V: Take STAFF uniform (staff doors stop raising suspicion); locker hide.
+T: DisguiseUniform swaps clothing to NPC staff outfit; 1 uniform per survivor per round.
+@MALL_MECH
+O: Mechanical and generator room: generator objective MO01, electrical panel.
+L: Red pulse warning light while generator is off; normal fluorescent after restart.
+M: Steel grating floor, grey machinery #5F6670.
+S: Generator chug; restart is a loud event (alerts Hunter, radius 120).
+H: Generator restart pings its location: go now.
+V: Do MO01 early or as a decoy while others work elsewhere.
+T: Obj_Generator: 3-step minigame (prime, choke, pull), 8 s total.
+@MALL_FREIGHT
+O: Freight office: package drop-off desk (MO08 end) and keycard candidate C.
+L: Desk lamp + fluorescent.
+M: Carpet tile #6E737A, steel desk.
+S: Label printer chirp.
+H: MO08 end point - survivors must arrive carrying the package (visible prop).
+V: Deliver package; check keycard spot if seeded here.
+T: Carrying a package shows a box in hand (visible to Hunter).
+@MALL_JANITOR
+O: Small janitor closet off the service corridor: cart and mop sink.
+L: Single bare bulb (PointLight #FFE9B0) - darkest GF room.
+M: Concrete floor, painted shelving.
+S: Dripping tap loop.
+H: Staff access: non-disguised players entering raise suspicion.
+V: Push the janitor cart (JANITOR role behaviour).
+T: Staff door penalty via AccessZone volume.
+@MALL_G_BALC_W
+O: West UF balcony (20 wide) along the atrium void with shopfronts behind.
+L: Daylight from the skylight; shopfront glow.
+M: Glass railing (height 3.5), terrazzo, brushed steel cap.
+S: Atrium ambience rising from below (fountain, crowd).
+H: Overlook of the whole atrium; watch escalator arrivals.
+V: Bench idle; lean-on-railing emote is common for NPCs.
+T: Railings are collidable; NPC waypoints keep 1 stud from them.
+@MALL_G_BALC_E
+O: East UF balcony mirroring the west one.
+L: Daylight; shopfront glow.
+M: Glass railing, terrazzo.
+S: Atrium ambience.
+H: Overlook of atrium and food court entry.
+V: Bench idle, railing lean.
+T: Same as west balcony.
+@MALL_G_BRIDGE_N
+O: North bridge over the void with a coin telescope (zoom view).
+L: Daylight.
+M: Glass deck edges, terrazzo deck.
+S: Wind chime from the SKY BALLOONS sculpture.
+H: Telescope gives a zoomed view (any player can use it; Hunter benefits most).
+V: Crossing point between balconies; also a sightline risk.
+T: ZoomView: client camera FOV 30 for 6 s, cooldown 10 s.
+@MALL_G_BRIDGE_C
+O: Centre bridge with the four escalator landings.
+L: Daylight.
+M: Glass railings.
+S: Escalator hum.
+H: Every escalator rider arrives here: ambush point.
+V: Step off and keep walking - standing at landings is suspicious.
+T: Bridge door openings reduced (widths 9/7/9) to stay inside balcony bounds.
+@MALL_G_BRIDGE_S
+O: South bridge near the lounge.
+L: Daylight.
+M: Glass railings.
+S: Lounge music faint.
+H: Sightline down to entrance hall.
+V: Quiet crossing.
+T: -
+@MALL_G_LOUNGE
+O: Skyline lounge above the entrance hall: sofas, table, plants.
+L: Warm downlights (#FFE2B8).
+M: Carpet #3B4A5A, leather sofas #5C3A21.
+S: Soft lounge music.
+H: NPCs sit for long periods; a seated player is hard to tell apart - use behaviour (no idle actions).
+V: Sit idle; overlooks entrance hall for final phase.
+T: Seats via SeatController.
+@MALL_G_NLAND
+O: North landing UF next to stair core and elevator; corridor to security and office.
+L: Fluorescent.
+M: Vinyl #BFC3C7.
+S: Elevator ding, stair doors.
+H: Gate to security room; survivors heading for MO06 pass here.
+V: Use elevator or stair to break pursuit.
+T: -
+@MALL_H_SEC
+O: Security room: monitor wall, console (MO06 CCTV loop), key rack; Hunter spawn (holding room during hiding phase).
+L: Dark room lit by monitor glow (#7FB2FF).
+M: Carpet #2E3138, black consoles.
+S: Radio chatter loop.
+H: Start point; camera ability via console when no survivor is looping footage.
+V: MO06 loops footage for 30 s (Hunter cameras off) - very risky room.
+T: Access Restricted (keycard MO05); during hiding phase Hunter screen is black and doors locked.
+@MALL_OFFICE
+O: Mall management office: PA console (MO10) and keycard candidate D.
+L: Office ceiling panels.
+M: Carpet tile, desks #C8A27A.
+S: Phone rings.
+H: MO10 announcement plays map-wide, revealing that someone is in the office.
+V: PA announcement makes NPCs walk toward the entrance hall for 20 s (crowd cover).
+T: Obj_PA triggers NPC crowd event.
+@MALL_G_STRIDE
+O: Sports store STRIDE: racks, round rack, treadmill.
+L: Bright white.
+M: Rubber floor #2B2B2B, neon green accents.
+S: Treadmill whirr.
+H: Treadmill runner may be a player using it to look busy.
+V: Treadmill run idle; racks block view.
+T: -
+@MALL_G_LUMEN
+O: Home store LUMEN HOME: sofa, display bed (hide under), lamp display.
+L: Warm table lamps.
+M: Wood floor #B08D57.
+S: Quiet.
+H: Check under the display bed.
+V: Bed hide; sit on sofa.
+T: -
+@MALL_G_ARCADE
+O: Arcade NEONBYTE: two cabinet rows, claw machine, prize counter (MO11 fuse pickup).
+L: Dark room with neon (#FF2D95 / #00E5FF); strobe off by default.
+M: Black carpet with neon print.
+S: Loud arcade bleeps (masks footsteps within 30 studs).
+H: Silhouettes hard to read; walk the rows.
+V: Play-cabinet emote; claim fuse at prize counter.
+T: Max 8 SurfaceLights in this room (performance).
+@MALL_G_GLOW
+O: Beauty store GLOW: island counter and mirror wall.
+L: Bright mirror lights.
+M: White gloss floor, pink accents #E8A0BF.
+S: Soft pop.
+H: Mirror wall shows people behind you.
+V: Browse idle at island.
+T: Mirror is a reflective decal (no real reflection).
+@MALL_G_VELVET
+O: Jewelry store VELVET: display cases and a wall safe (prop).
+L: Spotlit cases, dark room.
+M: Velvet #5B1E3A, brass trims.
+S: Quiet chime when entering.
+H: Small room, one entrance: easy check.
+V: Browse cases.
+T: -
+@MALL_G_CINEMA
+O: Cinema lobby STARLIGHT: concession counter, ticket podium, fusebox (MO11 install), poster wall.
+L: Dim with marquee bulbs; goes dark until MO11 is done.
+M: Red carpet #8E1B2C, gold trims.
+S: Popcorn machine pops; trailer audio muffled.
+H: Dark until fuse inserted; check corners.
+V: Insert fuse: lights + music return (crowd NPCs gather for 20 s).
+T: -
+@MALL_G_CAFE
+O: Cafe CLOUD NINE: counter and tables.
+L: Warm pendants.
+M: Wood tables #8B5E3C.
+S: Espresso machine.
+H: Seated NPCs.
+V: Sit + drink emote.
+T: -
+@MALL_G_KIDS
+O: Play zone TINY TOWN: climbing structure and ball pit (both Hide).
+L: Bright pastel.
+M: Soft foam floor, plastic.
+S: Kids laughter loop.
+H: Ball pit hide is obvious: check it.
+V: Ball pit / play structure hide.
+T: -
+@MALL_X_PLAZA
+O: Entrance plaza south of the mall: main escape zone K5 beyond vestibule doors MD01-MD03.
+L: Sunlight (Lighting ClockTime 14).
+M: Paving #BDB6A8, steel bollards, concrete planters.
+S: Traffic, birds.
+H: Last-chance camp at the vestibule.
+V: Main exit.
+T: EscapeZone part 60 x 10 x 20 (invisible, CanCollide false, Touched on server).
+@MALL_X_PARK
+O: Parking lot west: barrier (MO04), booth, parked car rows, fence; escape zone K4 via MD21.
+L: Sunlight; car reflections.
+M: Asphalt #3A3A3A, white line decals.
+S: Car alarm chirps.
+H: Open space: easy spotting.
+V: Raise barrier (MO04) from the lot side.
+T: Fence is Exterior collider bounding the playable lot.
+@MALL_X_YARD
+O: West service yard beyond the supermarket door MD23 (exit K3).
+L: Sunlight, shadows from building.
+M: Concrete, chain-link.
+S: Dumpster lids rattle.
+H: Supermarket choke point.
+V: Exit K3.
+T: EscapeZone.
+@MALL_X_DOCK
+O: Loading dock apron north of storage (exit K2) with parked truck.
+L: Sunlight.
+M: Concrete, yellow bumpers.
+S: Truck idle.
+H: Storage choke point.
+V: Exit K2.
+T: EscapeZone; truck is a collider prop.
+@MALL_X_EPAD
+O: East fire exit pad beyond MD35 (exit K1).
+L: Sunlight.
+M: Concrete.
+S: -
+H: Dead-end corridor approach.
+V: Exit K1.
+T: EscapeZone 18 x 10 x 22.
+@MALL_PETS
+O: Pet shop PAWS & CO.: aquarium wall, cage stack, counter.
+L: Aquarium blue glow (SurfaceLight #3FA9F5) plus warm ceiling.
+M: Laminate floor #C9B79C, glass tanks.
+S: Barks, bird chirps, bubble loop.
+H: Aquarium glow back-lights anyone standing in front of it.
+V: Look-at-aquarium idle is a common NPC action.
+T: Bubbles are a low-rate ParticleEmitter (Rate 4), disabled on Low quality.
+@MALL_E_FOOD
+O: Food court seating hall 120 x 84: three rows of table sets; five kitchen counters (K1-K5) on the north wall.
+L: Warm pendants over tables (#FFE0B0); bright counters.
+M: Wood-look tile #A0785A, coloured counter fronts per brand.
+S: Cutlery clatter, crowd walla, fryer sizzle near kitchens.
+H: Seated NPCs always eat; a seated player without the Eat emote stands out.
+V: Sit + Eat emote at tables blends best; order at counters.
+T: Table sets expanded by Count/Step; seats are Seat parts enabled by SeatController.
+@MALL_E_K1
+O: Kitchen 1 BURGER BARN (16 deep behind its counter).
+L: Bright kitchen strip lights.
+M: Stainless steel, red tile #C0392B.
+S: Grill sizzle.
+H: Staff zone: undisguised players raise suspicion.
+V: Shortcut to the service corridor when disguised.
+T: Counter faces the food court; back door to MALL_SVC.
+@MALL_E_K2
+O: Kitchen 2 NOODLE NOVA.
+L: Bright strip lights.
+M: Steel, teal tile #1FA3A3.
+S: Wok clang, steam hiss.
+H: Staff zone.
+V: Disguised shortcut.
+T: Same layout as K1.
+@MALL_E_K3
+O: Kitchen 3 SLICE ORBIT with the gas valve objective (MO07) on the pizza oven.
+L: Orange oven glow (PointLight #FF8A3D).
+M: Brick oven, steel counters.
+S: Oven roar; valve squeal on completion.
+H: Objective camp spot; only one way in from the food court plus the service door.
+V: Close gas valve MO07 (hold 5 s).
+T: Obj_GasValve.
+@MALL_E_K4
+O: Kitchen 4 TACO TORNADO.
+L: Bright strip lights.
+M: Steel, yellow tile #F1C40F.
+S: Fryer bubbling.
+H: Staff zone.
+V: Disguised shortcut.
+T: Same layout as K1.
+@MALL_E_K5
+O: Kitchen 5 SWIRL SCOOPS (ice cream).
+L: Pastel neon sign.
+M: Steel, pink tile #F5A6C8.
+S: Freezer hum.
+H: Staff zone.
+V: Disguised shortcut.
+T: Same layout as K1.

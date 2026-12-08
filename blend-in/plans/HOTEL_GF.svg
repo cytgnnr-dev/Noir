@@ -1,0 +1,446 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="840" font-family="Arial" font-size="9">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="20" font-size="16" font-weight="bold">BLEND IN - GRAND HOTEL - floor GF (Y=0) - north up, 1 stud = 3 px, grid 10 studs</text>
+<line x1="30.0" y1="60.0" x2="30.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="60.0" y1="60.0" x2="60.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="90.0" y1="60.0" x2="90.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="120.0" y1="60.0" x2="120.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="150.0" y1="60.0" x2="150.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="180.0" y1="60.0" x2="180.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="210.0" y1="60.0" x2="210.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="240.0" y1="60.0" x2="240.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="270.0" y1="60.0" x2="270.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="300.0" y1="60.0" x2="300.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="330.0" y1="60.0" x2="330.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="360.0" y1="60.0" x2="360.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="390.0" y1="60.0" x2="390.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="420.0" y1="60.0" x2="420.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="450.0" y1="60.0" x2="450.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="480.0" y1="60.0" x2="480.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="510.0" y1="60.0" x2="510.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="540.0" y1="60.0" x2="540.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="570.0" y1="60.0" x2="570.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="600.0" y1="60.0" x2="600.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="630.0" y1="60.0" x2="630.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="660.0" y1="60.0" x2="660.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="690.0" y1="60.0" x2="690.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="720.0" y1="60.0" x2="720.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="750.0" y1="60.0" x2="750.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="780.0" y1="60.0" x2="780.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="810.0" y1="60.0" x2="810.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="840.0" y1="60.0" x2="840.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="870.0" y1="60.0" x2="870.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="900.0" y1="60.0" x2="900.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="930.0" y1="60.0" x2="930.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="960.0" y1="60.0" x2="960.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="990.0" y1="60.0" x2="990.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1020.0" y1="60.0" x2="1020.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="1050.0" y1="60.0" x2="1050.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1080.0" y1="60.0" x2="1080.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1110.0" y1="60.0" x2="1110.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1140.0" y1="60.0" x2="1140.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1170.0" y1="60.0" x2="1170.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="1200.0" y1="60.0" x2="1200.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1230.0" y1="60.0" x2="1230.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1260.0" y1="60.0" x2="1260.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1290.0" y1="60.0" x2="1290.0" y2="810.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="1320.0" y1="60.0" x2="1320.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="60.0" x2="1320.0" y2="60.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="90.0" x2="1320.0" y2="90.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="120.0" x2="1320.0" y2="120.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="150.0" x2="1320.0" y2="150.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="180.0" x2="1320.0" y2="180.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="210.0" x2="1320.0" y2="210.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="240.0" x2="1320.0" y2="240.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="270.0" x2="1320.0" y2="270.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="300.0" x2="1320.0" y2="300.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="330.0" x2="1320.0" y2="330.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="360.0" x2="1320.0" y2="360.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="390.0" x2="1320.0" y2="390.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="420.0" x2="1320.0" y2="420.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="450.0" x2="1320.0" y2="450.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="480.0" x2="1320.0" y2="480.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="510.0" x2="1320.0" y2="510.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="540.0" x2="1320.0" y2="540.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="570.0" x2="1320.0" y2="570.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="600.0" x2="1320.0" y2="600.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="630.0" x2="1320.0" y2="630.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="660.0" x2="1320.0" y2="660.0" stroke="#cfd6de" stroke-width="0.5"/>
+<line x1="30.0" y1="690.0" x2="1320.0" y2="690.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="720.0" x2="1320.0" y2="720.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="750.0" x2="1320.0" y2="750.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="780.0" x2="1320.0" y2="780.0" stroke="#f0f2f5" stroke-width="0.5"/>
+<line x1="30.0" y1="810.0" x2="1320.0" y2="810.0" stroke="#cfd6de" stroke-width="0.5"/>
+<text x="722.0" y="358.0" fill="#999">0,0</text>
+<rect x="540.0" y="216.0" width="54" height="84" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="846.0" y="216.0" width="54" height="84" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="657.0" y="264.0" width="36" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="702.0" y="264.0" width="36" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="747.0" y="264.0" width="36" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="702.0" y="216.0" width="36" height="36" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="570.0" y="390.0" width="300" height="210" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="630.0" y="300.0" width="180" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="360.0" y="390.0" width="210" height="210" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="360.0" y="216.0" width="180" height="174" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="540.0" y="300.0" width="90" height="90" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="810.0" y="300.0" width="90" height="90" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="870.0" y="390.0" width="210" height="210" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="900.0" y="216.0" width="180" height="174" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="594.0" y="216.0" width="108" height="48" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="738.0" y="216.0" width="108" height="48" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="594.0" y="264.0" width="63" height="36" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="783.0" y="264.0" width="63" height="36" fill="#e9f2fb" stroke="#333" stroke-width="1.2"/>
+<rect x="360.0" y="192.0" width="720" height="24" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="360.0" y="120.0" width="120" height="72" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="480.0" y="120.0" width="90" height="72" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="570.0" y="120.0" width="90" height="72" fill="#f9dede" stroke="#333" stroke-width="1.2"/>
+<rect x="660.0" y="120.0" width="120" height="72" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="780.0" y="120.0" width="120" height="72" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="900.0" y="120.0" width="180" height="72" fill="#fdf1dc" stroke="#333" stroke-width="1.2"/>
+<rect x="360.0" y="600.0" width="720" height="210" fill="#e2f6e6" stroke="#333" stroke-width="1.2"/>
+<rect x="240.0" y="90.0" width="120" height="120" fill="#e2f6e6" stroke="#333" stroke-width="1.2"/>
+<rect x="1080.0" y="132.0" width="60" height="48" fill="#e2f6e6" stroke="#333" stroke-width="1.2"/>
+<rect x="270.0" y="420.0" width="90" height="150" fill="#e2f6e6" stroke="#333" stroke-width="1.2"/>
+<rect x="30.0" y="516.0" width="90" height="96" fill="#e2f6e6" stroke="#333" stroke-width="1.2"/>
+<text x="567.0" y="258.0" text-anchor="middle" fill="#234" font-size="8">STAIR_A</text>
+<text x="873.0" y="258.0" text-anchor="middle" fill="#234" font-size="8">STAIR_B</text>
+<text x="675.0" y="282.0" text-anchor="middle" fill="#234" font-size="8">ELEV_G1</text>
+<text x="720.0" y="282.0" text-anchor="middle" fill="#234" font-size="8">ELEV_G2</text>
+<text x="765.0" y="282.0" text-anchor="middle" fill="#234" font-size="8">ELEV_G3</text>
+<text x="720.0" y="234.0" text-anchor="middle" fill="#234" font-size="8">ELEV_SVC</text>
+<text x="720.0" y="495.0" text-anchor="middle" fill="#234" font-size="8">B_LOBBY</text>
+<text x="720.0" y="345.0" text-anchor="middle" fill="#234" font-size="8">K_HALL</text>
+<text x="465.0" y="495.0" text-anchor="middle" fill="#234" font-size="8">E_REST</text>
+<text x="450.0" y="303.0" text-anchor="middle" fill="#234" font-size="8">F_KITCHEN</text>
+<text x="585.0" y="345.0" text-anchor="middle" fill="#234" font-size="8">SCW</text>
+<text x="855.0" y="345.0" text-anchor="middle" fill="#234" font-size="8">SPA_LOBBY</text>
+<text x="975.0" y="495.0" text-anchor="middle" fill="#234" font-size="8">R_POOL</text>
+<text x="990.0" y="303.0" text-anchor="middle" fill="#234" font-size="8">S_SPA</text>
+<text x="648.0" y="240.0" text-anchor="middle" fill="#234" font-size="8">O_HKSTOR</text>
+<text x="792.0" y="240.0" text-anchor="middle" fill="#234" font-size="8">LUGGAGE</text>
+<text x="625.5" y="282.0" text-anchor="middle" fill="#234" font-size="8">BELL</text>
+<text x="814.5" y="282.0" text-anchor="middle" fill="#234" font-size="8">ICE_GF</text>
+<text x="720.0" y="204.0" text-anchor="middle" fill="#234" font-size="8">N_CORR</text>
+<text x="420.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">RECEIVING</text>
+<text x="525.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">N_BREAK</text>
+<text x="615.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">T_SEC</text>
+<text x="720.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">LOCKERS</text>
+<text x="840.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">ENGINEER</text>
+<text x="990.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">PLANT</text>
+<text x="720.0" y="705.0" text-anchor="middle" fill="#234" font-size="8">X_DRIVE</text>
+<text x="300.0" y="150.0" text-anchor="middle" fill="#234" font-size="8">X_SVCYARD</text>
+<text x="1110.0" y="156.0" text-anchor="middle" fill="#234" font-size="8">X_EPAD</text>
+<text x="315.0" y="495.0" text-anchor="middle" fill="#234" font-size="8">X_TERRACE</text>
+<text x="75.0" y="564.0" text-anchor="middle" fill="#234" font-size="8">X_RAMPTOP</text>
+<line x1="705.0" y1="600.0" x2="735.0" y2="600.0" stroke="#7d3cc0" stroke-width="4"/>
+<text x="720.0" y="597.0" fill="#7d3cc0" font-size="7" text-anchor="middle">HD01</text>
+<line x1="670.5" y1="600.0" x2="685.5" y2="600.0" stroke="#7d3cc0" stroke-width="4"/>
+<text x="678.0" y="597.0" fill="#7d3cc0" font-size="7" text-anchor="middle">HD02</text>
+<line x1="754.5" y1="600.0" x2="769.5" y2="600.0" stroke="#7d3cc0" stroke-width="4"/>
+<text x="762.0" y="597.0" fill="#7d3cc0" font-size="7" text-anchor="middle">HD03</text>
+<line x1="570.0" y1="492.0" x2="570.0" y2="528.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="573.0" y="510.0" fill="#2a9d3c" font-size="7">HD04</text>
+<line x1="870.0" y1="498.0" x2="870.0" y2="522.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="873.0" y="510.0" fill="#2a9d3c" font-size="7">HD05</text>
+<line x1="630.0" y1="390.0" x2="810.0" y2="390.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="720.0" y="387.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD06</text>
+<line x1="574.5" y1="390.0" x2="589.5" y2="390.0" stroke="#e08a00" stroke-width="4"/>
+<text x="582.0" y="387.0" fill="#e08a00" font-size="7" text-anchor="middle">HD07</text>
+<line x1="630.0" y1="337.5" x2="630.0" y2="352.5" stroke="#e08a00" stroke-width="4"/>
+<text x="633.0" y="345.0" fill="#e08a00" font-size="7">HD08</text>
+<line x1="540.0" y1="337.5" x2="540.0" y2="352.5" stroke="#e08a00" stroke-width="4"/>
+<text x="543.0" y="345.0" fill="#e08a00" font-size="7">HD09</text>
+<line x1="412.5" y1="390.0" x2="427.5" y2="390.0" stroke="#e08a00" stroke-width="4"/>
+<text x="420.0" y="387.0" fill="#e08a00" font-size="7" text-anchor="middle">HD10</text>
+<line x1="487.5" y1="390.0" x2="502.5" y2="390.0" stroke="#e08a00" stroke-width="4"/>
+<text x="495.0" y="387.0" fill="#e08a00" font-size="7" text-anchor="middle">HD11</text>
+<line x1="360.0" y1="480.0" x2="360.0" y2="510.0" stroke="#7d3cc0" stroke-width="4"/>
+<text x="363.0" y="495.0" fill="#7d3cc0" font-size="7">HD12</text>
+<line x1="438.0" y1="216.0" x2="462.0" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="450.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD13</text>
+<line x1="559.5" y1="300.0" x2="574.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="567.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD14</text>
+<line x1="559.5" y1="216.0" x2="574.5" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="567.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD15</text>
+<line x1="865.5" y1="300.0" x2="880.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="873.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD16</text>
+<line x1="865.5" y1="216.0" x2="880.5" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="873.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD17</text>
+<line x1="666.0" y1="300.0" x2="684.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="675.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD18</text>
+<line x1="711.0" y1="300.0" x2="729.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="720.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD19</text>
+<line x1="756.0" y1="300.0" x2="774.0" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="765.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD20</text>
+<line x1="637.5" y1="300.0" x2="652.5" y2="300.0" stroke="#e08a00" stroke-width="4"/>
+<text x="645.0" y="297.0" fill="#e08a00" font-size="7" text-anchor="middle">HD21</text>
+<line x1="787.5" y1="300.0" x2="802.5" y2="300.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="795.0" y="297.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD22</text>
+<line x1="810.0" y1="333.0" x2="810.0" y2="357.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="813.0" y="345.0" fill="#2a9d3c" font-size="7">HD23</text>
+<line x1="900.0" y1="333.0" x2="900.0" y2="357.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="903.0" y="345.0" fill="#2a9d3c" font-size="7">HD24</text>
+<line x1="877.5" y1="390.0" x2="892.5" y2="390.0" stroke="#2a9d3c" stroke-width="4"/>
+<text x="885.0" y="387.0" fill="#2a9d3c" font-size="7" text-anchor="middle">HD25</text>
+<line x1="982.5" y1="216.0" x2="997.5" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="990.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD26</text>
+<line x1="640.5" y1="216.0" x2="655.5" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="648.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD27</text>
+<line x1="784.5" y1="216.0" x2="799.5" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="792.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD28</text>
+<line x1="711.0" y1="216.0" x2="729.0" y2="216.0" stroke="#e08a00" stroke-width="4"/>
+<text x="720.0" y="213.0" fill="#e08a00" font-size="7" text-anchor="middle">HD29</text>
+<line x1="408.0" y1="192.0" x2="432.0" y2="192.0" stroke="#e08a00" stroke-width="4"/>
+<text x="420.0" y="189.0" fill="#e08a00" font-size="7" text-anchor="middle">HD30</text>
+<line x1="517.5" y1="192.0" x2="532.5" y2="192.0" stroke="#e08a00" stroke-width="4"/>
+<text x="525.0" y="189.0" fill="#e08a00" font-size="7" text-anchor="middle">HD31</text>
+<line x1="607.5" y1="192.0" x2="622.5" y2="192.0" stroke="#c0392b" stroke-width="4"/>
+<text x="615.0" y="189.0" fill="#c0392b" font-size="7" text-anchor="middle">HD32</text>
+<line x1="712.5" y1="192.0" x2="727.5" y2="192.0" stroke="#e08a00" stroke-width="4"/>
+<text x="720.0" y="189.0" fill="#e08a00" font-size="7" text-anchor="middle">HD33</text>
+<line x1="832.5" y1="192.0" x2="847.5" y2="192.0" stroke="#e08a00" stroke-width="4"/>
+<text x="840.0" y="189.0" fill="#e08a00" font-size="7" text-anchor="middle">HD34</text>
+<line x1="978.0" y1="192.0" x2="1002.0" y2="192.0" stroke="#e08a00" stroke-width="4"/>
+<text x="990.0" y="189.0" fill="#e08a00" font-size="7" text-anchor="middle">HD35</text>
+<line x1="360.0" y1="138.0" x2="360.0" y2="174.0" stroke="#7d3cc0" stroke-width="4"/>
+<text x="363.0" y="156.0" fill="#7d3cc0" font-size="7">HD36</text>
+<line x1="1080.0" y1="141.0" x2="1080.0" y2="171.0" stroke="#7d3cc0" stroke-width="4"/>
+<text x="1083.0" y="156.0" fill="#7d3cc0" font-size="7">HD37</text>
+<rect x="696.0" y="492.0" width="48.0" height="54.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_STAIR_C Imperial staircase - central flight (12 risers)</title></rect>
+<rect x="648.0" y="468.0" width="144.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_STAIR_L Imperial staircase - landing (Y12)</title></rect>
+<rect x="648.0" y="414.0" width="24.0" height="54.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_STAIR_W Imperial staircase - west flight (12 risers)</title></rect>
+<rect x="768.0" y="414.0" width="24.0" height="54.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_STAIR_E Imperial staircase - east flight (12 risers)</title></rect>
+<rect x="696.0" y="522.0" width="48.0" height="48.0" fill="none" stroke="#888" stroke-width="0.6" stroke-dasharray="2,2"><title>HOT_B_CHANDELIER (overhead) AURELIA grand chandelier (landmark)</title></rect>
+<rect x="594.0" y="414.0" width="12.0" height="48.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_C_DESK Reception desk (marble + brass)</title></rect>
+<rect x="579.0" y="435.0" width="6.0" height="6.0" fill="#95a5a6" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_C_STAFFSPAWN NPC spawn - receptionists</title></rect>
+<rect x="570.45" y="417.0" width="1.5" height="42.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_C_KEYBOARD Key cubby wall behind desk</title></rect>
+<rect x="589.5" y="475.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_COL Gallery column west (marble)</title></rect>
+<rect x="589.5" y="535.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_COL Gallery column west (marble)</title></rect>
+<rect x="841.5" y="475.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_COLE Gallery column east (marble)</title></rect>
+<rect x="841.5" y="535.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_COLE Gallery column east (marble)</title></rect>
+<rect x="849.0" y="435.0" width="12.0" height="30.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_D_SOFA Velvet sofa (lounge)</title></rect>
+<rect x="831.0" y="441.0" width="12.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_D_TABLE Lounge coffee table</title></rect>
+<rect x="832.5" y="421.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_D_ARMCH Wingback armchair</title></rect>
+<rect x="832.5" y="469.5" width="9.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_D_ARMCH Wingback armchair</title></rect>
+<rect x="856.5" y="567.0" width="9.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_D_PIANOBAR Lobby newspaper stand</title></rect>
+<rect x="583.5" y="574.5" width="9.0" height="15.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_LUGCART Brass luggage cart</title></rect>
+<rect x="675.0" y="507.0" width="90.0" height="90.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_B_RUG Round medallion rug</title></rect>
+<rect x="654.0" y="585.0" width="12.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_PLANTER Brass urn with palm</title></rect>
+<rect x="774.0" y="585.0" width="12.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_B_PLANTER Brass urn with palm</title></rect>
+<rect x="630.0" y="435.0" width="180.0" height="150.0" fill="none" stroke="#888" stroke-width="0.6" stroke-dasharray="2,2"><title>HOT_B_MOBILE (overhead) Skylight dome (glass + steel)</title></rect>
+<rect x="393.0" y="423.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_TABLE Dining table set (4 chairs; linen)</title></rect>
+<rect x="393.0" y="483.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_TABLE Dining table set (4 chairs; linen)</title></rect>
+<rect x="393.0" y="543.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_TABLE Dining table set (4 chairs; linen)</title></rect>
+<rect x="453.0" y="423.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_TABLE2 Dining table set (4 chairs; linen)</title></rect>
+<rect x="453.0" y="483.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_TABLE2 Dining table set (4 chairs; linen)</title></rect>
+<rect x="453.0" y="543.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_TABLE2 Dining table set (4 chairs; linen)</title></rect>
+<rect x="390.0" y="585.0" width="90.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_BAR Bar counter + back bar</title></rect>
+<rect x="549.0" y="477.0" width="6.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_HOST Host stand</title></rect>
+<rect x="375.0" y="399.0" width="18.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_E_PIANO Grand piano (player NPC)</title></rect>
+<rect x="426.0" y="486.0" width="18.0" height="18.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_E_LAMPS Brass chandeliers</title></rect>
+<rect x="486.0" y="486.0" width="18.0" height="18.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_E_LAMPS Brass chandeliers</title></rect>
+<rect x="411.0" y="337.5" width="48.0" height="15.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_F_ISLAND Stainless prep island</title></rect>
+<rect x="411.0" y="277.5" width="48.0" height="15.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_F_ISLAND Stainless prep island</title></rect>
+<rect x="366.0" y="217.5" width="60.0" height="12.0" fill="#e74c3c" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_F_STOVES Range line (8 burners + flat top)</title></rect>
+<rect x="495.0" y="219.0" width="30.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_F_WALKIN Walk-in cooler (enterable)</title></rect>
+<rect x="361.5" y="279.0" width="12.0" height="42.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_F_DISH Dish station</title></rect>
+<rect x="361.5" y="372.0" width="12.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_F_UNIFORM Chef whites rack</title></rect>
+<rect x="930.0" y="435.0" width="120.0" height="120.0" fill="#5dade2" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_WATER Pool basin (water surface)</title></rect>
+<rect x="913.5" y="576.0" width="9.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LOUNGER Sun lounger (teak)</title></rect>
+<rect x="937.5" y="576.0" width="9.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LOUNGER Sun lounger (teak)</title></rect>
+<rect x="961.5" y="576.0" width="9.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LOUNGER Sun lounger (teak)</title></rect>
+<rect x="985.5" y="576.0" width="9.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LOUNGER Sun lounger (teak)</title></rect>
+<rect x="1009.5" y="576.0" width="9.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LOUNGER Sun lounger (teak)</title></rect>
+<rect x="1033.5" y="576.0" width="9.0" height="18.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LOUNGER Sun lounger (teak)</title></rect>
+<rect x="879.0" y="429.0" width="12.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_LIFEGUARD Lifeguard chair</title></rect>
+<rect x="966.0" y="394.5" width="18.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_R_TOWELS Towel station</title></rect>
+<rect x="870.0" y="390.0" width="210.0" height="210.0" fill="none" stroke="#888" stroke-width="0.6" stroke-dasharray="2,2"><title>HOT_R_GLASSROOF (overhead) Glass barrel roof</title></rect>
+<rect x="840.0" y="379.5" width="30.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_S_DESK Spa reception desk (stone)</title></rect>
+<rect x="1015.5" y="334.5" width="9.0" height="21.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_S_BED Treatment bed</title></rect>
+<rect x="1039.5" y="334.5" width="9.0" height="21.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_S_BED Treatment bed</title></rect>
+<rect x="1063.5" y="334.5" width="9.0" height="21.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_S_BED Treatment bed</title></rect>
+<rect x="1032.0" y="225.0" width="36.0" height="30.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_S_SAUNA Sauna cabin (cedar)</title></rect>
+<rect x="936.0" y="219.0" width="18.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_S_ROBES Robe rack</title></rect>
+<rect x="975.0" y="387.75" width="30.0" height="1.5" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_S_FOUNT Zen water wall</title></rect>
+<rect x="796.5" y="265.5" width="36.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_ICE_MACH Ice + vending machines</title></rect>
+<rect x="598.5" y="267.0" width="54.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_BELL_RACK Luggage storage shelves</title></rect>
+<rect x="607.5" y="234.0" width="21.0" height="12.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_O_CART Housekeeping cart (hide in hamper)</title></rect>
+<rect x="643.5" y="234.0" width="21.0" height="12.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_O_CART Housekeeping cart (hide in hamper)</title></rect>
+<rect x="597.0" y="219.0" width="6.0" height="42.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_O_SHELF Linen shelving</title></rect>
+<rect x="639.0" y="256.5" width="18.0" height="6.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_O_UNIFORM Housekeeping uniform rack</title></rect>
+<rect x="835.5" y="219.0" width="9.0" height="42.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_LUG_SHELF Suitcase rack</title></rect>
+<rect x="801.0" y="246.0" width="18.0" height="12.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_LUG_TRUNK Steamer trunk (enterable)</title></rect>
+<rect x="579.0" y="121.5" width="72.0" height="6.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_T_MONWALL CCTV monitor wall</title></rect>
+<rect x="585.0" y="135.0" width="60.0" height="12.0" fill="#e74c3c" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_T_CONSOLE Security console</title></rect>
+<rect x="612.0" y="168.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_T_HUNTER Hunter spawn (holding room)</title></rect>
+<rect x="492.0" y="132.0" width="24.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_N_TABLE Break table set</title></rect>
+<rect x="540.0" y="121.5" width="24.0" height="9.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_N_COFFEE Coffee machine counter</title></rect>
+<rect x="481.94999999999993" y="156.0" width="0.8999999999999999" height="12.0" fill="#e74c3c" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_N_ROTA Staff rota board (door codes)</title></rect>
+<rect x="675.0" y="121.5" width="90.0" height="6.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_LCK_BANK Locker bank</title></rect>
+<rect x="819.0" y="123.0" width="42.0" height="12.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_ENG_BENCH Workbench + tools</title></rect>
+<rect x="883.5" y="157.5" width="9.0" height="9.0" fill="#e74c3c" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_ENG_FUSE Fuse drawer (fuse pickup)</title></rect>
+<rect x="921.0" y="138.0" width="48.0" height="24.0" fill="#e74c3c" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_PLANT_PUMP Pool pump + filter tanks</title></rect>
+<rect x="1074.0" y="147.0" width="3.0" height="18.0" fill="#e74c3c" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_PLANT_BAR Emergency exit push bar</title></rect>
+<rect x="384.0" y="129.0" width="12.0" height="12.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_RCV_PALLET Pallets of supplies</title></rect>
+<rect x="408.0" y="129.0" width="12.0" height="12.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_RCV_PALLET Pallets of supplies</title></rect>
+<rect x="432.0" y="129.0" width="12.0" height="12.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_RCV_PALLET Pallets of supplies</title></rect>
+<rect x="361.5" y="184.5" width="3.0" height="3.0" fill="#e74c3c" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_RCV_KEYPAD Roll-up door keypad</title></rect>
+<rect x="690.0" y="696.0" width="60.0" height="60.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_X_FOUNTAIN Driveway fountain with bronze swans (landmark)</title></rect>
+<rect x="630.0" y="600.0" width="180.0" height="60.0" fill="#7f8c8d" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_X_CANOPY Porte-cochere canopy (glass on brass columns)</title></rect>
+<rect x="510.0" y="648.0" width="60.0" height="24.0" fill="#7f8c8d" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>HOT_X_LIMO Limousine (parked)</title></rect>
+<rect x="660.0" y="777.0" width="120.0" height="30.0" fill="#2ecc71" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_X_ESC_DRIVE Escape zone V5</title></rect>
+<rect x="255.0" y="105.0" width="90.0" height="90.0" fill="#2ecc71" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_X_ESC_YARD Escape zone V2</title></rect>
+<rect x="1083.0" y="135.0" width="54.0" height="42.0" fill="#2ecc71" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_X_ESC_EPAD Escape zone V1</title></rect>
+<rect x="270.0" y="435.0" width="60.0" height="120.0" fill="#2ecc71" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_X_ESC_TERR Escape zone V4 (terrace steps)</title></rect>
+<rect x="36.0" y="522.0" width="78.0" height="84.0" fill="#2ecc71" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_X_ESC_RAMP Escape zone V3</title></rect>
+<rect x="627.0" y="507.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S01 Survivor spawn 01</title></rect>
+<rect x="432.0" y="522.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S02 Survivor spawn 02</title></rect>
+<rect x="903.0" y="522.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S03 Survivor spawn 03</title></rect>
+<rect x="972.0" y="282.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S04 Survivor spawn 04</title></rect>
+<rect x="777.0" y="321.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>HOT_SPAWN_S05 Survivor spawn 05</title></rect>
+<line x1="720.0" y1="582.0" x2="720.0" y2="558.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="720.0" y1="582.0" x2="630.0" y2="576.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="720.0" y1="582.0" x2="810.0" y2="576.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="720.0" cy="582.0" r="2.2" fill="#1f6fd1"><title>H_LB_S</title></circle>
+<circle cx="720.0" cy="558.0" r="2.2" fill="#1f6fd1"><title>H_LB_FOOT</title></circle>
+<line x1="630.0" y1="576.0" x2="624.0" y2="495.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="630.0" cy="576.0" r="2.2" fill="#1f6fd1"><title>H_LB_SW</title></circle>
+<line x1="810.0" y1="576.0" x2="816.0" y2="495.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="810.0" cy="576.0" r="2.2" fill="#1f6fd1"><title>H_LB_SE</title></circle>
+<line x1="624.0" y1="495.0" x2="546.0" y2="510.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="624.0" y1="495.0" x2="636.0" y2="408.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="624.0" cy="495.0" r="2.2" fill="#1f6fd1"><title>H_LB_W</title></circle>
+<line x1="816.0" y1="495.0" x2="900.0" y2="510.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="816.0" y1="495.0" x2="804.0" y2="408.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="816.0" cy="495.0" r="2.2" fill="#1f6fd1"><title>H_LB_E</title></circle>
+<line x1="636.0" y1="408.0" x2="660.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="636.0" cy="408.0" r="2.2" fill="#1f6fd1"><title>H_LB_NW</title></circle>
+<line x1="804.0" y1="408.0" x2="780.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="804.0" cy="408.0" r="2.2" fill="#1f6fd1"><title>H_LB_NE</title></circle>
+<line x1="582.0" y1="438.0" x2="582.0" y2="360.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="582.0" cy="438.0" r="2.2" fill="#1f6fd1"><title>H_RC_ST</title></circle>
+<line x1="660.0" y1="345.0" x2="720.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="660.0" y1="345.0" x2="567.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="660.0" y1="345.0" x2="645.0" y2="282.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="660.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_KH_W</title></circle>
+<line x1="720.0" y1="345.0" x2="780.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="720.0" y1="345.0" x2="720.0" y2="282.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="720.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_KH_C</title></circle>
+<line x1="780.0" y1="345.0" x2="855.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="780.0" y1="345.0" x2="795.0" y2="282.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="780.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_KH_E</title></circle>
+<circle cx="645.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_BELL</title></circle>
+<circle cx="795.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_ICE</title></circle>
+<circle cx="720.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_EL2_GF</title></circle>
+<line x1="567.0" y1="345.0" x2="582.0" y2="360.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="567.0" y1="345.0" x2="567.0" y2="258.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="567.0" y1="345.0" x2="522.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="567.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_SCW</title></circle>
+<circle cx="582.0" cy="360.0" r="2.2" fill="#1f6fd1"><title>H_SCW_N</title></circle>
+<line x1="546.0" y1="510.0" x2="510.0" y2="510.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="546.0" cy="510.0" r="2.2" fill="#1f6fd1"><title>H_RS_E</title></circle>
+<line x1="510.0" y1="510.0" x2="435.0" y2="525.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="510.0" y1="510.0" x2="495.0" y2="408.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="510.0" cy="510.0" r="2.2" fill="#1f6fd1"><title>H_RS_M</title></circle>
+<line x1="435.0" y1="525.0" x2="378.0" y2="525.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="435.0" y1="525.0" x2="420.0" y2="408.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="435.0" cy="525.0" r="2.2" fill="#1f6fd1"><title>H_RS_W</title></circle>
+<circle cx="378.0" cy="525.0" r="2.2" fill="#1f6fd1"><title>H_RS_TER</title></circle>
+<line x1="420.0" y1="408.0" x2="420.0" y2="372.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="420.0" cy="408.0" r="2.2" fill="#1f6fd1"><title>H_RS_KIN</title></circle>
+<line x1="495.0" y1="408.0" x2="495.0" y2="372.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="495.0" cy="408.0" r="2.2" fill="#1f6fd1"><title>H_RS_KOUT</title></circle>
+<line x1="420.0" y1="372.0" x2="390.0" y2="372.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="420.0" cy="372.0" r="2.2" fill="#1f6fd1"><title>H_KT_KIN</title></circle>
+<line x1="390.0" y1="372.0" x2="390.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="390.0" cy="372.0" r="2.2" fill="#1f6fd1"><title>H_KT_KW</title></circle>
+<line x1="390.0" y1="315.0" x2="480.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="390.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_KT_W</title></circle>
+<line x1="495.0" y1="372.0" x2="522.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="495.0" y1="372.0" x2="480.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="495.0" cy="372.0" r="2.2" fill="#1f6fd1"><title>H_KT_KOUT</title></circle>
+<line x1="522.0" y1="345.0" x2="480.0" y2="315.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="522.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_KT_E</title></circle>
+<line x1="480.0" y1="315.0" x2="450.0" y2="240.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="480.0" cy="315.0" r="2.2" fill="#1f6fd1"><title>H_KT_C</title></circle>
+<line x1="450.0" y1="240.0" x2="450.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="450.0" cy="240.0" r="2.2" fill="#1f6fd1"><title>H_KT_N</title></circle>
+<line x1="855.0" y1="345.0" x2="873.0" y2="324.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="855.0" y1="345.0" x2="930.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="855.0" y1="345.0" x2="885.0" y2="360.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="855.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_SP_L</title></circle>
+<line x1="873.0" y1="324.0" x2="873.0" y2="258.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="873.0" cy="324.0" r="2.2" fill="#1f6fd1"><title>H_SP_ST</title></circle>
+<line x1="885.0" y1="360.0" x2="885.0" y2="408.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="885.0" cy="360.0" r="2.2" fill="#1f6fd1"><title>H_SP_PL</title></circle>
+<line x1="930.0" y1="345.0" x2="975.0" y2="285.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="930.0" cy="345.0" r="2.2" fill="#1f6fd1"><title>H_SP_IN</title></circle>
+<line x1="975.0" y1="285.0" x2="1020.0" y2="270.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="975.0" y1="285.0" x2="990.0" y2="240.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="975.0" cy="285.0" r="2.2" fill="#1f6fd1"><title>H_SP_C</title></circle>
+<circle cx="1020.0" cy="270.0" r="2.2" fill="#1f6fd1"><title>H_SP_SAUNA</title></circle>
+<line x1="990.0" y1="240.0" x2="990.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="990.0" cy="240.0" r="2.2" fill="#1f6fd1"><title>H_SP_N</title></circle>
+<line x1="885.0" y1="408.0" x2="906.0" y2="414.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="885.0" cy="408.0" r="2.2" fill="#1f6fd1"><title>H_PL_DOOR</title></circle>
+<line x1="900.0" y1="510.0" x2="906.0" y2="567.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="900.0" y1="510.0" x2="906.0" y2="414.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="900.0" cy="510.0" r="2.2" fill="#1f6fd1"><title>H_PL_W</title></circle>
+<line x1="906.0" y1="567.0" x2="990.0" y2="567.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="906.0" cy="567.0" r="2.2" fill="#1f6fd1"><title>H_PL_SW</title></circle>
+<line x1="990.0" y1="567.0" x2="1068.0" y2="567.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="990.0" cy="567.0" r="2.2" fill="#1f6fd1"><title>H_PL_S</title></circle>
+<line x1="1068.0" y1="567.0" x2="1065.0" y2="495.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="1068.0" cy="567.0" r="2.2" fill="#1f6fd1"><title>H_PL_SE</title></circle>
+<line x1="1065.0" y1="495.0" x2="1068.0" y2="414.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="1065.0" cy="495.0" r="2.2" fill="#1f6fd1"><title>H_PL_E</title></circle>
+<line x1="1068.0" y1="414.0" x2="990.0" y2="414.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="1068.0" cy="414.0" r="2.2" fill="#1f6fd1"><title>H_PL_NE</title></circle>
+<line x1="990.0" y1="414.0" x2="906.0" y2="414.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="990.0" cy="414.0" r="2.2" fill="#1f6fd1"><title>H_PL_N</title></circle>
+<circle cx="906.0" cy="414.0" r="2.2" fill="#1f6fd1"><title>H_PL_NW</title></circle>
+<line x1="420.0" y1="204.0" x2="450.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="420.0" y1="204.0" x2="420.0" y2="168.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="420.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_W</title></circle>
+<line x1="450.0" y1="204.0" x2="525.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="450.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_K</title></circle>
+<line x1="525.0" y1="204.0" x2="567.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="525.0" y1="204.0" x2="525.0" y2="168.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="525.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_BRK</title></circle>
+<line x1="567.0" y1="204.0" x2="615.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="567.0" y1="204.0" x2="567.0" y2="258.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="567.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_A</title></circle>
+<line x1="615.0" y1="204.0" x2="648.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="615.0" y1="204.0" x2="615.0" y2="171.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="615.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_SEC</title></circle>
+<line x1="648.0" y1="204.0" x2="720.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="648.0" y1="204.0" x2="648.0" y2="225.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="648.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_HK</title></circle>
+<line x1="720.0" y1="204.0" x2="792.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="720.0" y1="204.0" x2="720.0" y2="234.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="720.0" y1="204.0" x2="720.0" y2="162.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="720.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_C</title></circle>
+<line x1="792.0" y1="204.0" x2="840.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="792.0" y1="204.0" x2="792.0" y2="228.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="792.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_LUG</title></circle>
+<line x1="840.0" y1="204.0" x2="873.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="840.0" y1="204.0" x2="840.0" y2="162.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="840.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_ENG</title></circle>
+<line x1="873.0" y1="204.0" x2="990.0" y2="204.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="873.0" y1="204.0" x2="873.0" y2="258.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="873.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_B</title></circle>
+<line x1="990.0" y1="204.0" x2="990.0" y2="162.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="990.0" cy="204.0" r="2.2" fill="#1f6fd1"><title>H_NC_E</title></circle>
+<circle cx="420.0" cy="168.0" r="2.2" fill="#1f6fd1"><title>H_RCV</title></circle>
+<circle cx="525.0" cy="168.0" r="2.2" fill="#1f6fd1"><title>H_BRK</title></circle>
+<circle cx="615.0" cy="171.0" r="2.2" fill="#1f6fd1"><title>H_SEC</title></circle>
+<circle cx="648.0" cy="225.0" r="2.2" fill="#1f6fd1"><title>H_HK</title></circle>
+<circle cx="720.0" cy="162.0" r="2.2" fill="#1f6fd1"><title>H_LCK</title></circle>
+<circle cx="792.0" cy="228.0" r="2.2" fill="#1f6fd1"><title>H_LUG</title></circle>
+<circle cx="840.0" cy="162.0" r="2.2" fill="#1f6fd1"><title>H_ENG</title></circle>
+<circle cx="990.0" cy="162.0" r="2.2" fill="#1f6fd1"><title>H_PLANT</title></circle>
+<circle cx="720.0" cy="234.0" r="2.2" fill="#1f6fd1"><title>H_SVCEL_GF</title></circle>
+<circle cx="567.0" cy="258.0" r="2.2" fill="#1f6fd1"><title>H_SA_GF</title></circle>
+<circle cx="873.0" cy="258.0" r="2.2" fill="#1f6fd1"><title>H_SB_GF</title></circle>
+<g transform="translate(1090.0,720.0)" font-size="10"><rect width="250" height="110" fill="#fff" stroke="#999"/><rect x="8" y="8" width="12" height="8" fill="#e9f2fb" stroke="#333"/><text x="26" y="16">Public room</text><rect x="8" y="22" width="12" height="8" fill="#fdf1dc" stroke="#333"/><text x="26" y="30">Staff room</text><rect x="8" y="36" width="12" height="8" fill="#f9dede" stroke="#333"/><text x="26" y="44">Restricted room</text><rect x="8" y="50" width="12" height="8" fill="#e2f6e6" stroke="#333"/><text x="26" y="58">Exterior / escape</text><rect x="130" y="8" width="12" height="8" fill="#8e44ad"/><text x="148" y="16">Hiding spot</text><rect x="130" y="22" width="12" height="8" fill="#e74c3c"/><text x="148" y="30">Objective</text><rect x="130" y="36" width="12" height="8" fill="#27ae60"/><text x="148" y="44">Spawn</text><circle cx="136" cy="54" r="3" fill="#1f6fd1"/><text x="148" y="58">NPC waypoint</text><line x1="8" y1="76" x2="20" y2="76" stroke="#2a9d3c" stroke-width="4"/><text x="26" y="80">Door public</text><line x1="8" y1="92" x2="20" y2="92" stroke="#e08a00" stroke-width="4"/><text x="26" y="96">Door staff</text><line x1="130" y1="76" x2="142" y2="76" stroke="#c0392b" stroke-width="4"/><text x="148" y="80">Door restricted</text><line x1="130" y1="92" x2="142" y2="92" stroke="#7d3cc0" stroke-width="4"/><text x="148" y="96">Door locked/exit</text></g>
+</svg>
