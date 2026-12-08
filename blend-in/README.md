@@ -1,6 +1,6 @@
 # BLEND IN - "Everyone looks innocent"
 
-Development blueprint for a Roblox social-deception hide-and-seek game (8-12 players: 1 Hunter vs Survivors disguised among NPCs). **Design and specification only - no game code yet** (see `STATUS.md`).
+Development blueprint for a Roblox social-deception hide-and-seek game (8-12 players: 1 Hunter vs Survivors disguised among NPCs). Design, specification and a greybox prototype in `game/` (untested in Roblox; see `STATUS.md` and `game/README.md`).
 
 ## Documents (`docs/`)
 | Doc | File(s) |
@@ -25,4 +25,6 @@ Generated files (Part 2 area sheets, DOC06 Part 2, DOC09 Parts 1-3, `plans/*.svg
 - `tools/gen_docs.py` - regenerates area sheets, waypoint docs, object inventory and SVG floor plans.
 - `tools/gen_hotel_rooms.py` - expands the hotel room template.
 - `tools/gen_ui_wireframes.py` + `ui/` - UI layout wireframes (PC and phone) for every screen in DOC08.
+- `tools/gen_luau_data.py` - converts the CSV data into Luau map modules for the game (`game/src/mapdata`).
+- `game/` - Roblox prototype (Rojo project, place file `game/build/BlendIn.rbxlx`).
 - `plans/` - top-down floor plans per map and floor (north up, 10-stud grid).

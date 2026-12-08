@@ -1,0 +1,22 @@
+# Minimal Roblox globals for offline selene linting (the full std needs network to generate).
+base: luau
+name: roblox_min
+globals:
+  game: {any: true}
+  workspace: {any: true}
+  script: {any: true}
+  Instance: {any: true}
+  Vector3: {any: true}
+  CFrame: {any: true}
+  Color3: {any: true}
+  UDim: {any: true}
+  UDim2: {any: true}
+  Enum: {any: true}
+  Random: {any: true}
+  RaycastParams: {any: true}
+  task: {any: true}
+  typeof: {args: [{type: any}]}
+  warn: {args: [{type: "..."}]}
+  tick: {args: []}
+  table.clone: {args: [{type: table}]}
+  table.find: {args: [{type: table}, {type: any}, {required: false, type: number}]}

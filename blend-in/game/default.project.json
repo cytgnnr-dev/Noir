@@ -1,0 +1,29 @@
+{
+  "name": "BlendIn",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "BlendIn": { "$path": "src/server" }
+    },
+    "ServerStorage": {
+      "MapData": { "$path": "src/mapdata" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "BlendInClient": { "$path": "src/client" }
+      }
+    },
+    "Players": {
+      "$properties": { "CharacterAutoLoads": false }
+    },
+    "Lighting": {
+      "$properties": { "ClockTime": 14, "Brightness": 2 }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": false }
+    }
+  }
+}
