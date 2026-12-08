@@ -20,6 +20,9 @@ Status: **Specified**. Object IDs and coordinates below are taken from `data/obj
 | Carry objectives | Carried item (fuse, package, painting, linen bag) is visible in hand; carrier walks at 11 (NPC 12) - a subtle tell. Drop on catch; dropped item returns to its pickup after 20 s. |
 | Keys | MO05 keycard / HO04 master key / MU12 keycard: picked up by one Survivor, unlocks all Restricted doors **for that Survivor only**, lost on catch (respawns at its candidate spot after 20 s). |
 
+### 1.1 Map-specific seeded rules
+- **GRAND HOTEL - occupied rooms:** each round the seed marks 14 of the 28 standard guest rooms as *Occupied* (do-not-disturb hanger on the handle; door Locked for players and NPCs; its 3 hides unavailable). Never occupied: rooms that contain NPC route waypoints (301, 304, 306, 308, 310, 314, 317, 402) and room 410 (has waypoints). So the 14 occupied rooms are drawn from the other 19 rooms. Active hides per round: 42 in guest rooms + 22 elsewhere = 64 (instead of 106). Survivor spawn S09 is in room 310, which is never locked.
+
 Legend for the tables: **Dur** = base hold or minigame time; **Noise**; **Req** = prerequisite; **Effect** = extra world effect besides progress.
 
 ## 2. MEGA MALL (MO01-MO12)

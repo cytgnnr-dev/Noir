@@ -204,3 +204,6 @@ MALL,MALL_SPAWN_S09,MALL_G_STRIDE,Survivor spawn S09,Spawn,2,5,2,-75,22.5,40,0,P
 MALL,MALL_SPAWN_S10,MALL_G_VELVET,Survivor spawn S10,Spawn,2,5,2,75,22.5,-5,0,Plastic,#2ECC71,N,,RoundManager,1,0,0,Survivor start point (shuffled)
 MALL,MALL_SPAWN_S11,MALL_G_LOUNGE,Survivor spawn S11,Spawn,2,5,2,0,22.5,95,0,Plastic,#2ECC71,N,,RoundManager,1,0,0,Survivor start point (shuffled)
 MALL,MALL_SPAWN_S12,MALL_G_ARCADE,Survivor spawn S12,Spawn,2,5,2,-100,22.5,-78,0,Plastic,#2ECC71,N,,RoundManager,1,0,0,Survivor start point (shuffled)
+MALL,MALL_E_PHOTOBOOTH_01,MALL_E_FOOD,Photo booth SNAPPY (curtain; enter),Hide,4,8,6,157,4,-40,0,SmoothPlastic,#F2994A,Y,EnterBooth,Hide_Curtain,1,0,0,Public GF hide added in balance pass 2
+MALL,MALL_D_VRBOOTH_01,MALL_D_ELEC,VR demo booth (enclosed; enter),Hide,6,8,6,47,4,40,0,Glass,#2E3138,Y,TryVR,Hide_Tunnel,1,0,0,Public GF hide added in balance pass 2
+MALL,MALL_F_DISPLAY_01,MALL_F_SUPER,Cereal-box display tower (hide behind),Hide,6,9,6,-57,4.5,-43,0,Cardboard,#E8B931,Y,HideBehind,Hide_Curtain,1,0,0,Public GF hide added in balance pass 2

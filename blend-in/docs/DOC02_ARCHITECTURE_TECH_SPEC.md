@@ -99,6 +99,7 @@ The building geometry is fixed (hand-designed, validated). Variation comes from 
 | NPC appearance | Each NPC picks body colour, hair, shirt, pants from a palette of 12 x 10 x 16 x 12 items; Survivors receive a random combination from the same palette. |
 | NPC routes | Each NPC gets a route from the map's route list weighted by area capacity; start offset random along the route. |
 | Prop variants | Swappable dressing (e.g. food on tables, book covers, painting set) from 2-3 variants per object type. No collision changes. |
+| Occupied hotel rooms | 14 of the 19 lockable guest rooms locked (DOC07 1.1). |
 | Spawns | 12 survivor spawns shuffled; NPCs spawn at their spawn points and some start mid-route. |
 | Fixed | Rooms, doors, walls, hide spots, exits, waypoint graph. |
 

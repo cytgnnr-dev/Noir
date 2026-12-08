@@ -359,7 +359,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MALL_D_GAMEKIOSK_01 | Gaming demo kiosk | Fixture | 6 x 4 x 4 | (100, 2, 8) | 0 | SmoothPlastic #7B2FF7 | Y | PlayDemo | 1 |
 | MALL_D_HEADBAR_01 | Headphone test bar | Fixture | 8 x 4 x 3 | (107, 2, 30) | 90 | SmoothPlastic #2E3138 | Y | TryHeadphones | 1 |
 | MALL_SPAWN_S02 | Survivor spawn S02 | Spawn | 2 x 5 x 2 | (60, 2.5, 40) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** none (blend in with NPCs only)
+| MALL_D_VRBOOTH_01 | VR demo booth (enclosed; enter) | Hide | 6 x 8 x 6 | (47, 4, 40) | 0 | Glass #2E3138 | Y | TryVR | 1 |
+- **Hiding spots:** MALL_D_VRBOOTH_01 (TryVR, x1)
 - **NPC waypoints:** M_EL_MID (GF 63,32) [Browse]; M_EL_R1 (GF 63,12) [Browse]; M_EL_R2 (GF 63,52) [Browse]; M_EL_CASH (GF 77,32) [Queue]; M_EL_SE (GF 74,22) []; M_EL_TV (GF 98,22) [Look]
 - **NPC routes through this area:** R_M01
 - **Overview / layout:** Electronics store VOLTEDGE: TV wall, phone and laptop tables, game kiosk, headphone bar.
@@ -367,7 +368,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 - **Materials & colours:** Glossy white floor #F2F2F2, black fixtures.
 - **Sound:** Demo video audio from TV wall, game kiosk beeps.
 - **Hunter opportunities:** TV wall back-light silhouettes people standing in front of it.
-- **Survivor opportunities:** Use game kiosk (Play emote) or headphone bar to idle.
+- **Survivor opportunities:** Use game kiosk (Play emote) or headphone bar to idle; VR demo booth near the west windows is a hide.
 - **Technical notes:** TV wall uses SurfaceGui with low-res looping texture animation (client).
 
 ### MALL_D_STOR - Electronics Stockroom
@@ -419,7 +420,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MALL_E_TRASH_01 | Tray return + trash station | Fixture | 2 x 4 x 2 | (45, 2, -52) | 0 | Metal #2E3138 | Y | ReturnTray | 2 / (110, 0) |
 | MALL_E_TRASH_03 | Trash bin | Prop | 2 x 4 x 2 | (100, 2, -3) | 0 | Metal #2E3138 | Y | - | 1 |
 | MALL_SPAWN_S04 | Survivor spawn S04 | Spawn | 2 x 5 x 2 | (90, 2.5, -10) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** none (blend in with NPCs only)
+| MALL_E_PHOTOBOOTH_01 | Photo booth SNAPPY (curtain; enter) | Hide | 4 x 8 x 6 | (157, 4, -40) | 0 | SmoothPlastic #F2994A | Y | EnterBooth | 1 |
+- **Hiding spots:** MALL_E_PHOTOBOOTH_01 (EnterBooth, x1)
 - **NPC waypoints:** M_FC_ENT (GF 48,-30) []; M_FC_A (GF 70,-30) []; M_FC_M (GF 90,-30) []; M_FC_B (GF 110,-30) []; M_FC_N (GF 130,-30) []; M_FC_C (GF 150,-30) []; M_FC_D (GF 70,-70) []; M_FC_E (GF 110,-70) []; M_FC_F (GF 150,-70) []; M_FC_Q1 (GF 52,-78) [Queue]; M_FC_Q2 (GF 76,-78) [Queue]; M_FC_Q3 (GF 100,-78) [Queue]; M_FC_Q4 (GF 124,-78) [Queue]; M_FC_Q5 (GF 148,-78) [Queue]; M_FC_NL (GF 48,-68) []; M_FC_G (GF 90,-10) [Idle]; M_FC_H (GF 130,-10) []; M_FC_S1 (GF 60,-37) [Sit|Eat]; M_FC_S2 (GF 100,-57) [Sit|Eat]; M_FC_S3 (GF 140,-17) [Sit|Eat]
 - **NPC routes through this area:** R_M04, R_M10
 - **Overview / layout:** Food court seating hall 120 x 84: three rows of table sets; five kitchen counters (K1-K5) on the north wall.
@@ -427,7 +429,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 - **Materials & colours:** Wood-look tile #A0785A, coloured counter fronts per brand.
 - **Sound:** Cutlery clatter, crowd walla, fryer sizzle near kitchens.
 - **Hunter opportunities:** Seated NPCs always eat; a seated player without the Eat emote stands out.
-- **Survivor opportunities:** Sit + Eat emote at tables blends best; order at counters.
+- **Survivor opportunities:** Sit + Eat emote at tables blends best; order at counters; photo booth SNAPPY on the east wall is a hide.
 - **Technical notes:** Table sets expanded by Count/Step; seats are Seat parts enabled by SeatController.
 
 ### MALL_E_K1 - Kitchen 1 BURGER BARN
@@ -657,7 +659,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MALL_F_BASKETS_01 | Basket stack | Prop | 3 x 3 x 3 | (-44, 1.5, -4) | 0 | Plastic #FF6B5A | Y | TakeBasket | 1 |
 | MALL_F_CARTBAY_01 | Cart bay | Fixture | 16 x 4 x 6 | (-50, 2, -66) | 0 | Metal #B8BDC4 | Y | TakeCart | 1 |
 | MALL_SPAWN_S03 | Survivor spawn S03 | Spawn | 2 x 5 x 2 | (-110, 2.5, -20) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** none (blend in with NPCs only)
+| MALL_F_DISPLAY_01 | Cereal-box display tower (hide behind) | Hide | 6 x 9 x 6 | (-57, 4.5, -43) | 0 | Cardboard #E8B931 | Y | HideBehind | 1 |
+- **Hiding spots:** MALL_F_DISPLAY_01 (HideBehind, x1)
 - **NPC waypoints:** M_SM_ENT (GF -48,-34) []; M_SM_FRONT (GF -70,-34) []; M_SM_N0 (GF -72,-56) []; M_SM_S0 (GF -72,-12) []; M_SM_CKN (GF -61,-56) [Queue]; M_SM_CKS (GF -61,-12) [Queue]; M_SM_EXN (GF -50,-56) []; M_SM_EXS (GF -50,-12) []; M_SM_N1 (GF -86,-63) []; M_SM_N2 (GF -110,-63) []; M_SM_N3 (GF -138,-63) []; M_SM_A1 (GF -86,-35) [Shop]; M_SM_A2 (GF -110,-35) [Shop]; M_SM_A3 (GF -134,-35) [Shop]; M_SM_S1 (GF -86,-7) []; M_SM_S2 (GF -110,-7) []; M_SM_S3 (GF -134,-7) []; M_SM_FR1 (GF -90,-85) [Shop]; M_SM_FR3 (GF -70,-88) [Shop]; M_SM_FR2 (GF -55,-85) [Shop]
 - **NPC routes through this area:** R_M02, R_M03
 - **Overview / layout:** Supermarket FRESHWAY: aisle shelving, checkouts, fridges, produce, freezer island.
@@ -665,7 +668,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 - **Materials & colours:** Vinyl tile #EDEDED, coloured shelf edges #2E8B57.
 - **Sound:** Fridge hum, scanner beeps at checkout, trolley wheels.
 - **Hunter opportunities:** Aisles create long sightlines; checkout area is a choke point.
-- **Survivor opportunities:** Shopping basket prop; NPCs browse aisles constantly; receipt printer MO09. Door MD23 on the west wall is exit K3 to the service yard.
+- **Survivor opportunities:** Shopping basket prop; NPCs browse aisles constantly; cereal display tower near the checkouts is a hide; receipt printer MO09. Door MD23 on the west wall is exit K3 to the service yard.
 - **Technical notes:** Shelf contents are one MeshPart per shelf; StreamingEnabled model per aisle row.
 
 ### MALL_G_ARCADE - Arcade NEONBYTE

@@ -2,7 +2,7 @@
 
 Status: **Specified**. Source of truth: `data/objects_mall.csv` (this file is generated). Not implemented, not tested.
 
-Rows: 205 | Instances after Count expansion: 339
+Rows: 208 | Instances after Count expansion: 342
 
 
 ## Instances per category
@@ -18,7 +18,7 @@ Rows: 205 | Instances after Count expansion: 339
 | Fixture | 139 |
 | Furniture | 50 |
 | Hanging | 3 |
-| Hide | 19 |
+| Hide | 22 |
 | Interactive | 6 |
 | Light | 15 |
 | NPCSpawn | 4 |
@@ -240,3 +240,6 @@ Columns as in the CSV. Y = centre height. Collide: Y = solid, N = non-colliding,
 | MALL_SPAWN_S10 | MALL_G_VELVET | Survivor spawn S10 | Spawn | 2,5,2 | 75,22.5,-5 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point (shuffled) |
 | MALL_SPAWN_S11 | MALL_G_LOUNGE | Survivor spawn S11 | Spawn | 2,5,2 | 0,22.5,95 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point (shuffled) |
 | MALL_SPAWN_S12 | MALL_G_ARCADE | Survivor spawn S12 | Spawn | 2,5,2 | -100,22.5,-78 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point (shuffled) |
+| MALL_E_PHOTOBOOTH_01 | MALL_E_FOOD | Photo booth SNAPPY (curtain; enter) | Hide | 4,8,6 | 157,4,-40 | 0 | SmoothPlastic | #F2994A | Y | EnterBooth | Hide_Curtain | 1 | 0,0 | Public GF hide added in balance pass 2 |
+| MALL_D_VRBOOTH_01 | MALL_D_ELEC | VR demo booth (enclosed; enter) | Hide | 6,8,6 | 47,4,40 | 0 | Glass | #2E3138 | Y | TryVR | Hide_Tunnel | 1 | 0,0 | Public GF hide added in balance pass 2 |
+| MALL_F_DISPLAY_01 | MALL_F_SUPER | Cereal-box display tower (hide behind) | Hide | 6,9,6 | -57,4.5,-43 | 0 | Cardboard | #E8B931 | Y | HideBehind | Hide_Curtain | 1 | 0,0 | Public GF hide added in balance pass 2 |

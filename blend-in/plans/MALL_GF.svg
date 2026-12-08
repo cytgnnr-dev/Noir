@@ -547,6 +547,9 @@
 <rect x="702.0" y="852.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>MALL_SPAWN_S06 Survivor spawn S06</title></rect>
 <rect x="1152.0" y="852.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>MALL_SPAWN_S07 Survivor spawn S07</title></rect>
 <rect x="837.0" y="507.0" width="6.0" height="6.0" fill="#27ae60" fill-opacity="0.25" stroke="#222" stroke-width="0.3"><title>MALL_SPAWN_S08 Survivor spawn S08</title></rect>
+<rect x="1395.0" y="441.0" width="12.0" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>MALL_E_PHOTOBOOTH_01 Photo booth SNAPPY (curtain; enter)</title></rect>
+<rect x="1062.0" y="681.0" width="18.0" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>MALL_D_VRBOOTH_01 VR demo booth (enclosed; enter)</title></rect>
+<rect x="750.0" y="432.0" width="18.0" height="18.0" fill="#8e44ad" fill-opacity="0.85" stroke="#222" stroke-width="0.3"><title>MALL_F_DISPLAY_01 Cereal-box display tower (hide behind)</title></rect>
 <line x1="930.0" y1="918.0" x2="930.0" y2="888.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
 <circle cx="930.0" cy="918.0" r="2.2" fill="#1f6fd1"><title>M_VEST</title></circle>
 <line x1="930.0" y1="888.0" x2="840.0" y2="858.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>

@@ -126,7 +126,7 @@ L: Very bright flat fluorescent (#F7FAFF Brightness 1.4) - no shadows.
 M: Vinyl tile #EDEDED, coloured shelf edges #2E8B57.
 S: Fridge hum, scanner beeps at checkout, trolley wheels.
 H: Aisles create long sightlines; checkout area is a choke point.
-V: Shopping basket prop; NPCs browse aisles constantly; receipt printer MO09. Door MD23 on the west wall is exit K3 to the service yard.
+V: Shopping basket prop; NPCs browse aisles constantly; cereal display tower near the checkouts is a hide; receipt printer MO09. Door MD23 on the west wall is exit K3 to the service yard.
 T: Shelf contents are one MeshPart per shelf; StreamingEnabled model per aisle row.
 @MALL_F_STOR
 O: Supermarket stockroom with racks and pallet hide.
@@ -150,7 +150,7 @@ L: Cool LED (#DDEBFF) plus TV wall glow cycling colours.
 M: Glossy white floor #F2F2F2, black fixtures.
 S: Demo video audio from TV wall, game kiosk beeps.
 H: TV wall back-light silhouettes people standing in front of it.
-V: Use game kiosk (Play emote) or headphone bar to idle.
+V: Use game kiosk (Play emote) or headphone bar to idle; VR demo booth near the west windows is a hide.
 T: TV wall uses SurfaceGui with low-res looping texture animation (client).
 @MALL_D_STOR
 O: Electronics stockroom; router (MO12) and keycard candidate.
@@ -438,7 +438,7 @@ L: Warm pendants over tables (#FFE0B0); bright counters.
 M: Wood-look tile #A0785A, coloured counter fronts per brand.
 S: Cutlery clatter, crowd walla, fryer sizzle near kitchens.
 H: Seated NPCs always eat; a seated player without the Eat emote stands out.
-V: Sit + Eat emote at tables blends best; order at counters.
+V: Sit + Eat emote at tables blends best; order at counters; photo booth SNAPPY on the east wall is a hide.
 T: Table sets expanded by Count/Step; seats are Seat parts enabled by SeatController.
 @MALL_E_K1
 O: Kitchen 1 BURGER BARN (16 deep behind its counter).

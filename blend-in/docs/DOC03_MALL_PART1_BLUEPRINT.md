@@ -17,8 +17,8 @@ A bright, busy two-level shopping mall on a sunny afternoon. A glass skylight fl
 | Rooms | 59 (incl. 5 exterior zones) |
 | Doors | 80 (MD01-MD56 GF, MU01-MU24 UF) |
 | Vertical links | 6: ESC_S_UP, ESC_S_DN, ESC_N_UP, ESC_N_DN, STAIR_N, ELEV |
-| Objects | 205 rows / 339 instances |
-| Hiding spots | 19 instances |
+| Objects | 208 rows / 342 instances |
+| Hiding spots | 22 instances |
 | NPC waypoints / routes | 157 / 11 |
 
 ## 3. Area map (area codes)
@@ -66,8 +66,8 @@ All exit doors have Access = Locked until the final phase (see DOC01 5.7).
 3. **Food court kitchen row** - five coloured brand counters along Z -84.
 4. **Cinema marquee STARLIGHT** - UF, dark until MO11.
 
-## 8. Hiding spots (19)
-Fitting cabins x5 (clothing), garment boxes (clothing stockroom), pallets x2 (supermarket stockroom) and x4 (central storage), mascot BRICKY BEAR (toys), crate (storage), locker bank (lockers), dumpster (waste), showroom bed (LUMEN HOME), play structure + ball pit (TINY TOWN). Exact IDs per room in Part 2.
+## 8. Hiding spots (22)
+Fitting cabins x5 (clothing), garment boxes (clothing stockroom), pallets x2 (supermarket stockroom) and x4 (central storage), mascot BRICKY BEAR (toys), crate (storage), locker bank (lockers), dumpster (waste), showroom bed (LUMEN HOME), play structure + ball pit (TINY TOWN), photo booth SNAPPY (food court), VR demo booth (electronics), cereal display tower (supermarket). Exact IDs per room in Part 2.
 
 ## 9. Objectives
 MO01 generator, MO02 fire panel, MO03 parking ticket, MO04 barrier, MO05 keycard (4 candidate spots), MO06 CCTV loop, MO07 gas valve, MO08 package delivery, MO09 receipt code, MO10 PA announcement, MO11 arcade fuse -> cinema fusebox, MO12 router. Full specs in DOC07.
@@ -96,7 +96,7 @@ Daylight ClockTime 14, skylight with ShadowMap; warm interior accents. Global am
 | Every room has area notes | gen_docs.py | Pass |
 | No third-party IP | manual name review | Fixed: kitchen 3 renamed to SLICE ORBIT (previous name matched a film brand). |
 | Spawn spacing | measured | Same-floor minimum 57 studs (S01/S06); 3D minimum 25 studs (S01 GF / S09 UF). OK. |
-| Hide balance | count | 19 hides for up to 11 survivors: OK but thin on GF public areas (only 5 fitting cabins + mascot). Playtest item. |
+| Hide balance | count | Was 19 with only 6 on public GF (5 fitting cabins + mascot); 3 public GF hides added in balance pass 2 -> 22 total, 9 on public GF. Playtest item. |
 
 Fixes applied during review (history): bridge door widths reduced to 9/7/9; railings shortened; telescope, mop sink, receipt printer, trash bins, headphone bar, PA console moved to clear doors/edges; atrium column count corrected to 6 per side; service waypoints moved off objects.
 

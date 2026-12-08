@@ -38,7 +38,7 @@ Critical path: M0 -> M1 -> M2 -> M3 -> M4 -> M5 -> M6 -> M7 -> M8 -> M9/M10 -> M
 |---|---|---|
 | NPC cost on mobile servers | rounds lag | 24-NPC fallback; 10 Hz loop; no PathfindingService |
 | Behaviour tells too easy (Hunter dominance) | Survivor win rate < 40 % | More NPC idle variety, crowd events, more hides on GF |
-| Hide-heavy hotel floors (84 hides) | Hunter frustration | Cap per-floor hides active per round via seed (e.g. 50 % of guest room hides locked) - decision after M9 playtest |
+| Hide-heavy hotel floors (84 hides) | Hunter frustration | Decided: occupied-room rule (14 of 28 rooms locked per round, DOC07 1.1); tune count after M9 playtest |
 | Escalator/elevator physics bugs | stuck players | Fallback: teleport-based elevator; escalator as moving stairs with fixed velocity |
 | Scope (3 maps) | delay | M8 go/no-go before building maps 2 and 3 |
 | IP / content moderation | takedown | All names, art, music original; reviewed in each map's consistency section |

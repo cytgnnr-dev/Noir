@@ -53,7 +53,7 @@ Instance naming after expansion: `<ObjID>` for Count = 1, `<ObjID>#<n>` (1-based
 
 | Map | Object rows | Instances | Hide | Objective-category | Spawns (incl. Hunter) |
 |---|---|---|---|---|---|
-| MEGA MALL | 205 | 339 | 19 | 15 | 13 |
+| MEGA MALL | 208 | 342 | 22 | 15 | 13 |
 | GRAND HOTEL | 394 | 437 | 106 | 16 | 13 |
 | THE MUSEUM | 117 | 171 | 17 | 14 | 13 |
 

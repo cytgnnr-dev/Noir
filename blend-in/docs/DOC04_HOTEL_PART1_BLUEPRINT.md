@@ -73,7 +73,8 @@ An elegant five-level grand hotel on the afternoon of a gala: crystal chandelier
 3. **Glass-roofed pool AZURE** with underwater lights.
 4. **Ballroom CRYSTAL HALL** - dance floor and stage on F2.
 
-## 8. Hiding spots (106)
+## 8. Hiding spots (106 placed, 64 active per round)
+Seeded occupied-room rule (DOC07 1.1): 14 of 28 guest rooms are locked each round, leaving 42 guest-room hides + 22 others active.
 Guest rooms: bathroom pod, wardrobe, under bed in each of 28 rooms (84). Others: walk-in cooler, sauna, HK carts (GF storage, F3 corridor), steamer trunk, locker bank, receiving pallets, banquet carts, suite beds and wardrobes (4), laundry cart, B1 crates, wine rack.
 
 ## 9. Objectives
@@ -98,7 +99,7 @@ Late afternoon (ClockTime 17, warm low sun through windows and the pool glass ro
 | Every room has notes (template notes shared by HOT_H_*) | gen_docs.py | Pass |
 | Objectives HO01-HO12 all present in data | grep of objects_hotel.csv | Pass (HO02, HO03 install, HO04 A and HO12 were added in this review) |
 | Spawn spacing | measured | Same-floor minimum 60 studs. OK. |
-| Hide balance | count | 106 hides; 84 are in guest rooms. Risk: survivors spread over 28 rooms may make F3/F4 too strong. Playtest item (DOC10). |
+| Hide balance | count | 106 placed, 84 in guest rooms. Resolved by design: occupied-room rule locks 14 rooms per round -> 64 active hides (DOC07 1.1). Exact number of locked rooms remains a playtest tuning value. |
 | No third-party IP | manual | Pass (all names invented). |
 
 Fixes applied during review: sofa, coffee table and armchairs re-placed; bell rack, rota board, HK shelf, luggage shelf, ice machines, corridor consoles, HK cart, suite safe moved to clear doors/edges; room template armchair/desk/chair moved to depth 13 (overlapped the bed in north rooms); route names without commas.
