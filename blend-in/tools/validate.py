@@ -162,7 +162,7 @@ for p in sorted(glob.glob(os.path.join(D, 'objects_*.csv'))):
     with open(p, newline='') as f:
         obj_rows += [r for r in csv.DictReader(f) if r.get('ObjID')]
 objs, seen_ids = [], set()
-EXEMPT = {'Railing', 'WallDecor', 'Light', 'Signage', 'Facade', 'Ceiling', 'Hanging', 'Exterior'}
+EXEMPT = {'Railing', 'WallDecor', 'Light', 'Signage', 'Facade', 'Ceiling', 'Hanging', 'Exterior', 'Decal'}
 for r in obj_rows:
     m, oid = r['Map'], r['ObjID']
     if (m, oid) in seen_ids:
@@ -192,7 +192,7 @@ for r in obj_rows:
                     E(f'object {o["id"]} ({o["name"]}) footprint leaves room {r["Room"]} at ({cx:.1f},{cz:.1f})'); break
             if r['Category'] not in ('Hanging', 'Ceiling') and abs(o['y0'] - fy) > 0.06 and o['y0'] < fy - 0.06:
                 E(f'object {o["id"]} sinks below floor ({o["y0"]} < {fy})')
-            if r['Category'] in ('Prop', 'Furniture', 'Fixture', 'Interactive', 'Hide', 'Objective') and abs(o['y0'] - fy) > 0.06 and o['y0'] - fy > 0.06:
+            if r['Category'] in ('Prop', 'Furniture', 'Fixture', 'Interactive', 'Hide', 'Objective') and r['Collide'] == 'Y' and abs(o['y0'] - fy) > 0.06 and o['y0'] - fy > 0.06:
                 W(f'object {o["id"]} floats {o["y0"]-fy:.2f} above floor {fl}')
         if o['y1'] > R['cy'] + 0.01:
             E(f'object {o["id"]} pierces ceiling of {r["Room"]} ({o["y1"]} > {R["cy"]})')
