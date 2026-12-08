@@ -1,0 +1,4 @@
+Map,XMin,XMax,ZMin,ZMax,BuildXMin,BuildXMax,BuildZMin,BuildZMax,Notes
+MALL,-300,200,-170,170,-160,160,-140,120,Building roof Y=40 (atrium skylight Y=48)
+HOTEL,-230,200,-100,150,-120,120,-80,80,Podium GF/F2 Z -80..80; tower F3/F4 Z -48..20; roof Y=72
+MUSEUM,-170,170,-150,170,-150,150,-110,110,Roof Y=40; rotunda dome apex Y=64

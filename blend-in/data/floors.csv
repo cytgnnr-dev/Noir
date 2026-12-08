@@ -1,0 +1,14 @@
+Map,Floor,Y,Height,Notes
+MALL,EXT,0,0,Exterior ground plane (top surface Y=0)
+MALL,GF,0,20,Ground floor; slab top Y=0
+MALL,UF,20,20,Upper floor; slab top Y=20; roof slab top Y=40
+HOTEL,EXT,0,0,Exterior ground plane
+HOTEL,B1,-16,16,Basement service level
+HOTEL,GF,0,24,Ground floor (lobby double height to Y=40)
+HOTEL,F2,24,16,Event level + lobby gallery
+HOTEL,F3,40,16,Guest floor (Ocean theme)
+HOTEL,F4,56,16,Guest floor + suites (Gold theme); roof slab top Y=72
+MUSEUM,EXT,0,0,Exterior ground plane
+MUSEUM,B1,-16,16,Archives and deep storage
+MUSEUM,GF,0,24,Ground floor (Dino Hall and Space Hall double height to Y=40; Rotunda dome to Y=64)
+MUSEUM,UF,24,16,Upper floor; roof slab top Y=40

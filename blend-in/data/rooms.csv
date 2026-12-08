@@ -1,0 +1,206 @@
+Map,RoomID,Floors,FloorY,CeilY,XMin,XMax,ZMin,ZMax,Kind,Access,Area,Name
+MALL,MALL_A_HALL,GF,0,20,-40,40,80,112,Room,Public,A,Main Entrance Hall
+MALL,MALL_A_HALL,GF,0,20,-40,-20,112,120,Room,Public,A,Main Entrance Hall - ATM nook (west)
+MALL,MALL_A_HALL,GF,0,20,20,40,112,120,Room,Public,A,Main Entrance Hall - cart bay (east)
+MALL,MALL_A_VEST,GF,0,12,-20,20,112,120,Room,Public,A,Entrance Vestibule
+MALL,MALL_B_ATRIUM,GF,0,48,-40,40,-60,80,Room,Public,B,Central Shopping Hall (GF concourse; void to skylight)
+MALL,MALL_B_NLAND,GF,0,20,-40,40,-76,-60,Corridor,Public,B,North Landing GF
+MALL,MALL_WC_N,GF,0,20,-40,-10,-100,-76,Room,Public,B,Restrooms North
+MALL,MALL_ELEV,GF|UF,0,40,-6,6,-88,-76,Elevator,Public,B,Passenger Elevator
+MALL,MALL_JANITOR,GF,0,20,10,22,-100,-76,Room,Staff,I,Janitor Closet
+MALL,MALL_STAIR_N,GF|UF,0,40,22,40,-100,-76,Stair,Public,K,Stair Core North
+MALL,MALL_C_CLOTH,GF,0,20,-90,-40,0,64,Room,Public,C,Clothing Store THREADLINE (sales floor)
+MALL,MALL_C_CLOTH,GF,0,20,-110,-90,0,44,Room,Public,C,Clothing Store THREADLINE (fitting zone)
+MALL,MALL_C_STOR,GF,0,20,-110,-90,44,64,Room,Staff,C,Clothing Stockroom
+MALL,MALL_W_PASS,GF,0,20,-110,-40,64,80,Corridor,Public,J,West Passage
+MALL,MALL_BLOOM,GF,0,20,-110,-40,80,120,Room,Public,A,Florist BLOOM & CO.
+MALL,MALL_J_LOBBY,GF,0,20,-160,-110,40,120,Room,Public,J,Parking Lobby
+MALL,MALL_WC_W,GF,0,20,-160,-110,0,40,Room,Public,J,Restrooms West
+MALL,MALL_F_SUPER,GF,0,20,-160,-40,-70,0,Room,Public,F,Supermarket FRESHWAY (aisles + front end)
+MALL,MALL_F_SUPER,GF,0,20,-100,-40,-100,-70,Room,Public,F,Supermarket FRESHWAY (fresh & frozen)
+MALL,MALL_F_STOR,GF,0,20,-160,-120,-100,-70,Room,Staff,F,Supermarket Stockroom
+MALL,MALL_F_OFFICE,GF,0,20,-120,-100,-100,-70,Room,Staff,F,Supermarket Staff Office
+MALL,MALL_D_ELEC,GF,0,20,40,90,0,64,Room,Public,D,Electronics Store VOLTEDGE (sales floor)
+MALL,MALL_D_ELEC,GF,0,20,90,110,0,44,Room,Public,D,Electronics Store VOLTEDGE (service zone)
+MALL,MALL_D_STOR,GF,0,20,90,110,44,64,Room,Staff,D,Electronics Stockroom
+MALL,MALL_E_PASS,GF,0,20,40,110,64,80,Corridor,Public,K,East Passage
+MALL,MALL_BOOKS,GF,0,20,40,110,80,120,Room,Public,A,Bookstore PAGETURN
+MALL,MALL_K_EXITE,GF,0,20,110,160,64,80,Corridor,Public,K,East Exit Corridor
+MALL,MALL_TOYS,GF,0,20,110,160,80,120,Room,Public,K,Toy Store TOYVANA
+MALL,MALL_WC_E,GF,0,20,110,160,40,64,Room,Public,K,Restrooms East
+MALL,MALL_PETS,GF,0,20,110,160,0,40,Room,Public,E,Pet Shop PAWS & CO.
+MALL,MALL_E_FOOD,GF,0,20,40,160,-84,0,Room,Public,E,Food Court Seating Hall
+MALL,MALL_E_K1,GF,0,20,40,64,-100,-84,Room,Staff,E,Kitchen 1 BURGER BARN
+MALL,MALL_E_K2,GF,0,20,64,88,-100,-84,Room,Staff,E,Kitchen 2 NOODLE NOVA
+MALL,MALL_E_K3,GF,0,20,88,112,-100,-84,Room,Staff,E,Kitchen 3 PIZZA PLANET PIE
+MALL,MALL_E_K4,GF,0,20,112,136,-100,-84,Room,Staff,E,Kitchen 4 TACO TORNADO
+MALL,MALL_E_K5,GF,0,20,136,160,-100,-84,Room,Staff,E,Kitchen 5 SWIRL SCOOPS
+MALL,MALL_SVC,GF,0,20,-160,160,-110,-100,Corridor,Staff,I,Service Corridor
+MALL,MALL_I_STOR,GF,0,20,-40,60,-140,-110,Room,Staff,I,Central Storage Room
+MALL,MALL_WASTE,GF,0,20,-160,-100,-140,-110,Room,Staff,I,Waste & Recycling Room
+MALL,MALL_LOCKERS,GF,0,20,-100,-40,-140,-110,Room,Staff,I,Staff Locker Room
+MALL,MALL_MECH,GF,0,20,60,110,-140,-110,Room,Staff,I,Mechanical & Generator Room
+MALL,MALL_FREIGHT,GF,0,20,110,160,-140,-110,Room,Staff,I,Freight Office
+MALL,MALL_G_BALC_W,UF,20,40,-40,-20,-60,80,Corridor,Public,G,West Balcony
+MALL,MALL_G_BALC_E,UF,20,40,20,40,-60,80,Corridor,Public,G,East Balcony
+MALL,MALL_G_BRIDGE_N,UF,20,40,-20,20,-60,-50,Corridor,Public,G,North Bridge
+MALL,MALL_G_BRIDGE_C,UF,20,40,-20,20,10,18,Corridor,Public,G,Center Bridge (escalator landing)
+MALL,MALL_G_BRIDGE_S,UF,20,40,-20,20,70,80,Corridor,Public,G,South Bridge
+MALL,MALL_G_LOUNGE,UF,20,40,-40,40,80,120,Room,Public,G,Skyline Lounge
+MALL,MALL_G_NLAND,UF,20,40,-40,40,-76,-60,Corridor,Public,G,North Landing UF
+MALL,MALL_H_SEC,UF,20,40,-40,-10,-100,-76,Room,Restricted,H,Security Room
+MALL,MALL_OFFICE,UF,20,40,10,22,-100,-76,Room,Staff,H,Mall Management Office
+MALL,MALL_G_STRIDE,UF,20,40,-110,-40,20,80,Room,Public,G,Sports Store STRIDE
+MALL,MALL_G_LUMEN,UF,20,40,-110,-40,-40,20,Room,Public,G,Home Store LUMEN HOME
+MALL,MALL_G_ARCADE,UF,20,40,-160,-40,-100,-40,Room,Public,G,Arcade NEONBYTE
+MALL,MALL_G_CAFE,UF,20,40,-110,-40,80,120,Room,Public,G,Cafe CLOUD NINE
+MALL,MALL_G_GLOW,UF,20,40,40,110,20,80,Room,Public,G,Beauty Store GLOW
+MALL,MALL_G_VELVET,UF,20,40,40,110,-40,20,Room,Public,G,Jewelry Store VELVET
+MALL,MALL_G_CINEMA,UF,20,40,40,160,-100,-40,Room,Public,G,Cinema Lobby STARLIGHT
+MALL,MALL_G_KIDS,UF,20,40,40,110,80,120,Room,Public,G,Play Zone TINY TOWN
+MALL,MALL_X_PLAZA,EXT,0,200,-160,160,120,170,Exterior,Escape,A,Entrance Plaza
+MALL,MALL_X_PARK,EXT,0,200,-300,-160,0,170,Exterior,Escape,J,Parking Lot
+MALL,MALL_X_YARD,EXT,0,200,-300,-160,-170,0,Exterior,Escape,K,West Service Yard
+MALL,MALL_X_DOCK,EXT,0,200,-40,60,-170,-140,Exterior,Escape,I,Loading Dock Apron
+MALL,MALL_X_EPAD,EXT,0,200,160,180,60,84,Exterior,Escape,K,East Fire Exit Pad
+HOTEL,HOT_U_GARAGE,B1,-16,0,-120,120,10,80,Room,Staff,U,Service Garage
+HOTEL,HOT_U_SPINE,B1,-16,0,-60,60,-20,10,Corridor,Staff,U,Service Spine
+HOTEL,HOT_M_LAUNDRY,B1,-16,0,-120,-60,-48,10,Room,Staff,M,Laundry
+HOTEL,HOT_U_MECH,B1,-16,0,60,120,-48,10,Room,Staff,U,Boiler & Mechanical
+HOTEL,HOT_U_STORE,B1,-16,0,-42,-6,-48,-20,Room,Staff,U,General Storage
+HOTEL,HOT_U_LINEN,B1,-16,0,6,42,-48,-20,Room,Staff,U,Linen Store
+HOTEL,HOT_U_NCORR,B1,-16,0,-120,120,-56,-48,Corridor,Staff,U,B1 North Corridor
+HOTEL,HOT_U_GEN,B1,-16,0,-120,-60,-80,-56,Room,Staff,U,Generator Room
+HOTEL,HOT_U_WASTE,B1,-16,0,-60,0,-80,-56,Room,Staff,U,Waste Room
+HOTEL,HOT_U_COLD,B1,-16,0,0,60,-80,-56,Room,Staff,U,Cold Storage
+HOTEL,HOT_U_WINE,B1,-16,0,60,120,-80,-56,Room,Staff,U,Wine Cellar
+HOTEL,HOT_U_RAMP,B1,-16,0,-200,-120,60,76,Ramp,Staff,U,Garage Ramp (rises from Y-16 at X-120 to Y0 at X-200)
+HOTEL,HOT_STAIR_A,B1|GF|F2|F3|F4,-16,72,-60,-42,-48,-20,Stair,Public,L,Stair A (West)
+HOTEL,HOT_STAIR_B,B1|GF|F2|F3|F4,-16,72,42,60,-48,-20,Stair,Public,L,Stair B (East)
+HOTEL,HOT_ELEV_G1,GF|F2|F3|F4,0,72,-21,-9,-32,-20,Elevator,Public,K,Guest Elevator 1
+HOTEL,HOT_ELEV_G2,GF|F2|F3|F4,0,72,-6,6,-32,-20,Elevator,Public,K,Guest Elevator 2
+HOTEL,HOT_ELEV_G3,GF|F2|F3|F4,0,72,9,21,-32,-20,Elevator,Public,K,Guest Elevator 3
+HOTEL,HOT_ELEV_SVC,B1|GF|F2|F3|F4,-16,72,-6,6,-48,-36,Elevator,Staff,U,Service Elevator
+HOTEL,HOT_B_LOBBY,GF,0,40,-50,50,10,80,Room,Public,B,Grand Lobby (incl. Reception C and Lounge D zones)
+HOTEL,HOT_K_HALL,GF,0,24,-30,30,-20,10,Room,Public,K,Elevator Hall GF
+HOTEL,HOT_E_REST,GF,0,24,-120,-50,10,80,Room,Public,E,Restaurant THE GILDED FORK
+HOTEL,HOT_F_KITCHEN,GF,0,24,-120,-60,-48,10,Room,Staff,F,Professional Kitchen
+HOTEL,HOT_SCW,GF,0,24,-60,-30,-20,10,Corridor,Staff,C,Staff Corridor West (reception back office)
+HOTEL,HOT_SPA_LOBBY,GF,0,24,30,60,-20,10,Room,Public,S,Spa Reception
+HOTEL,HOT_R_POOL,GF,0,24,50,120,10,80,Room,Public,R,Swimming Pool AZURE
+HOTEL,HOT_S_SPA,GF,0,24,60,120,-48,10,Room,Public,S,Spa SERENITY
+HOTEL,HOT_O_HKSTOR,GF,0,24,-42,-6,-48,-32,Room,Staff,O,Housekeeping Main Storage
+HOTEL,HOT_LUGGAGE,GF,0,24,6,42,-48,-32,Room,Staff,C,Luggage Room
+HOTEL,HOT_BELL,GF,0,24,-42,-21,-32,-20,Room,Staff,C,Bell Desk Storage
+HOTEL,HOT_ICE_GF,GF,0,24,21,42,-32,-20,Room,Public,K,Vending Nook GF
+HOTEL,HOT_N_CORR,GF,0,24,-120,120,-56,-48,Corridor,Staff,U,GF Service Corridor
+HOTEL,HOT_RECEIVING,GF,0,24,-120,-80,-80,-56,Room,Staff,U,Receiving Dock Room
+HOTEL,HOT_N_BREAK,GF,0,24,-80,-50,-80,-56,Room,Staff,N,Employee Break Room
+HOTEL,HOT_T_SEC,GF,0,24,-50,-20,-80,-56,Room,Restricted,T,Hotel Security Room
+HOTEL,HOT_LOCKERS,GF,0,24,-20,20,-80,-56,Room,Staff,N,Staff Lockers
+HOTEL,HOT_ENGINEER,GF,0,24,20,60,-80,-56,Room,Staff,U,Engineering Workshop
+HOTEL,HOT_PLANT,GF,0,24,60,120,-80,-56,Room,Staff,V,Pool Plant & East Exit
+HOTEL,HOT_GAL,F2,24,40,-50,-42,10,80,Corridor,Public,B,Lobby Gallery (west)
+HOTEL,HOT_GAL,F2,24,40,42,50,10,80,Corridor,Public,B,Lobby Gallery (east)
+HOTEL,HOT_GAL,F2,24,40,-42,42,10,18,Corridor,Public,B,Lobby Gallery (north)
+HOTEL,HOT_K_HALL2,F2,24,40,-30,30,-20,10,Room,Public,K,Elevator Hall F2
+HOTEL,HOT_F2_WCORR,F2,24,40,-60,-30,-20,10,Corridor,Public,Q,F2 West Corridor
+HOTEL,HOT_F2_ECORR,F2,24,40,30,60,-20,10,Corridor,Public,P,F2 East Corridor
+HOTEL,HOT_Q_BALLROOM,F2,24,40,-120,-50,10,80,Room,Public,Q,Ballroom CRYSTAL HALL
+HOTEL,HOT_Q_FOYER,F2,24,40,-120,-60,-20,10,Room,Public,Q,Ballroom Pre-function Foyer
+HOTEL,HOT_Q_PANTRY,F2,24,40,-120,-60,-48,-20,Room,Staff,Q,Banquet Pantry
+HOTEL,HOT_P_CONF_A,F2,24,40,50,120,45,80,Room,Public,P,Conference Room A (SUMMIT)
+HOTEL,HOT_P_CONF_B,F2,24,40,50,120,10,45,Room,Public,P,Conference Room B (HORIZON)
+HOTEL,HOT_P_BIZ,F2,24,40,60,120,-48,10,Room,Public,P,Business Lounge
+HOTEL,HOT_O_HK2,F2,24,40,-42,-6,-48,-32,Room,Staff,O,Housekeeping Closet F2
+HOTEL,HOT_AV,F2,24,40,6,42,-48,-32,Room,Staff,P,AV Equipment Room
+HOTEL,HOT_NOOKW2,F2,24,40,-42,-21,-32,-20,Room,Staff,O,Service Nook West F2
+HOTEL,HOT_NOOKE2,F2,24,40,21,42,-32,-20,Room,Public,K,Vending Nook F2
+HOTEL,HOT_J_CORR3,F3,40,56,-120,120,-20,-10,Corridor,Public,J,Guest Corridor F3
+HOTEL,HOT_O_HK3,F3,40,56,-42,-6,-48,-32,Room,Staff,O,Housekeeping Closet F3
+HOTEL,HOT_CHUTE3,F3,40,56,6,42,-48,-32,Room,Staff,O,Linen Chute Room F3
+HOTEL,HOT_NOOKW3,F3,40,56,-42,-21,-32,-20,Room,Staff,O,Service Nook West F3
+HOTEL,HOT_NOOKE3,F3,40,56,21,42,-32,-20,Room,Public,J,Ice & Vending F3
+HOTEL,HOT_H_301,F3,40,56,-120,-100,-48,-20,Room,Public,H,Room 301
+HOTEL,HOT_H_302,F3,40,56,-100,-80,-48,-20,Room,Public,H,Room 302
+HOTEL,HOT_H_303,F3,40,56,-80,-60,-48,-20,Room,Public,H,Room 303
+HOTEL,HOT_H_304,F3,40,56,-120,-100,-10,20,Room,Public,H,Room 304
+HOTEL,HOT_H_305,F3,40,56,-100,-80,-10,20,Room,Public,H,Room 305
+HOTEL,HOT_H_306,F3,40,56,-80,-60,-10,20,Room,Public,H,Room 306
+HOTEL,HOT_H_307,F3,40,56,-60,-40,-10,20,Room,Public,H,Room 307
+HOTEL,HOT_H_308,F3,40,56,-40,-20,-10,20,Room,Public,H,Room 308
+HOTEL,HOT_H_309,F3,40,56,-20,0,-10,20,Room,Public,H,Room 309
+HOTEL,HOT_H_310,F3,40,56,0,20,-10,20,Room,Public,H,Room 310
+HOTEL,HOT_H_311,F3,40,56,20,40,-10,20,Room,Public,H,Room 311
+HOTEL,HOT_H_312,F3,40,56,40,60,-10,20,Room,Public,H,Room 312
+HOTEL,HOT_H_313,F3,40,56,60,80,-10,20,Room,Public,H,Room 313
+HOTEL,HOT_H_314,F3,40,56,80,100,-10,20,Room,Public,H,Room 314
+HOTEL,HOT_H_315,F3,40,56,100,120,-10,20,Room,Public,H,Room 315
+HOTEL,HOT_H_316,F3,40,56,60,80,-48,-20,Room,Public,H,Room 316
+HOTEL,HOT_H_317,F3,40,56,80,100,-48,-20,Room,Public,H,Room 317
+HOTEL,HOT_H_318,F3,40,56,100,120,-48,-20,Room,Public,H,Room 318
+HOTEL,HOT_J_CORR4,F4,56,72,-80,80,-20,-10,Corridor,Public,J,Guest Corridor F4
+HOTEL,HOT_O_HK4,F4,56,72,-42,-6,-48,-32,Room,Staff,O,Housekeeping Closet F4
+HOTEL,HOT_CHUTE4,F4,56,72,6,42,-48,-32,Room,Staff,O,Linen Chute Room F4
+HOTEL,HOT_NOOKW4,F4,56,72,-42,-21,-32,-20,Room,Staff,O,Service Nook West F4
+HOTEL,HOT_NOOKE4,F4,56,72,21,42,-32,-20,Room,Public,J,Ice & Vending F4
+HOTEL,HOT_H_401,F4,56,72,-80,-60,-48,-20,Room,Public,H,Room 401
+HOTEL,HOT_H_402,F4,56,72,-80,-60,-10,20,Room,Public,H,Room 402
+HOTEL,HOT_H_403,F4,56,72,-60,-40,-10,20,Room,Public,H,Room 403
+HOTEL,HOT_H_404,F4,56,72,-40,-20,-10,20,Room,Public,H,Room 404
+HOTEL,HOT_H_405,F4,56,72,-20,0,-10,20,Room,Public,H,Room 405
+HOTEL,HOT_H_406,F4,56,72,0,20,-10,20,Room,Public,H,Room 406
+HOTEL,HOT_H_407,F4,56,72,20,40,-10,20,Room,Public,H,Room 407
+HOTEL,HOT_H_408,F4,56,72,40,60,-10,20,Room,Public,H,Room 408
+HOTEL,HOT_H_409,F4,56,72,60,80,-10,20,Room,Public,H,Room 409
+HOTEL,HOT_H_410,F4,56,72,60,80,-48,-20,Room,Public,H,Room 410
+HOTEL,HOT_I_SUITE_W,F4,56,72,-120,-80,-48,20,Room,Public,I,Suite 411 AURORA
+HOTEL,HOT_I_SUITE_E,F4,56,72,80,120,-48,20,Room,Public,I,Suite 412 SOLSTICE
+HOTEL,HOT_X_DRIVE,EXT,0,200,-120,120,80,150,Exterior,Escape,A,Driveway & Porte-cochere
+HOTEL,HOT_X_SVCYARD,EXT,0,200,-160,-120,-90,-50,Exterior,Escape,V,Service Yard
+HOTEL,HOT_X_EPAD,EXT,0,200,120,140,-76,-60,Exterior,Escape,V,East Fire Exit Pad
+HOTEL,HOT_X_TERRACE,EXT,0,200,-150,-120,20,70,Exterior,Escape,V,Restaurant Terrace
+HOTEL,HOT_X_RAMPTOP,EXT,0,200,-230,-200,52,84,Exterior,Escape,V,Garage Ramp Exit
+MUSEUM,MUS_B_LOBBY,GF,0,64,-50,50,40,60,Room,Public,B,Rotunda Lobby (north band)
+MUSEUM,MUS_B_LOBBY,GF,0,64,-30,30,60,110,Room,Public,B,Rotunda Lobby (rotunda; incl. Reception C)
+MUSEUM,MUS_I_GIFT,GF,0,24,-50,-30,60,110,Room,Public,I,Gift Shop
+MUSEUM,MUS_J_CAFE,GF,0,24,30,50,60,110,Room,Public,J,Museum Cafe FOSSIL & FOAM
+MUSEUM,MUS_D_DINO,GF,0,40,-150,-50,-30,110,Room,Public,D,Dinosaur Hall
+MUSEUM,MUS_E_ANCIENT,GF,0,24,50,150,10,110,Room,Public,E,Ancient History Hall
+MUSEUM,MUS_F_SPACE,GF,0,40,50,150,-102,10,Room,Public,F,Space Hall
+MUSEUM,MUS_H_SCIENCE,GF,0,24,-50,50,-30,40,Room,Public,H,Interactive Science Hall
+MUSEUM,MUS_STAIR_W,B1|GF|UF,-16,40,-50,-32,-58,-30,Stair,Staff,N,Stair West
+MUSEUM,MUS_STAIR_E,B1|GF|UF,-16,40,32,50,-58,-30,Stair,Staff,N,Stair East
+MUSEUM,MUS_GUARD,GF,0,24,-32,0,-58,-30,Room,Staff,M,Guard Post
+MUSEUM,MUS_FIRSTAID,GF,0,24,0,32,-58,-30,Room,Staff,N,First Aid Room
+MUSEUM,MUS_N_STAFF,GF,0,24,-50,50,-70,-58,Corridor,Staff,N,GF Staff Corridor
+MUSEUM,MUS_LOCKERS,GF,0,24,-50,-8,-102,-70,Room,Staff,N,Staff Lockers & Break
+MUSEUM,MUS_FREIGHT,B1|GF|UF,-16,40,-8,8,-86,-70,Elevator,Staff,N,Freight Elevator
+MUSEUM,MUS_ELECTRICAL,GF,0,24,8,50,-102,-70,Room,Staff,N,Electrical Room
+MUSEUM,MUS_N_SVC,GF,0,24,-50,150,-110,-102,Corridor,Staff,N,North Service Corridor
+MUSEUM,MUS_K_LOAD,GF,0,24,-150,-90,-110,-38,Room,Staff,K,Loading Bay & Crate Storage
+MUSEUM,MUS_L_RESTORE,GF,0,24,-90,-50,-110,-38,Room,Staff,L,Restoration Workshop
+MUSEUM,MUS_SPINE,GF,0,24,-150,-50,-38,-30,Corridor,Staff,N,West Staff Spine
+MUSEUM,MUS_O_ARCHIVE,B1,-16,0,-50,-8,-110,-70,Room,Staff,O,Underground Archives (west stacks)
+MUSEUM,MUS_O_ARCHIVE,B1,-16,0,8,50,-110,-70,Room,Staff,O,Underground Archives (east stacks)
+MUSEUM,MUS_O_ARCHIVE,B1,-16,0,-8,8,-110,-86,Room,Staff,O,Underground Archives (vault aisle)
+MUSEUM,MUS_O_READING,B1,-16,0,-32,32,-58,-30,Room,Staff,O,Archive Reading Room
+MUSEUM,MUS_B1_CORR,B1,-16,0,-150,50,-70,-58,Corridor,Staff,N,B1 Corridor
+MUSEUM,MUS_K_DEEP,B1,-16,0,-150,-50,-110,-70,Room,Staff,K,Deep Storage
+MUSEUM,MUS_O_COLD,B1,-16,0,-150,-90,-58,-30,Room,Staff,O,Fossil Cold Vault
+MUSEUM,MUS_PUMP,B1,-16,0,-90,-50,-58,-30,Room,Staff,N,Pump Room
+MUSEUM,MUS_UF_MEZZ,UF,24,40,-50,50,40,60,Corridor,Public,B,Rotunda Mezzanine
+MUSEUM,MUS_G_ART,UF,24,40,50,150,10,110,Room,Public,G,Art Gallery
+MUSEUM,MUS_D_BALC,UF,24,40,-62,-50,-30,110,Corridor,Public,D,Dinosaur Hall Overlook Balcony
+MUSEUM,MUS_P_VAULT,UF,24,40,-50,50,-20,40,Room,Restricted,P,Restricted Exhibition THE OBSIDIAN VAULT
+MUSEUM,MUS_UF_STAFF,UF,24,40,-50,50,-30,-20,Corridor,Staff,N,UF Staff Corridor
+MUSEUM,MUS_M_SEC,UF,24,40,-32,0,-58,-30,Room,Restricted,M,Security Control Room
+MUSEUM,MUS_CURATOR,UF,24,40,0,32,-58,-30,Room,Staff,N,Curator Office
+MUSEUM,MUS_UF_NCORR,UF,24,40,-50,50,-70,-58,Corridor,Staff,N,UF North Corridor
+MUSEUM,MUS_OFFICES,UF,24,40,-50,-8,-102,-70,Room,Staff,N,Administration Offices
+MUSEUM,MUS_SERVER,UF,24,40,8,50,-102,-70,Room,Staff,N,Server Room
+MUSEUM,MUS_X_PLAZA,EXT,0,200,-150,150,110,170,Exterior,Escape,A,Museum Plaza & Portico
+MUSEUM,MUS_X_DOCK,EXT,0,200,-150,-90,-150,-110,Exterior,Escape,Q,Loading Dock Apron
+MUSEUM,MUS_X_EPAD_E,EXT,0,200,150,170,50,74,Exterior,Escape,Q,East Fire Exit Pad
+MUSEUM,MUS_X_EPAD_NE,EXT,0,200,150,170,-114,-98,Exterior,Escape,Q,Northeast Service Exit Pad
+MUSEUM,MUS_X_EPAD_W,EXT,0,200,-170,-150,28,52,Exterior,Escape,Q,West Fire Exit Pad
