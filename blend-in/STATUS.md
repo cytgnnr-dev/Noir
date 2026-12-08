@@ -11,7 +11,7 @@ Definitions: **Designed** = described in a design document. **Specified** = exac
 | THE MUSEUM layout + objects (DOC05, data) | Yes | Yes (validator 0 errors) | No | No |
 | NPC system, waypoints, routes (DOC06, data) | Yes | Yes (505 waypoints, 33 routes validated) | No | No |
 | Objectives 3 x 12 (DOC07) | Yes | Yes (all IDs mapped to objects) | No | No |
-| UI, audio, animation (DOC08) | Yes | Partly (screens and elements specified; no mockups, no assets) | No | No |
+| UI, audio, animation (DOC08) | Yes | Partly (screens specified, 22 layout wireframes in `ui/`; no final art, no audio/animation assets) | No | No |
 | Object database (DOC09, data) | Yes | Yes | No | No |
 | Roadmap (DOC10) | Yes | n/a | No | No |
 | Data validator `tools/validate.py` | Yes | Yes | Yes (Python tool, runs) | Partly: reports 0 errors on current data; error detection was checked by injecting faults during development, no automated test suite |

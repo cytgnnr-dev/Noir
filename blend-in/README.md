@@ -24,4 +24,5 @@ Generated files (Part 2 area sheets, DOC06 Part 2, DOC09 Parts 1-3, `plans/*.svg
 - `tools/validate.py` - consistency checker. `python3 blend-in/tools/validate.py` -> must print `0 errors, 0 warnings`.
 - `tools/gen_docs.py` - regenerates area sheets, waypoint docs, object inventory and SVG floor plans.
 - `tools/gen_hotel_rooms.py` - expands the hotel room template.
+- `tools/gen_ui_wireframes.py` + `ui/` - UI layout wireframes (PC and phone) for every screen in DOC08.
 - `plans/` - top-down floor plans per map and floor (north up, 10-stud grid).

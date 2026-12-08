@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" font-family="Arial">
+<rect width="1280" height="720" fill="#6b7a86"/>
+<text x="640.0" y="360.0" text-anchor="middle" fill="#8996a1" font-size="60">(3D game view)</text>
+<rect x="16" y="16" width="1248" height="688" fill="none" stroke="#ffd54f" stroke-dasharray="6,4"/>
+<rect x="515.2" y="29.8" width="249.6" height="48.2" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="640.0" y="58.2" text-anchor="middle" fill="#fff" font-size="13">MAIN  2:59</text>
+<rect x="427.8" y="84.8" width="424.3" height="27.5" rx="6" fill="#F2994A" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="640.0" y="102.9" text-anchor="middle" fill="#fff" font-size="13">PROGRESS [######----] 60 %</text>
+<rect x="41.0" y="29.8" width="324.5" height="137.6" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="203.2" y="86.9" text-anchor="middle" fill="#fff" font-size="13">EVENT FEED</text>
+<text x="203.2" y="102.9" text-anchor="middle" fill="#fff" font-size="13">Objective done: Reset the router</text>
+<text x="203.2" y="118.9" text-anchor="middle" fill="#fff" font-size="13">A survivor was caught (7 left)</text>
+<rect x="939.5" y="139.8" width="299.5" height="247.7" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="1089.3" y="236.0" text-anchor="middle" fill="#fff" font-size="13">OBJECTIVES (tap = arrow)</text>
+<text x="1089.3" y="252.0" text-anchor="middle" fill="#fff" font-size="13">[ ] Generator - Mech room</text>
+<text x="1089.3" y="268.0" text-anchor="middle" fill="#fff" font-size="13">[x] Router - Elec. stock</text>
+<text x="1089.3" y="284.0" text-anchor="middle" fill="#fff" font-size="13">[ ] Gas valve - Kitchen 3</text>
+<text x="1089.3" y="300.0" text-anchor="middle" fill="#fff" font-size="13">...</text>
+<rect x="577.6" y="552.6" width="124.8" height="117.0" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="640.0" y="607.5" text-anchor="middle" fill="#fff" font-size="13">SUSPICION</text>
+<text x="640.0" y="623.5" text-anchor="middle" fill="#fff" font-size="13">(eye ring 0-100)</text>
+<rect x="41.0" y="566.4" width="149.8" height="103.2" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="115.8" y="614.3" text-anchor="middle" fill="#fff" font-size="13">DISGUISE</text>
+<text x="115.8" y="630.3" text-anchor="middle" fill="#fff" font-size="13">STAFF</text>
+<rect x="515.2" y="325.6" width="249.6" height="68.8" rx="6" fill="#27AE60" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="640.0" y="364.3" text-anchor="middle" fill="#fff" font-size="13">Prompt: [E] Hold - Restart (ring)</text>
+<rect x="1014.4" y="621.4" width="224.6" height="48.2" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="1126.7" y="649.9" text-anchor="middle" fill="#fff" font-size="13">[G] Emotes  [Shift] Sprint</text>
+<text x="20" y="700" fill="#ffd54f" font-size="11">BLEND IN wireframe HUD_SURVIVOR PC 1280x720 - yellow = safe area - DOC08</text></svg>

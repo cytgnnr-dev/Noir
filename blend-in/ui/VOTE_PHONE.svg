@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="390" font-family="Arial">
+<rect width="844" height="390" fill="#6b7a86"/>
+<text x="422.0" y="195.0" text-anchor="middle" fill="#8996a1" font-size="32">(3D game view)</text>
+<rect x="16" y="16" width="812" height="358" fill="none" stroke="#ffd54f" stroke-dasharray="6,4"/>
+<rect x="340.8" y="26.7" width="162.4" height="28.6" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="44.4" text-anchor="middle" fill="#fff" font-size="10">VOTE  00:10 (timer ring)</text>
+<rect x="56.6" y="80.4" width="227.4" height="222.0" rx="6" fill="#2F80ED" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="170.3" y="181.8" text-anchor="middle" fill="#fff" font-size="10">MEGA MALL</text>
+<text x="170.3" y="194.8" text-anchor="middle" fill="#fff" font-size="10">2 floors</text>
+<text x="170.3" y="207.8" text-anchor="middle" fill="#fff" font-size="10">votes ||||  4</text>
+<rect x="308.3" y="80.4" width="227.4" height="222.0" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="181.8" text-anchor="middle" fill="#fff" font-size="10">GRAND HOTEL</text>
+<text x="422.0" y="194.8" text-anchor="middle" fill="#fff" font-size="10">5 levels</text>
+<text x="422.0" y="207.8" text-anchor="middle" fill="#fff" font-size="10">votes ||  2</text>
+<rect x="560.0" y="80.4" width="227.4" height="222.0" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="673.7" y="181.8" text-anchor="middle" fill="#fff" font-size="10">THE MUSEUM</text>
+<text x="673.7" y="194.8" text-anchor="middle" fill="#fff" font-size="10">3 levels</text>
+<text x="673.7" y="207.8" text-anchor="middle" fill="#fff" font-size="10">votes |||  3</text>
+<rect x="259.6" y="320.3" width="324.8" height="28.6" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="338.0" text-anchor="middle" fill="#fff" font-size="10">Tie -&gt; &quot;Random pick: ...&quot; banner</text>
+<text x="20" y="370" fill="#ffd54f" font-size="11">BLEND IN wireframe VOTE PHONE 844x390 - yellow = safe area - DOC08</text></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="390" font-family="Arial">
+<rect width="844" height="390" fill="#6b7a86"/>
+<text x="422.0" y="195.0" text-anchor="middle" fill="#8996a1" font-size="32">(3D game view)</text>
+<rect x="16" y="16" width="812" height="358" fill="none" stroke="#ffd54f" stroke-dasharray="6,4"/>
+<rect x="300.2" y="26.7" width="243.6" height="32.2" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="46.2" text-anchor="middle" fill="#fff" font-size="10">Next round in 00:20  |  9 / 12 players (min 8)</text>
+<rect x="32.2" y="26.7" width="162.4" height="25.1" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="113.4" y="42.6" text-anchor="middle" fill="#fff" font-size="10">Coins 1,240  |  Lv 7 [xp bar]</text>
+<rect x="633.1" y="26.7" width="178.6" height="32.2" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="722.4" y="46.2" text-anchor="middle" fill="#fff" font-size="10">Hunter chance 11 %  [opt-out toggle]</text>
+<rect x="32.2" y="309.6" width="129.9" height="46.5" rx="6" fill="#2F80ED" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="97.2" y="336.2" text-anchor="middle" fill="#fff" font-size="10">LOCKER (lobby cosmetics)</text>
+<rect x="519.4" y="238.0" width="292.3" height="118.1" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="665.6" y="300.4" text-anchor="middle" fill="#fff" font-size="10">HOW TO PLAY  &lt; 1/4 &gt;  Blend - Objectives - Hide - Escape</text>
+<text x="20" y="370" fill="#ffd54f" font-size="11">BLEND IN wireframe LOBBY PHONE 844x390 - yellow = safe area - DOC08</text></svg>

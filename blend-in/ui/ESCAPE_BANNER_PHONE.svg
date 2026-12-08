@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="390" font-family="Arial">
+<rect width="844" height="390" fill="#6b7a86"/>
+<text x="422.0" y="195.0" text-anchor="middle" fill="#8996a1" font-size="32">(3D game view)</text>
+<rect x="16" y="16" width="812" height="358" fill="none" stroke="#ffd54f" stroke-dasharray="6,4"/>
+<rect x="16.0" y="69.7" width="812.0" height="50.1" rx="6" fill="#F2994A" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="98.1" text-anchor="middle" fill="#fff" font-size="10">EXITS OPEN  -  Main entrance | Loading dock | ...  (alarm)</text>
+<rect x="340.8" y="23.2" width="162.4" height="25.1" rx="6" fill="#E74C3C" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="39.0" text-anchor="middle" fill="#fff" font-size="10">ESCAPE  0:45</text>
+<rect x="397.6" y="159.2" width="48.7" height="35.8" rx="6" fill="#27AE60" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="173.9" text-anchor="middle" fill="#fff" font-size="10">-&gt; arrow</text>
+<text x="422.0" y="186.9" text-anchor="middle" fill="#fff" font-size="10">(survivors)</text>
+<text x="20" y="370" fill="#ffd54f" font-size="11">BLEND IN wireframe ESCAPE_BANNER PHONE 844x390 - yellow = safe area - DOC08</text></svg>

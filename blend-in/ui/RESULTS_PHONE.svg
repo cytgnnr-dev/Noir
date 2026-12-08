@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="390" font-family="Arial">
+<rect width="844" height="390" fill="#6b7a86"/>
+<text x="422.0" y="195.0" text-anchor="middle" fill="#8996a1" font-size="32">(3D game view)</text>
+<rect x="16" y="16" width="812" height="358" fill="none" stroke="#ffd54f" stroke-dasharray="6,4"/>
+<rect x="178.4" y="33.9" width="487.2" height="53.7" rx="6" fill="#2F80ED" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="422.0" y="64.1" text-anchor="middle" fill="#fff" font-size="10">SURVIVORS WIN  (or HUNTER WINS / DRAW)</text>
+<rect x="97.2" y="105.5" width="406.0" height="214.8" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="300.2" y="196.7" text-anchor="middle" fill="#fff" font-size="10">STATS</text>
+<text x="300.2" y="209.7" text-anchor="middle" fill="#fff" font-size="10">Escaped 6 / 10  Caught 4</text>
+<text x="300.2" y="222.7" text-anchor="middle" fill="#fff" font-size="10">Objectives 6 / 7  False tags 3</text>
+<text x="300.2" y="235.7" text-anchor="middle" fill="#fff" font-size="10">Per-player rows...</text>
+<rect x="527.6" y="105.5" width="219.2" height="107.4" rx="6" fill="#F2994A" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="637.2" y="143.0" text-anchor="middle" fill="#fff" font-size="10">REWARDS</text>
+<text x="637.2" y="156.0" text-anchor="middle" fill="#fff" font-size="10">+30 win  +25 escape</text>
+<text x="637.2" y="169.0" text-anchor="middle" fill="#fff" font-size="10">+10 x objectives</text>
+<text x="637.2" y="182.0" text-anchor="middle" fill="#fff" font-size="10">XP bar</text>
+<rect x="527.6" y="230.8" width="219.2" height="39.4" rx="6" fill="#1B1E24" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="637.2" y="253.8" text-anchor="middle" fill="#fff" font-size="10">Back to lobby in 0:10</text>
+<rect x="527.6" y="280.9" width="219.2" height="39.4" rx="6" fill="#E74C3C" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="637.2" y="303.9" text-anchor="middle" fill="#fff" font-size="10">REPORT</text>
+<text x="20" y="370" fill="#ffd54f" font-size="11">BLEND IN wireframe RESULTS PHONE 844x390 - yellow = safe area - DOC08</text></svg>
