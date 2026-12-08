@@ -36,8 +36,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | HOT_C4_RUNNER | Carpet runner (Gold damask) | Decal | 160 x 0.1 x 8 | (0, 56.05, -15) | 0 | Fabric #B08D3C | N | - | 1 |
 | HOT_SPAWN_S10 | Survivor spawn 10 | Spawn | 2 x 5 x 2 | (40, 58.5, -15) | 0 | Plastic #2ECC71 | N | - | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
-- **NPC waypoints:** H_C4_SW (F4 -75,-15) []; H_C4_65 (F4 -65,-15) []; H_C4_A (F4 -51,-15) []; H_C4_25 (F4 -25,-15) []; H_C4_C (F4 0,-15) [Idle]; H_C4_15 (F4 15,-15) []; H_C4_B (F4 51,-15) []; H_C4_75 (F4 75,-15) []
-- **NPC routes through this area:** R_H07
+- **NPC waypoints:** H_C4_SW (F4 -75,-15) []; H_C4_65 (F4 -65,-15) []; H_C4_A (F4 -51,-15) []; H_C4_25 (F4 -25,-15) []; H_C4_C (F4 0,-15) [Idle]; H_C4_15 (F4 15,-15) []; H_C4_B (F4 51,-15) []; H_C4_75 (F4 75,-15) []; H_C4_31 (F4 31.5,-15) []; H_C4_W31 (F4 -31.5,-15) []
+- **NPC routes through this area:** R_H07, R_H11
 - **Overview / layout:** F4 guest corridor serving rooms 401-410 and suites 411/412.
 - **Lighting:** Sconces.
 - **Materials & colours:** Carpet runner, accent #B08D3C.
@@ -60,7 +60,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 |---|---|---|---|---|---|---|---|---|---|
 | HOT_ICE4 | Ice machine | Fixture | 6 x 6 x 3 | (38, 59, -30) | 0 | Metal #B8BDC4 | Y | GetIce | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_NE4 (F4 31.5,-26) [Idle]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** Ice and vending F4.
 - **Lighting:** Machine glow.
 - **Materials & colours:** Tile.
@@ -105,7 +106,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 - **Vertical links:** ELEV_G2 (Elevator, HOT_ELEV_G2 GF|F2|F3|F4 <-> HOT_ELEV_G2 GF|F2|F3|F4, Both)
 - **Objects:** none placed in data (circulation space; dressing only via notes)
 - **NPC waypoints:** H_EL2_GF (GF 0,-26) [Elevator]; H_EL2_F2 (F2 0,-26) [Elevator]; H_EL2_F3 (F3 0,-26) [Elevator]; H_EL2_F4 (F4 0,-26) [Elevator]
-- **NPC routes through this area:** R_H01, R_H07
+- **NPC routes through this area:** R_H01, R_H07, R_H11
 - **Notes:** shared template notes "HOT_ELEV_G*" (see first room of the group)
 
 ### HOT_ELEV_G3 - Guest Elevator 3
@@ -191,8 +192,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | H221 | F2 | Z | Z=-20, X 12..18 | 6 x 8 | HOT_ELEV_G3 | ElevatorDoor | Public | - |
 | H225 | F2 | Z | Z=-20, X 22.5..27.5 | 5 x 8 | HOT_NOOKE2 | Single | Public | - |
 - **Objects:** none placed in data (circulation space; dressing only via notes)
-- **NPC waypoints:** H_KH2_C (F2 0,-5) [Idle]
-- **NPC routes through this area:** R_H04, R_H05
+- **NPC waypoints:** H_KH2_C (F2 0,-5) [Idle]; H_KH2_E (F2 25,-14) [Staff]
+- **NPC routes through this area:** R_H04, R_H05, R_H11
 - **Overview / layout:** F2 elevator hall: guest elevators, links to both stair cores, west and east corridors.
 - **Lighting:** Brass sconces.
 - **Materials & colours:** Carpet with gold pattern, mirror panels.
@@ -211,7 +212,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | H225 | F2 | Z | Z=-20, X 22.5..27.5 | 5 x 8 | HOT_K_HALL2 | Single | Public | - |
 | H226 | F2 | Z | Z=-32, X 29..34 | 5 x 8 | HOT_AV | Single | Staff | - |
 - **Objects:** none placed in data (circulation space; dressing only via notes)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_NE2 (F2 25,-26) [Staff]; H_NE2B (F2 31.5,-28) [Staff]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** Vending nook F2.
 - **Lighting:** Machine glow.
 - **Materials & colours:** Tile.
@@ -427,7 +429,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | HOT_CHUTE3_H | Laundry chute hatch (slide to B1) | Objective | 4 x 4 x 1 | (24, 42, -47) | 0 | Metal #8D8F91 | Y | UseChute | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
 - **Objectives / interactables:** HOT_CHUTE3_H - Objective HO12 (drop linen bag from HK cart; arrives in B1 laundry)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_CH3 (F3 31.5,-40) [Staff|Work]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** Linen chute room F3 (HO12 drop point).
 - **Lighting:** Dim.
 - **Materials & colours:** Steel chute hatch.
@@ -486,7 +489,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | HOT_CHUTE4_H | Laundry chute hatch | Objective | 4 x 4 x 1 | (24, 58, -47) | 0 | Metal #8D8F91 | Y | UseChute | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
 - **Objectives / interactables:** HOT_CHUTE4_H - Objective HO12 (drop linen bag from HK cart; arrives in B1 laundry)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_CH4 (F4 31.5,-40) [Staff|Work]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** Linen chute room F4 (alternative HO12 drop point).
 - **Lighting:** Dim.
 - **Materials & colours:** Steel chute hatch.
@@ -505,7 +509,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | H407 | F4 | Z | Z=-32, X -34..-29 | 5 x 8 | HOT_O_HK4 | Single | Staff | - |
 | H408 | F4 | Z | Z=-20, X -34..-29 | 5 x 8 | HOT_J_CORR4 | Single | Staff | - |
 - **Objects:** none placed in data (circulation space; dressing only via notes)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_NW4 (F4 -31.5,-26) [Staff]
+- **NPC routes through this area:** R_H11
 - **Notes:** shared template notes "HOT_NOOKW*" (see first room of the group)
 
 ### HOT_O_HK4 - Housekeeping Closet F4
@@ -524,7 +529,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | HOT_HK4_KEY | Master key candidate (hook) | Objective | 1 x 1 x 1 | (-30, 56.5, -36) | 0 | Metal #FFC845 | N | PickMasterKey | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
 - **Objectives / interactables:** HOT_HK4_KEY - Objective HO04 candidate B
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_HK4 (F4 -31.5,-40) [Staff|Work]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** Housekeeping closet F4: supply shelving and master key hook (HO04 candidate B).
 - **Lighting:** Fluorescent.
 - **Materials & colours:** Shelving.
@@ -546,7 +552,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 |---|---|---|---|---|---|---|---|---|---|
 | HOT_AV_RACK | AV rack | Fixture | 10 x 8 x 3 | (24, 28, -46) | 0 | Metal #2E3138 | Y | InstallFuse | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_AV (F2 31.5,-40) [Staff|Work]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** AV equipment room: AV rack (HO03 fuse install point).
 - **Lighting:** Dark with LED indicators.
 - **Materials & colours:** Steel racks.

@@ -167,8 +167,21 @@ Links are bidirectional unless prefixed with `>`. Floor Y: EXT=0, B1=-16, GF=0, 
 | H_SE_C | F4 | 100 | -15 | HOT_I_SUITE_E | Idle | H_SE_LIV H_SE_BED |
 | H_SE_LIV | F4 | 100 | -3 | HOT_I_SUITE_E | Sit |  |
 | H_SE_BED | F4 | 100 | -30 | HOT_I_SUITE_E | Idle |  |
+| H_KH2_E | F2 | 25 | -14 | HOT_K_HALL2 | Staff | H_KH2_C H_NE2 |
+| H_NE2 | F2 | 25 | -26 | HOT_NOOKE2 | Staff | H_KH2_E H_NE2B |
+| H_NE2B | F2 | 31.5 | -28 | HOT_NOOKE2 | Staff | H_NE2 H_AV |
+| H_AV | F2 | 31.5 | -40 | HOT_AV | Staff|Work | H_NE2B |
+| H_C3_31 | F3 | 31.5 | -15 | HOT_J_CORR3 |  | H_C3_15 H_C3_B H_NE3 |
+| H_NE3 | F3 | 31.5 | -26 | HOT_NOOKE3 | Idle | H_C3_31 H_CH3 |
+| H_CH3 | F3 | 31.5 | -40 | HOT_CHUTE3 | Staff|Work | H_NE3 |
+| H_C4_31 | F4 | 31.5 | -15 | HOT_J_CORR4 |  | H_C4_15 H_C4_B H_NE4 |
+| H_NE4 | F4 | 31.5 | -26 | HOT_NOOKE4 | Idle | H_C4_31 H_CH4 |
+| H_CH4 | F4 | 31.5 | -40 | HOT_CHUTE4 | Staff|Work | H_NE4 |
+| H_C4_W31 | F4 | -31.5 | -15 | HOT_J_CORR4 |  | H_C4_25 H_C4_A H_NW4 |
+| H_NW4 | F4 | -31.5 | -26 | HOT_NOOKW4 | Staff | H_C4_W31 H_HK4 |
+| H_HK4 | F4 | -31.5 | -40 | HOT_O_HK4 | Staff|Work | H_NW4 |
 
-Total waypoints: 160
+Total waypoints: 173
 
 ## Routes
 
@@ -184,3 +197,4 @@ Total waypoints: 160
 | R_H08 | Housekeeping Round (HOUSEKEEPER role) | 22 | H_SVCEL_GF H_NC_C H_NC_HK H_HK H_NC_HK H_NC_SEC H_NC_A H_SA_GF H_SA_B1 H_U_NC_A H_U_NC_L H_LA_N H_LA_C H_LA_E H_B1_SPW H_SA_B1 H_SA_GF H_NC_A H_NC_SEC H_NC_HK H_NC_C H_SVCEL_GF |
 | R_H09 | Kitchen Service (CHEF/WAITER role) | 18 | H_KT_C H_KT_W H_KT_KW H_KT_KIN H_RS_KIN H_RS_W H_RS_M H_RS_KOUT H_KT_KOUT H_KT_C H_KT_N H_NC_K H_NC_W H_RCV H_NC_W H_NC_K H_KT_N H_KT_C |
 | R_H10 | Security Patrol (GUARD role) | 18 | H_SEC H_NC_SEC H_NC_A H_SA_GF H_SCW H_KH_W H_KH_C H_KH_E H_SP_L H_SP_ST H_SB_GF H_NC_B H_NC_ENG H_NC_LUG H_NC_C H_NC_HK H_NC_SEC H_SEC |
+| R_H11 | Housekeeping Upper Service (chutes + AV) | 43 | H_EL2_F4 H_C4_C H_C4_15 H_C4_31 H_NE4 H_CH4 H_NE4 H_C4_31 H_C4_15 H_C4_C H_C4_25 H_C4_W31 H_NW4 H_HK4 H_NW4 H_C4_W31 H_C4_25 H_C4_C H_EL2_F4 H_EL2_F3 H_C3_C H_C3_15 H_C3_31 H_NE3 H_CH3 H_NE3 H_C3_31 H_C3_15 H_C3_C H_EL2_F3 H_EL2_F2 H_KH2_C H_KH2_E H_NE2 H_NE2B H_AV H_NE2B H_NE2 H_KH2_E H_KH2_C H_EL2_F2 H_EL2_F3 H_EL2_F4 |

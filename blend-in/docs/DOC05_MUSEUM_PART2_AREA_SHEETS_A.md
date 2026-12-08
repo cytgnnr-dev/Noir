@@ -42,7 +42,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | UD04 | GF | X | X=-50, Z 42..58 | 16 x 18 | MUS_D_DINO | GrandArch | Public | - |
 | UD05 | GF | X | X=50, Z 42..58 | 16 x 18 | MUS_E_ANCIENT | GrandArch | Public | - |
 | UD06 | GF | Z | Z=40, X -15..15 | 30 x 18 | MUS_H_SCIENCE | Opening | Public | - |
-- **Vertical links:** GRAND_W (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, X -30..-22; Z 60..96; 24 risers); GRAND_E (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, X 22..30; Z 60..96; 24 risers)
+- **Vertical links:** GRAND_W (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, Stair part X -29.5..-22; Z 60.5..96 (foot Z 96 Y0 -> top Z 60 Y24); 24 risers); GRAND_E (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, Stair part X 22..29.5; Z 60.5..96; 24 risers)
 
 | Object ID | Name | Category | Size (X x Y x Z) | Centre (X, Y, Z) | Rot | Material / Colour | Coll. | Interaction | Count / step |
 |---|---|---|---|---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | UU01 | UF | X | X=-50, Z 44..56 | 12 x 14 | MUS_D_BALC | Opening | Public | - |
 | UU02 | UF | X | X=50, Z 44..56 | 12 x 14 | MUS_G_ART | GrandArch | Public | - |
 | UU03 | UF | Z | Z=40, X -4..4 | 8 x 10 | MUS_P_VAULT | VaultDoor | Restricted | - |
-- **Vertical links:** GRAND_W (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, X -30..-22; Z 60..96; 24 risers); GRAND_E (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, X 22..30; Z 60..96; 24 risers)
+- **Vertical links:** GRAND_W (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, Stair part X -29.5..-22; Z 60.5..96 (foot Z 96 Y0 -> top Z 60 Y24); 24 risers); GRAND_E (Stair, MUS_B_LOBBY GF <-> MUS_UF_MEZZ UF, Both, Stair part X 22..29.5; Z 60.5..96; 24 risers)
 
 | Object ID | Name | Category | Size (X x Y x Z) | Centre (X, Y, Z) | Rot | Material / Colour | Coll. | Interaction | Count / step |
 |---|---|---|---|---|---|---|---|---|---|
@@ -122,7 +122,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MUS_D_EXITBAR | Emergency push bar | Objective | 1 x 4 x 6 | (-148.5, 2, 40) | 0 | Metal #C0392B | N | ForceExit | 1 |
 | MUS_SPAWN_S04 | Survivor spawn S04 | Spawn | 2 x 5 x 2 | (-75, 2.5, 70) | 0 | Plastic #2ECC71 | N | - | 1 |
 | MUS_SPAWN_S05 | Survivor spawn S05 | Spawn | 2 x 5 x 2 | (-130, 2.5, 60) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** none (blend in with NPCs only)
+| MUS_D_NEST | Dino egg nest diorama (crawl behind) | Hide | 10 x 4 x 8 | (-80, 2, -20) | 0 | Sand #C9A66B | Y | HideBehind | 1 |
+- **Hiding spots:** MUS_D_NEST (HideBehind, x1)
 - **Objectives / interactables:** MUS_D_DIGPIT - Objective MU02; MUS_D_EXITBAR - Exit Q5
 - **NPC waypoints:** U_DN_E (GF -56,50) [Idle]; U_DN_MID (GF -75,55) [Look]; U_DN_SE (GF -75,82) [Look]; U_DN_GE (GF -56,90) [Idle]; U_DN_S (GF -100,82) [Look]; U_DN_DIG (GF -120,78) [Look|Work]; U_DN_SW (GF -120,58) [Look]; U_DN_W (GF -140,58) [Look]; U_DN_NW (GF -140,30) [Look]; U_DN_EXIT (GF -146,40) [Exit]; U_DN_N (GF -80,42) [Look]; U_DN_RAPN (GF -95,22) [Look]; U_DN_RAPNE (GF -65,22) [Idle]; U_DN_RAPE (GF -65,5) [Look]; U_DN_RAPW (GF -97,-2) [Look]; U_DN_SPINE (GF -100,-25) [Idle]; U_DN_NWS (GF -140,-20) [Look]
 - **NPC routes through this area:** R_U01, R_U08
@@ -182,7 +183,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MUS_E_MOSAIC | River-delta floor mosaic | Decal | 40 x 0.1 x 30 | (100, 0.05, 40) | 0 | Slate #2E6E8E | N | - | 1 |
 | MUS_E_EXITBAR | Emergency push bar | Objective | 1 x 4 x 6 | (148.5, 2, 62) | 0 | Metal #C0392B | N | ForceExit | 1 |
 | MUS_SPAWN_S07 | Survivor spawn S07 | Spawn | 2 x 5 x 2 | (100, 2.5, 40) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** none (blend in with NPCs only)
+| MUS_E_TOMB | Replica tomb alcove (enter; torch-lit) | Hide | 10 x 8 x 8 | (65, 4, 30) | 0 | Sandstone #B8925A | Y | EnterTomb | 1 |
+- **Hiding spots:** MUS_E_TOMB (EnterTomb, x1)
 - **Objectives / interactables:** MUS_E_STONE - Objective MU05; MUS_E_EXITBAR - Exit Q3
 - **NPC waypoints:** U_AN_S (GF 100,20) [Look]; U_AN_ARCH (GF 56,50) [Idle]; U_AN_C (GF 100,50) [Look]; U_AN_GATE (GF 100,80) [Look]; U_AN_SARC (GF 82,100) [Look]; U_AN_STONE (GF 125,80) [Look|Work]; U_AN_EXIT (GF 144,62) [Exit]
 - **NPC routes through this area:** R_U04, R_U08
@@ -219,7 +221,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MUS_F_STARFIELD | Starfield ceiling (fiber optic) | Ceiling | 100 x 1 x 112 | (100, 39.5, -46) | 0 | Neon #0B1026 | N | - | 1 |
 | MUS_SPAWN_S08 | Survivor spawn S08 | Spawn | 2 x 5 x 2 | (75, 2.5, -20) | 0 | Plastic #2ECC71 | N | - | 1 |
 | MUS_SPAWN_S12 | Survivor spawn S12 | Spawn | 2 x 5 x 2 | (130, 2.5, -20) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** MUS_F_MODULE (EnterModule, x1)
+| MUS_F_CAPSULE | Return capsule CINDER (climb in) | Hide | 8 x 7 x 8 | (130, 3.5, -72) | 0 | Metal #5F6670 | Y | ClimbIn | 1 |
+- **Hiding spots:** MUS_F_MODULE (EnterModule, x1); MUS_F_CAPSULE (ClimbIn, x1)
 - **Objectives / interactables:** MUS_F_MISSION - Objective MU03 (smoke + countdown)
 - **NPC waypoints:** U_SP_STAFF (GF 100,-96) [Staff]; U_SP_MID (GF 95,-70) [Look]; U_SP_NW (GF 60,-60) [Look]; U_SP_STW (GF 56,-44) [Idle]; U_SP_C (GF 75,-30) [Look|Work]; U_SP_W (GF 60,-10) [Idle]; U_SP_S (GF 100,0) [Look]; U_SP_E (GF 141,-10) [Look]; U_SP_NE (GF 141,-65) [Look]; U_SP_MODE (GF 110,-62) [Idle]; U_SP_MOD (GF 125,-45) [Inside|Look]
 - **NPC routes through this area:** R_U03, R_U04, R_U08
@@ -251,7 +254,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | MUS_G_PAINT_E | Painting set (east wall) | WallDecor | 0.3 x 8 x 10 | (149.6, 30, 25) | 0 | Wood #C9A227 | N | Inspect | 3 / (0, 30) |
 | MUS_G_PAINT_P | Painting on partition (both faces) | WallDecor | 1.6 x 8 x 10 | (100, 30, 42.5) | 0 | Wood #C9A227 | N | Inspect | 2 / (0, 35) |
 | MUS_SPAWN_S09 | Survivor spawn S09 | Spawn | 2 x 5 x 2 | (125, 26.5, 40) | 0 | Plastic #2ECC71 | N | - | 1 |
-- **Hiding spots:** none (blend in with NPCs only)
+| MUS_G_ARTCRATE | Open art shipping crate (step in) | Hide | 6 x 6 x 6 | (142, 27, 20) | 0 | WoodPlanks #8B5E3C | Y | HideInCrate | 1 |
+- **Hiding spots:** MUS_G_ARTCRATE (HideInCrate, x1)
 - **NPC waypoints:** U_GA_W (UF 56,50) [Idle]; U_GA_C (UF 75,50) [Look]; U_GA_NW (UF 75,25) [Look]; U_GA_MID (UF 100,60) [Look]; U_GA_E (UF 125,60) [Look]; U_GA_NE (UF 125,25) [Look]; U_GA_SE (UF 125,95) [Look]; U_GA_SW (UF 65,95) [Look]
 - **NPC routes through this area:** R_U05
 - **Overview / layout:** Art Gallery (UF) 100 x 100: freestanding partition walls, benches, two sculptures, paintings on walls and partitions (one is the MU04 forgery slot).

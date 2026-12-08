@@ -2,7 +2,7 @@
 
 Status: **Specified**. Source of truth: `data/objects_museum.csv` (this file is generated). Not implemented, not tested.
 
-Rows: 113 | Instances after Count expansion: 167
+Rows: 117 | Instances after Count expansion: 171
 
 
 ## Instances per category
@@ -16,7 +16,7 @@ Rows: 113 | Instances after Count expansion: 167
 | Fixture | 65 |
 | Furniture | 14 |
 | Hanging | 7 |
-| Hide | 13 |
+| Hide | 17 |
 | Interactive | 4 |
 | NPCSpawn | 2 |
 | Objective | 14 |
@@ -146,3 +146,7 @@ Columns as in the CSV. Y = centre height. Collide: Y = solid, N = non-colliding,
 | MUS_SPAWN_S10 | MUS_UF_MEZZ | Survivor spawn S10 | Spawn | 2,5,2 | 0,26.5,50 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point (shuffled) |
 | MUS_SPAWN_S11 | MUS_D_BALC | Survivor spawn S11 | Spawn | 2,5,2 | -57,26.5,80 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point (shuffled) |
 | MUS_SPAWN_S12 | MUS_F_SPACE | Survivor spawn S12 | Spawn | 2,5,2 | 130,2.5,-20 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point (shuffled) |
+| MUS_E_TOMB | MUS_E_ANCIENT | Replica tomb alcove (enter; torch-lit) | Hide | 10,8,8 | 65,4,30 | 0 | Sandstone | #B8925A | Y | EnterTomb | Hide_Tunnel | 1 | 0,0 | Public hide added in balance pass |
+| MUS_D_NEST | MUS_D_DINO | Dino egg nest diorama (crawl behind) | Hide | 10,4,8 | -80,2,-20 | 0 | Sand | #C9A66B | Y | HideBehind | Hide_Curtain | 1 | 0,0 | Public hide added in balance pass |
+| MUS_F_CAPSULE | MUS_F_SPACE | Return capsule CINDER (climb in) | Hide | 8,7,8 | 130,3.5,-72 | 0 | Metal | #5F6670 | Y | ClimbIn | Hide_Crate | 1 | 0,0 | Public hide added in balance pass |
+| MUS_G_ARTCRATE | MUS_G_ART | Open art shipping crate (step in) | Hide | 6,6,6 | 142,27,20 | 0 | WoodPlanks | #8B5E3C | Y | HideInCrate | Hide_Crate | 1 | 0,0 | Public hide added in balance pass |

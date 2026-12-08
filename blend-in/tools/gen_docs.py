@@ -327,7 +327,7 @@ def svg(m):
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(PL, exist_ok=True)
 for f in os.listdir(OUT):
-    if '_PART2_AREA_SHEETS_' in f or f.startswith('DOC06_PART2_') or f.startswith('DOC09_PART'):
+    if '_PART2_AREA_SHEETS_' in f or f.startswith('DOC06_PART2_') or (f.startswith('DOC09_PART') and '_OBJECTS_' in f):
         os.remove(os.path.join(OUT, f))
 for i, m in enumerate(MAPS, 1):
     area_sheets(m)

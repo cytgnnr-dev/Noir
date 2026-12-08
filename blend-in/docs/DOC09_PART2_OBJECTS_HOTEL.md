@@ -2,7 +2,7 @@
 
 Status: **Specified**. Source of truth: `data/objects_hotel.csv` (this file is generated). Not implemented, not tested.
 
-Rows: 393 | Instances after Count expansion: 436
+Rows: 394 | Instances after Count expansion: 437
 
 
 ## Instances per category
@@ -10,7 +10,7 @@ Rows: 393 | Instances after Count expansion: 436
 | Category | Instances |
 |---|---|
 | Ceiling | 2 |
-| Decal | 4 |
+| Decal | 5 |
 | EscapeZone | 5 |
 | Exterior | 3 |
 | Fixture | 46 |
@@ -427,3 +427,4 @@ Columns as in the CSV. Y = centre height. Collide: Y = solid, N = non-colliding,
 | HOT_SPAWN_S10 | HOT_J_CORR4 | Survivor spawn 10 | Spawn | 2,5,2 | 40,58.5,-15 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point |
 | HOT_SPAWN_S11 | HOT_I_SUITE_W | Survivor spawn 11 | Spawn | 2,5,2 | -100,58.5,-15 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point |
 | HOT_SPAWN_S12 | HOT_I_SUITE_E | Survivor spawn 12 | Spawn | 2,5,2 | 100,58.5,-15 | 0 | Plastic | #2ECC71 | N | - | RoundManager | 1 | 0,0 | Survivor start point |
+| HOT_SE_NOTE | HOT_I_SUITE_E | Handwritten note with safe code (HO04 C) | Decal | 1,0.1,1.5 | 88,60.05,15 | 0 | Fabric | #F4F1EA | N | ReadNote | Obj_Keycard | 1 | 0,0 | Shows the 3-digit code for HOT_SW_SAFE (seeded); lies on the suite 412 bar |

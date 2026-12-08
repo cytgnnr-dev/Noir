@@ -951,6 +951,7 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | HOT_SE_TUB | Freestanding tub | Fixture | 8 x 3 x 8 | (88, 57.5, -42) | 0 | Marble #F4F1EA | Y | Relax | 1 |
 | HOT_SE_WARD | Walk-in wardrobe unit | Hide | 2.5 x 8 x 8 | (118.25, 60, -28) | 0 | Wood #5C3A21 | Y | HideInWardrobe | 1 |
 | HOT_SPAWN_S12 | Survivor spawn 12 | Spawn | 2 x 5 x 2 | (100, 58.5, -15) | 0 | Plastic #2ECC71 | N | - | 1 |
+| HOT_SE_NOTE | Handwritten note with safe code (HO04 C) | Decal | 1 x 0.1 x 1.5 | (88, 60.05, 15) | 0 | Fabric #F4F1EA | N | ReadNote | 1 |
 - **Hiding spots:** HOT_SE_BED (HideUnderBed, x1); HOT_SE_WARD (HideInWardrobe, x1)
 - **NPC waypoints:** H_SE_C (F4 100,-15) [Idle]; H_SE_LIV (F4 100,-3) [Sit]; H_SE_BED (F4 100,-30) [Idle]
 - **NPC routes through this area:** R_H07
@@ -1034,8 +1035,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 | HOT_C3_HKCART | Housekeeping cart (parked) | Hide | 7 x 5 x 3 | (105, 42.5, -17.9) | 0 | Plastic #F4F1EA | Y | HideInHamper | 1 |
 | HOT_SPAWN_S08 | Survivor spawn 08 | Spawn | 2 x 5 x 2 | (-100, 42.5, -15) | 0 | Plastic #2ECC71 | N | - | 1 |
 - **Hiding spots:** HOT_C3_HKCART (HideInHamper, x1)
-- **NPC waypoints:** H_C3_W (F3 -105,-15) []; H_C3_65 (F3 -65,-15) []; H_C3_A (F3 -51,-15) []; H_C3_25 (F3 -25,-15) []; H_C3_C (F3 0,-15) [Idle]; H_C3_15 (F3 15,-15) []; H_C3_B (F3 51,-15) []; H_C3_95 (F3 95,-15) []
-- **NPC routes through this area:** R_H01, R_H06
+- **NPC waypoints:** H_C3_W (F3 -105,-15) []; H_C3_65 (F3 -65,-15) []; H_C3_A (F3 -51,-15) []; H_C3_25 (F3 -25,-15) []; H_C3_C (F3 0,-15) [Idle]; H_C3_15 (F3 15,-15) []; H_C3_B (F3 51,-15) []; H_C3_95 (F3 95,-15) []; H_C3_31 (F3 31.5,-15) []
+- **NPC routes through this area:** R_H01, R_H06, R_H11
 - **Overview / layout:** F3 guest corridor (10 wide, Z -20..-10) serving rooms 301-318, housekeeping closet, chute room and ice nook.
 - **Lighting:** Sconces every 20 studs (#FFE2B0).
 - **Materials & colours:** Carpet runner, wallpaper accent #2E6E8E.
@@ -1058,7 +1059,8 @@ Coordinates in studs; Y up; -Z = north. Object positions are part centres. Rot =
 |---|---|---|---|---|---|---|---|---|---|
 | HOT_ICE3 | Ice machine | Fixture | 6 x 6 x 3 | (38, 43, -30) | 0 | Metal #B8BDC4 | Y | GetIce | 1 |
 - **Hiding spots:** none (blend in with NPCs only)
-- **NPC waypoints:** none (NPCs do not enter; player-only space)
+- **NPC waypoints:** H_NE3 (F3 31.5,-26) [Idle]
+- **NPC routes through this area:** R_H11
 - **Overview / layout:** Ice and vending F3.
 - **Lighting:** Machine glow.
 - **Materials & colours:** Tile.

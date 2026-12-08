@@ -253,5 +253,16 @@
 <circle cx="720.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_EL2_F2</title></circle>
 <circle cx="567.0" cy="258.0" r="2.2" fill="#1f6fd1"><title>H_SA_F2</title></circle>
 <circle cx="873.0" cy="258.0" r="2.2" fill="#1f6fd1"><title>H_SB_F2</title></circle>
+<line x1="795.0" y1="318.0" x2="720.0" y2="345.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="795.0" y1="318.0" x2="795.0" y2="282.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="795.0" cy="318.0" r="2.2" fill="#1f6fd1"><title>H_KH2_E</title></circle>
+<line x1="795.0" y1="282.0" x2="795.0" y2="318.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="795.0" y1="282.0" x2="814.5" y2="276.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="795.0" cy="282.0" r="2.2" fill="#1f6fd1"><title>H_NE2</title></circle>
+<line x1="814.5" y1="276.0" x2="795.0" y2="282.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="814.5" y1="276.0" x2="814.5" y2="240.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="814.5" cy="276.0" r="2.2" fill="#1f6fd1"><title>H_NE2B</title></circle>
+<line x1="814.5" y1="240.0" x2="814.5" y2="276.0" stroke="#1f6fd1" stroke-width="0.8" stroke-dasharray="3,2"/>
+<circle cx="814.5" cy="240.0" r="2.2" fill="#1f6fd1"><title>H_AV</title></circle>
 <g transform="translate(1090.0,720.0)" font-size="10"><rect width="250" height="110" fill="#fff" stroke="#999"/><rect x="8" y="8" width="12" height="8" fill="#e9f2fb" stroke="#333"/><text x="26" y="16">Public room</text><rect x="8" y="22" width="12" height="8" fill="#fdf1dc" stroke="#333"/><text x="26" y="30">Staff room</text><rect x="8" y="36" width="12" height="8" fill="#f9dede" stroke="#333"/><text x="26" y="44">Restricted room</text><rect x="8" y="50" width="12" height="8" fill="#e2f6e6" stroke="#333"/><text x="26" y="58">Exterior / escape</text><rect x="130" y="8" width="12" height="8" fill="#8e44ad"/><text x="148" y="16">Hiding spot</text><rect x="130" y="22" width="12" height="8" fill="#e74c3c"/><text x="148" y="30">Objective</text><rect x="130" y="36" width="12" height="8" fill="#27ae60"/><text x="148" y="44">Spawn</text><circle cx="136" cy="54" r="3" fill="#1f6fd1"/><text x="148" y="58">NPC waypoint</text><line x1="8" y1="76" x2="20" y2="76" stroke="#2a9d3c" stroke-width="4"/><text x="26" y="80">Door public</text><line x1="8" y1="92" x2="20" y2="92" stroke="#e08a00" stroke-width="4"/><text x="26" y="96">Door staff</text><line x1="130" y1="76" x2="142" y2="76" stroke="#c0392b" stroke-width="4"/><text x="148" y="80">Door restricted</text><line x1="130" y1="92" x2="142" y2="92" stroke="#7d3cc0" stroke-width="4"/><text x="148" y="96">Door locked/exit</text></g>
 </svg>

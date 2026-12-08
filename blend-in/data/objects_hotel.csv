@@ -392,3 +392,4 @@ HOTEL,HOT_SPAWN_S09,HOT_H_310,Survivor spawn 09,Spawn,2,5,2,11,42.5,4,0,Plastic,
 HOTEL,HOT_SPAWN_S10,HOT_J_CORR4,Survivor spawn 10,Spawn,2,5,2,40,58.5,-15,0,Plastic,#2ECC71,N,,RoundManager,1,0,0,Survivor start point
 HOTEL,HOT_SPAWN_S11,HOT_I_SUITE_W,Survivor spawn 11,Spawn,2,5,2,-100,58.5,-15,0,Plastic,#2ECC71,N,,RoundManager,1,0,0,Survivor start point
 HOTEL,HOT_SPAWN_S12,HOT_I_SUITE_E,Survivor spawn 12,Spawn,2,5,2,100,58.5,-15,0,Plastic,#2ECC71,N,,RoundManager,1,0,0,Survivor start point
+HOTEL,HOT_SE_NOTE,HOT_I_SUITE_E,Handwritten note with safe code (HO04 C),Decal,1,0.1,1.5,88,60.05,15,0,Fabric,#F4F1EA,N,ReadNote,Obj_Keycard,1,0,0,Shows the 3-digit code for HOT_SW_SAFE (seeded); lies on the suite 412 bar
