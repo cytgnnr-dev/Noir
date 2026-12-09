@@ -1,10 +1,10 @@
-# Photo credits (Wikimedia Commons, edited: cropped, color-graded, text added)
+# Photo credits (Wikimedia Commons; edited: cropped, color-graded, text added)
 
-- slide-00 Khabib Nurmagomedov – Airotcivss, CC BY-SA 4.0
-- slide-01 Oleksandr Usyk – Andriy Makukha, CC BY-SA 4.0
-- slide-02 Conor McGregor – Andrius Petrucenia, CC BY-SA 2.0
-- slide-03 Tyson Fury – Mike DiDomizio, CC BY-SA 4.0
-- slide-04 Israel Adesanya – MMMAnytt, CC BY 3.0
-- slide-05 Oleksandr Usyk – Andriy Makukha, CC BY-SA 4.0
-- slide-06 Jon Jones – ericdwheeler, CC BY 2.0
-- slide-07 Canelo Álvarez – Presidencia de la República Mexicana, CC BY 2.0
+- slide-00: Haribhagirath / Wikimedia Commons, CC BY 4.0
+- slide-01: Andriy Makukha (Amakuha) / Wikimedia Commons, CC BY-SA 4.0
+- slide-02: Nestor22ns / Wikimedia Commons, CC BY-SA 4.0
+- slide-03: Lance Cpl. Paul S. Martinez / Wikimedia Commons, Public domain
+- slide-04: U.S. Marine Corps photo by Lance Cpl. Devin Andrews/Released / Wikimedia Commons, Public domain
+- slide-05: Bad intentionz / Wikimedia Commons, CC BY-SA 3.0
+- slide-06: Haribhagirath / Wikimedia Commons, CC BY 4.0
+- slide-07: Andriy Makukha (Amakuha) / Wikimedia Commons, CC BY-SA 4.0
