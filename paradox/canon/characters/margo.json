@@ -1,0 +1,21 @@
+{
+  "name": "Margo Strand",
+  "age": 24,
+  "height_heads": 7,
+  "skin": {
+    "fill": "#C9946A",
+    "shadow": "#A2714F"
+  },
+  "asymmetry": "the left corner of her mouth sits lower than the right (permanent smirk)",
+  "parts": {
+    "hair": "blue-black #14161F chin-length blunt bob with perfectly straight blunt bangs, a square frame around the face",
+    "nose": "small sharp upturned triangular nose",
+    "mouth": "plum lipstick #6A2A4A, small",
+    "body": "tall, very straight posture, sharp angular shapes, weight on one hip",
+    "outfit": "oversized beige #C9B48A belted trench coat with collar turned up that flares into a triangle silhouette, black turtleneck #1E1D22, grey trousers #55545E, pointed black shoes",
+    "always": "carries a battered red #8E2B2B accordion file folder"
+  },
+  "voice": "female, crisp, mid-low, fast legal patter",
+  "id": "margo",
+  "locked_prompt": "Margo Strand, age 24. tall, very straight posture, sharp angular shapes, weight on one hip. Hair: blue-black #14161F chin-length blunt bob with perfectly straight blunt bangs, a square frame around the face. Face: skin #C9946A, small sharp upturned triangular nose, plum lipstick #6A2A4A, small. Asymmetry: the left corner of her mouth sits lower than the right (permanent smirk). Outfit: oversized beige #C9B48A belted trench coat with collar turned up that flares into a triangle silhouette, black turtleneck #1E1D22, grey trousers #55545E, pointed black shoes. Carries a battered red #8E2B2B accordion file folder."
+}

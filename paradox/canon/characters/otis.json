@@ -1,0 +1,21 @@
+{
+  "name": "Otis Krane",
+  "age": 19,
+  "height_heads": 7.5,
+  "skin": {
+    "fill": "#F0D3B8",
+    "shadow": "#D3AE90"
+  },
+  "asymmetry": "his left eye is 10% larger than his right eye",
+  "parts": {
+    "hair": "black #1E1B22 hair cut into a tall flat-topped rectangular block shape (like a brick), straight sides, one strand sticking out at the back left",
+    "nose": "long downward wedge nose",
+    "mouth": "thin small mouth",
+    "body": "very tall, very thin, long neck, slight forward slouch",
+    "outfit": "rust-orange corduroy jacket #A4532E, teal turtleneck #2F7C7A, charcoal slim trousers #3A3A44, off-white sneakers #E6E0D2 with rust laces",
+    "always": "large round bone-white #D9D2C3 over-ear headphones resting around his neck, cable dangling unplugged"
+  },
+  "voice": "young male, slightly nasal, fast, pitch rises when stressed",
+  "id": "otis",
+  "locked_prompt": "Otis Krane, age 19. very tall, very thin, long neck, slight forward slouch. Hair: black #1E1B22 hair cut into a tall flat-topped rectangular block shape (like a brick), straight sides, one strand sticking out at the back left. Face: skin #F0D3B8, long downward wedge nose, thin small mouth. Asymmetry: his left eye is 10% larger than his right eye. Outfit: rust-orange corduroy jacket #A4532E, teal turtleneck #2F7C7A, charcoal slim trousers #3A3A44, off-white sneakers #E6E0D2 with rust laces. Large round bone-white #D9D2C3 over-ear headphones resting around his neck, cable dangling unplugged."
+}

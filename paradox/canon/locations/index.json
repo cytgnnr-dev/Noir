@@ -1,0 +1,142 @@
+{
+  "L01_maple_fork_lane": {
+    "name": "Maple Fork Lane",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L02_otis_bedroom": {
+    "name": "Otis's bedroom",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L03_gas_n_go_away": {
+    "name": "Gas-N-Go-Away",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L04_strand_legal": {
+    "name": "Strand Legal",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L05_bean_machine": {
+    "name": "The Bean Machine (van)",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L06_main_street": {
+    "name": "Main Street",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L07_library": {
+    "name": "Gravel Bend Public Library",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L08_fold_field": {
+    "name": "The Fold Field",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L09_water_tower": {
+    "name": "The Water Tower",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  },
+  "L10_other_side": {
+    "name": "The Other Side (rotating)",
+    "spec": "bible/04-world.md",
+    "variants": [
+      "night",
+      "day"
+    ],
+    "shots": [
+      "wide",
+      "medium",
+      "reverse"
+    ],
+    "format": "1080x1920 + 20% bleed, layered"
+  }
+}
