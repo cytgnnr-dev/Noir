@@ -1,21 +1,18 @@
 {
-  "name": "Vern Holloway",
-  "age": 74,
-  "height_heads": 6,
-  "skin": {
-    "fill": "#E8C4A0",
-    "shadow": "#C08A78"
+  "name": "Vern",
+  "age": "unclear ('has been 37 for about forty years')",
+  "poster_position": "far right",
+  "role": "Otis's neighbour. Came from a previous version of the town the Fold erased; remembers the wrong timeline. Cryptic, tired, half-right about everything.",
+  "design": {
+    "hair": "hidden under the hood",
+    "eyes": "droopy, heavily half-closed tired eyes, bags under the eyes",
+    "face": "gaunt sallow olive-yellow skin, long face, thin downturned mouth",
+    "body": "thin, hunched",
+    "outfit": "purple hoodie with the hood always up, dark trousers",
+    "always": "a lit cigarette in his hand"
   },
-  "asymmetry": "his right eye is permanently half-closed in a squint",
-  "parts": {
-    "hair": "bald dome with a ring of white #E9E4DA hair at the back, enormous bushy white eyebrow tufts, white stubble dots on chin",
-    "nose": "large hooked nose",
-    "mouth": "thin wrinkled mouth, lower eyelid lines from age",
-    "body": "hunched over into a question-mark curve, skinny legs, big knobbly hands",
-    "outfit": "olive #6E6B3E cardigan buttoned wrong (one button off), mustard #C9A23A polo collar underneath, brown slacks #5A4632, red-and-green plaid slippers",
-    "always": "always holding a green #3F8F4A garden hose with a spray nozzle"
-  },
-  "voice": "old male, gravelly, mumbles then shouts",
+  "voice": "male, gravelly, slow, mumbling, sudden outbursts",
   "id": "vern",
-  "locked_prompt": "Vern Holloway, age 74. hunched over into a question-mark curve, skinny legs, big knobbly hands. Hair: bald dome with a ring of white #E9E4DA hair at the back, enormous bushy white eyebrow tufts, white stubble dots on chin. Face: skin #E8C4A0, large hooked nose, thin wrinkled mouth, lower eyelid lines from age. Asymmetry: his right eye is permanently half-closed in a squint. Outfit: olive #6E6B3E cardigan buttoned wrong (one button off), mustard #C9A23A polo collar underneath, brown slacks #5A4632, red-and-green plaid slippers. Always holding a green #3F8F4A garden hose with a spray nozzle."
+  "locked_prompt": "Vern (the far right character of the THE PARADOX poster). thin, hunched. Hair: hidden under the hood. Eyes: droopy, heavily half-closed tired eyes, bags under the eyes. Face: gaunt sallow olive-yellow skin, long face, thin downturned mouth. Outfit: purple hoodie with the hood always up, dark trousers. Always: a lit cigarette in his hand.",
+  "colors": "TODO: pick exact hex values from the approved cleaned-up sheet"
 }

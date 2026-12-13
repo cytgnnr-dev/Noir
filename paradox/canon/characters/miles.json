@@ -1,0 +1,18 @@
+{
+  "name": "Miles Strand",
+  "age": 22,
+  "poster_position": "second from right",
+  "role": "Former child prodigy, law-school dropout, now Gravel Bend's self-appointed attorney who sues interdimensional entities. Otis's rival since the 2011 spelling bee.",
+  "design": {
+    "hair": "messy dirty-blond hair, fringe falling over the forehead",
+    "eyes": "round eyes, half-lidded, furrowed annoyed brows",
+    "face": "light skin, straight nose, small frowning mouth",
+    "body": "medium height, lean, usually arms crossed",
+    "outfit": "off-white zip-up track jacket with two dark-grey stripes down each sleeve and a black collar, dark trousers",
+    "always": "arms crossed when not talking"
+  },
+  "voice": "male, crisp, condescending, fast legal patter",
+  "id": "miles",
+  "locked_prompt": "Miles Strand (the second from right character of the THE PARADOX poster). medium height, lean, usually arms crossed. Hair: messy dirty-blond hair, fringe falling over the forehead. Eyes: round eyes, half-lidded, furrowed annoyed brows. Face: light skin, straight nose, small frowning mouth. Outfit: off-white zip-up track jacket with two dark-grey stripes down each sleeve and a black collar, dark trousers. Always: arms crossed when not talking.",
+  "colors": "TODO: pick exact hex values from the approved cleaned-up sheet"
+}

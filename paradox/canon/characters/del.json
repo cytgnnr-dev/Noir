@@ -1,21 +1,18 @@
 {
   "name": "Delphine 'Del' Okafor",
   "age": 23,
-  "height_heads": 5.5,
-  "skin": {
-    "fill": "#8A5A3C",
-    "shadow": "#6B422A"
-  },
-  "asymmetry": "her right eyebrow sits permanently higher than the left",
-  "parts": {
-    "hair": "dark brown #2A1C16 hair pulled into one large round puff high on the crown, held by a lime-green #B8F25C hair band",
-    "nose": "small broad button nose",
-    "mouth": "full lips #5A2E30",
-    "body": "short, wide shoulders, solid triangular stance",
-    "outfit": "oversized olive-green #5E6B3A gas station work vest with orange #FF7A2E piping and a white name tag reading DEL, black long-sleeve shirt #1E1D22 with sleeves pushed up, cargo shorts #4A4740, chunky black boots #1A1A1E with white socks visible",
-    "always": "a price-tag labeling gun clipped to her belt"
+  "poster_position": "second from left",
+  "role": "Night clerk at the Gas-N-Go-Away; refuses to wear the uniform vest. Sells interdimensional objects under the counter.",
+  "design": {
+    "hair": "long straight dark-brown hair past the shoulders, parted slightly off-centre",
+    "eyes": "round eyes with very heavy half-closed lids, dark eyeliner flick",
+    "face": "pale skin, dark plum lipstick, silver hoop earrings",
+    "body": "slim, relaxed slouched stance",
+    "outfit": "black cropped tank top with a small star symbol, bare midriff, black belt, dark grey trousers",
+    "always": "silver hoop earrings"
   },
   "voice": "low female, slow, flat, deadpan",
   "id": "del",
-  "locked_prompt": "Delphine 'Del' Okafor, age 23. short, wide shoulders, solid triangular stance. Hair: dark brown #2A1C16 hair pulled into one large round puff high on the crown, held by a lime-green #B8F25C hair band. Face: skin #8A5A3C, small broad button nose, full lips #5A2E30. Asymmetry: her right eyebrow sits permanently higher than the left. Outfit: oversized olive-green #5E6B3A gas station work vest with orange #FF7A2E piping and a white name tag reading DEL, black long-sleeve shirt #1E1D22 with sleeves pushed up, cargo shorts #4A4740, chunky black boots #1A1A1E with white socks visible. A price-tag labeling gun clipped to her belt."
+  "locked_prompt": "Delphine 'Del' Okafor (the second from left character of the THE PARADOX poster). slim, relaxed slouched stance. Hair: long straight dark-brown hair past the shoulders, parted slightly off-centre. Eyes: round eyes with very heavy half-closed lids, dark eyeliner flick. Face: pale skin, dark plum lipstick, silver hoop earrings. Outfit: black cropped tank top with a small star symbol, bare midriff, black belt, dark grey trousers. Always: silver hoop earrings.",
+  "colors": "TODO: pick exact hex values from the approved cleaned-up sheet"
 }

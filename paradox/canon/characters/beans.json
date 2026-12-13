@@ -1,21 +1,18 @@
 {
   "name": "Barnaby 'Beans' Pulaski",
   "age": 21,
-  "height_heads": 5,
-  "skin": {
-    "fill": "#E8C4A0",
-    "shadow": "#C89B7A"
-  },
-  "asymmetry": "gap between his front teeth; his smile pulls higher on his right side",
-  "parts": {
-    "hair": "ginger-brown #9A5530 buzz cut with one single springy curl (cowlick) at the front",
-    "nose": "big round pinkish #E3A78E bulb nose",
-    "mouth": "huge wide grin",
-    "body": "short, pear-shaped, round belly, narrow shoulders, short legs, big feet, seven freckles #C8805A on each cheek",
-    "outfit": "maroon #7A2433 short-sleeve bowling shirt with one cream #E8DCC0 vertical stripe down the left chest panel, khaki shorts #B9A57A, white tube socks with two maroon rings, brown sandals #6B4A32",
-    "always": ""
+  "poster_position": "far left",
+  "role": "Otis's best friend. Chaotic optimist, new failed business every episode, owns a dented van.",
+  "design": {
+    "hair": "curly, fluffy light-brown hair",
+    "eyes": "huge round wide-open eyes, small pupils",
+    "face": "tan skin, huge manic open-mouth grin with visible teeth",
+    "body": "skinny, gangly",
+    "outfit": "baggy off-white t-shirt with a grey abstract logo, dark trousers",
+    "always": "a red VOLT LUNG energy-drink can in his hand"
   },
   "voice": "male, bright, loud, fast, cracks when excited",
   "id": "beans",
-  "locked_prompt": "Barnaby 'Beans' Pulaski, age 21. short, pear-shaped, round belly, narrow shoulders, short legs, big feet, seven freckles #C8805A on each cheek. Hair: ginger-brown #9A5530 buzz cut with one single springy curl (cowlick) at the front. Face: skin #E8C4A0, big round pinkish #E3A78E bulb nose, huge wide grin. Asymmetry: gap between his front teeth; his smile pulls higher on his right side. Outfit: maroon #7A2433 short-sleeve bowling shirt with one cream #E8DCC0 vertical stripe down the left chest panel, khaki shorts #B9A57A, white tube socks with two maroon rings, brown sandals #6B4A32."
+  "locked_prompt": "Barnaby 'Beans' Pulaski (the far left character of the THE PARADOX poster). skinny, gangly. Hair: curly, fluffy light-brown hair. Eyes: huge round wide-open eyes, small pupils. Face: tan skin, huge manic open-mouth grin with visible teeth. Outfit: baggy off-white t-shirt with a grey abstract logo, dark trousers. Always: a red VOLT LUNG energy-drink can in his hand.",
+  "colors": "TODO: pick exact hex values from the approved cleaned-up sheet"
 }

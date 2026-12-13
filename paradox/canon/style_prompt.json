@@ -1,4 +1,5 @@
 {
-  "style_prompt": "2D hand-drawn adult animated TV series style, clean confident warm near-black outlines with slightly varying line weight and organic wobble, flat saturated colours with exactly one hard-edged cel shadow tone tinted violet, almond-shaped eyes with short vertical-oval pupils, a small square highlight and a thick upper eyelid line that overshoots the outer corner, half-lidded unimpressed expression, stylized long-limbed proportions, oversized hands with four fingers. NOT 3D, NOT anime, NOT Pixar, NOT chibi, NOT vector corporate flat art, no gradients on characters, no round dot-pupil eyes.",
-  "negative": "3D render, anime, manga, pixar, chibi, roblox, photorealistic, gradient shading, lens flare, round eyes with dot pupils, lab coat, swirling portal, text artifacts"
+  "style_prompt": "2D hand-drawn adult animated TV series style exactly like the THE PARADOX key-art poster: clean confident dark outlines with slightly varying line weight, flat colours with one hard-edged cel shadow tone, large round white eyes with small dark pupils and heavy half-closed upper eyelids, bored or unimpressed default expressions, slightly asymmetrical faces, stylized long-limbed proportions, atmospheric night lighting in purple, dark blue, toxic green and warm orange. NOT 3D, NOT anime, NOT Pixar, NOT chibi.",
+  "reference_image": "reference/style-reference-poster.png",
+  "negative": "3D render, anime, manga, pixar, chibi, roblox, photorealistic, gradient shading, lens flare, text artifacts"
 }
