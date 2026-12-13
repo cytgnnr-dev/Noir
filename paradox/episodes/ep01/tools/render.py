@@ -253,7 +253,7 @@ def render_frame(args):
         a = min(1, t / 0.4) * min(1, (d - t) / 0.4)
         arr = arr * a
     # vignette + grain
-    gx, gy = (fi * 7) % 64, (fi * 13) % 64
+    gx, gy = 0, 0  # static grain: per-frame noise makes files huge
     arr = arr * VIG + GRAIN[gy:gy + H, gx:gx + W]
     Image.fromarray(arr.clip(0, 255).astype(np.uint8)).save(out_path, quality=92)
 
@@ -287,7 +287,7 @@ PlayResY: {H}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Inter,52,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,0,2,80,80,560,1
+Style: Sub,Inter,52,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,0,8,80,80,330,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -345,7 +345,7 @@ def main():
     if step == 1:
         clean = os.path.join(ROOT, "ep01_clean.mp4")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(fdir, "%05d.jpg"),
-                        "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", clean], check=True)
+                        "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-tune", "animation", "-pix_fmt", "yuv420p", "-movflags", "+faststart", clean], check=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", clean, "-vf", "ass=" + os.path.join(BUILD, "guide.ass"),
                         "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
                         os.path.join(ROOT, "ep01_guide_with_subtitles.mp4")], check=True)
