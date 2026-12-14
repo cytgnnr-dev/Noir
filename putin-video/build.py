@@ -217,7 +217,7 @@ def render_shot(kind, p, variant=0):
         place_person(c, p["img"], lit, sil=p.get("sil", False))
         img = to_img(c)
         if kind == "kw":
-            s = fit_size(p["text"], p.get("size", 260), W * 0.5)
+            s = fit_size(p["text"], p.get("size", 260), W * 0.40)
             draw_text(img, p["text"], W * 0.93, H * 0.43, s, anchor="rm")
             if p.get("sub"):
                 draw_text(img, p["sub"], W * 0.93, H * 0.43 + s * 0.62, 34, anchor="rm", fnt=INTER, fill=(70, 8, 12))
@@ -352,10 +352,10 @@ def main():
     # Frames rendern und direkt an ffmpeg pipen
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
                             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium",
-                            "-crf", "18", "-pix_fmt", "yuv420p", A("build/video_noaudio.mp4")], stdin=subprocess.PIPE)
+                            "-crf", "23", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", A("build/video_noaudio.mp4")], stdin=subprocess.PIPE)
     nframes = int(total * FPS)
     rng = np.random.default_rng(1)
-    grain = [rng.normal(0, 5, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
+    grain = [rng.normal(0, 3.5, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     cache = {}
     si = 0
     for fi in range(nframes):
@@ -363,7 +363,7 @@ def main():
         while si + 1 < len(shots) and shots[si + 1][0] <= t: si += 1
         st, nb, kind, p = shots[si]
         local = t - st
-        variant = int(local / (2 * BEAT)) if kind in ("kw", "name") and nb >= 4 else int(local / BEAT) if kind == "strip" else 0
+        variant = int(local / BEAT) if kind in ("kw", "name") and nb >= 3 else int(local / BEAT) if kind == "strip" else 0
         key = (si, variant)
         if key not in cache:
             cache.clear(); cache[key] = render_shot(kind, p, variant)
