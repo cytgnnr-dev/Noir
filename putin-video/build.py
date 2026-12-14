@@ -60,7 +60,7 @@ SEGMENTS = [
     ]),
     ("Zurück in Leningrad, das bald wieder Sankt Petersburg heißt, arbeitet er für Bürgermeister Sobtschak.", [
         ("kw", dict(text="SANKT\nPETERSBURG", img="jung", lit=False, size=170)),
-        ("name", dict(text="ANATOLI\nSOBTSCHAK", sub="Bürgermeister 1991 – 1996", img="jung", lit=False)),
+        ("coa", dict(text="ANATOLI\nSOBTSCHAK", size=190)),
         ("kw", dict(text="RATHAUS", img="jung", lit=True)),
     ]),
     ("Dann geht alles sehr schnell. 1998: Chef des Geheimdienstes FSB. 1999: Premierminister.", [
@@ -85,7 +85,7 @@ SEGMENTS = [
         ("num", dict(text="2008")),
         ("coa", dict(text="VERFASSUNG", size=190)),
         ("kw", dict(text="TANDEM", img="2012", lit=False)),
-        ("name", dict(text="DMITRI\nMEDWEDEW", sub="Präsident 2008 – 2012", img="2012", lit=False, sil=True)),
+        ("coa", dict(text="DMITRI\nMEDWEDEW", size=190)),
         ("num", dict(text="2012")),
         ("kw", dict(text="RÜCKKEHR", img="2012", lit=True)),
     ]),
