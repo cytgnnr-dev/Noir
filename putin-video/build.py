@@ -26,7 +26,7 @@ INTER = A("assets/fonts/Inter.ttf")
 # Shot-Typen: title, kw, name, num, coa, card, strip, photo, black
 P = {  # Freisteller
     "jung": "p5", "2012": "p2012", "2020": "p2020", "2021": "p2021",
-    "2021b": "p2021b", "2024": "p2024",
+    "2021b": "p2021b", "2024": "p2024", "medwedew": "medwedew", "sobtschak": "sobtschak",
 }
 SEGMENTS = [
     ("Er regiert Russland länger als jeder Herrscher seit Stalin.", [
@@ -36,7 +36,7 @@ SEGMENTS = [
     ("Wladimir Wladimirowitsch Putin. Geboren am 7. Oktober 1952 in Leningrad.", [
         ("name", dict(text="WLADIMIR\nPUTIN", sub="geb. 7. Oktober 1952", img="2024", lit=False)),
         ("num", dict(text="1952")),
-        ("kw", dict(text="LENINGRAD", img="jung", lit=False)),
+        ("place", dict(text="LENINGRAD", img="petersburg")),
     ]),
     ("Er wächst in einer Gemeinschaftswohnung auf. Hinterhöfe. Ratten. Judo.", [
         ("kw", dict(text="KOMMUNALKA", sub="Gemeinschaftswohnung", img="jung", lit=False)),
@@ -46,27 +46,27 @@ SEGMENTS = [
     ]),
     ("1975 tritt er in den KGB ein.", [
         ("num", dict(text="1975")),
-        ("kw", dict(text="KGB", img="jung", lit=False, size=330)),
+        ("place", dict(text="KGB", img="kgb", sub="Lubjanka, Moskau", size=330)),
     ]),
     ("Zehn Jahre später schickt man ihn nach Dresden, in die DDR.", [
         ("num", dict(text="1985")),
-        ("kw", dict(text="DRESDEN", img="jung", lit=False)),
+        ("place", dict(text="DRESDEN", img="dresden")),
         ("kw", dict(text="DDR", img="jung", lit=True, size=330)),
     ]),
     ("1989 fällt die Mauer. Putin verbrennt Akten.", [
         ("num", dict(text="1989")),
-        ("kw", dict(text="MAUER", img="jung", lit=False)),
+        ("place", dict(text="MAUER", img="mauer", sub="Berlin, November 1989")),
         ("kw", dict(text="AKTEN", img="jung", lit=False)),
     ]),
     ("Zurück in Leningrad, das bald wieder Sankt Petersburg heißt, arbeitet er für Bürgermeister Sobtschak.", [
-        ("kw", dict(text="SANKT\nPETERSBURG", img="jung", lit=False, size=170)),
-        ("coa", dict(text="ANATOLI\nSOBTSCHAK", size=190)),
+        ("place", dict(text="SANKT\nPETERSBURG", img="petersburg", size=170)),
+        ("name", dict(text="ANATOLI\nSOBTSCHAK", sub="Bürgermeister 1991 – 1996", img="sobtschak", lit=True)),
         ("kw", dict(text="RATHAUS", img="jung", lit=True)),
     ]),
     ("Dann geht alles sehr schnell. 1998: Chef des Geheimdienstes FSB. 1999: Premierminister.", [
         ("strip", dict(imgs=["jung", "2012", "2020", "2024", "2021"])),
         ("coa", dict(text="1998")),
-        ("kw", dict(text="FSB", img="jung", lit=False, size=330)),
+        ("place", dict(text="FSB", img="kgb", sub="Geheimdienst, Lubjanka", size=330)),
         ("num", dict(text="1999")),
         ("kw", dict(text="PREMIER", img="jung", lit=True)),
     ]),
@@ -79,19 +79,19 @@ SEGMENTS = [
     ("2000 wird er zum Präsidenten gewählt.", [
         ("num", dict(text="2000")),
         ("kw", dict(text="PRÄSIDENT", img="jung", lit=True)),
-        ("coa", dict(text="KREML")),
+        ("place", dict(text="KREML", img="kreml")),
     ]),
     ("2008 verbietet die Verfassung eine dritte Amtszeit in Folge. Putin wird Premierminister, Medwedew Präsident. 2012 kehrt er zurück.", [
         ("num", dict(text="2008")),
         ("coa", dict(text="VERFASSUNG", size=190)),
         ("kw", dict(text="TANDEM", img="2012", lit=False)),
-        ("coa", dict(text="DMITRI\nMEDWEDEW", size=190)),
+        ("name", dict(text="DMITRI\nMEDWEDEW", sub="Präsident 2008 – 2012", img="medwedew", lit=True)),
         ("num", dict(text="2012")),
         ("kw", dict(text="RÜCKKEHR", img="2012", lit=True)),
     ]),
     ("2014 annektiert Russland die Krim.", [
         ("num", dict(text="2014")),
-        ("kw", dict(text="KRIM", img="2020", lit=False, size=330)),
+        ("place", dict(text="KRIM", img="krim", size=330, gamma=0.6)),
     ]),
     ("2020 ändert er die Verfassung. Möglich ist nun eine Herrschaft bis 2036.", [
         ("num", dict(text="2020")),
@@ -109,7 +109,7 @@ SEGMENTS = [
         ("card", dict(src="Chronik · 17. März 2023",
                       head="Internationaler Strafgerichtshof erlässt\nHaftbefehl gegen Wladimir Putin.", img="2024")),
         ("kw", dict(text="HAFTBEFEHL", img="2024", lit=False)),
-        ("kw", dict(text="DEN HAAG", img="2024", lit=True)),
+        ("place", dict(text="DEN HAAG", img="denhaag", sub="Internationaler Strafgerichtshof")),
     ]),
     ("2024 lässt er sich für eine fünfte Amtszeit bestätigen.", [
         ("num", dict(text="2024")),
@@ -287,6 +287,20 @@ def render_shot(kind, p, variant=0):
         draw_text(img, p["text"], W * 0.75, H * 0.45, s, anchor="mm")
         if p.get("sub"):
             draw_text(img, p["sub"], W * 0.75, H * 0.45 + s * 0.6, 32, anchor="mm", fnt=INTER, fill=(70, 8, 12))
+        return img
+    if kind == "place":
+        ph = Image.open(A("assets/places", p["img"] + ".jpg")).convert("L")
+        sc = max(W * 0.72 / ph.width, H / ph.height); ph = ph.resize((int(ph.width * sc), int(ph.height * sc)), Image.LANCZOS)
+        ph = ph.crop((0, (ph.height - H) // 2, int(W * 0.72), (ph.height - H) // 2 + H))
+        lum = (np.asarray(ph).astype(np.float32) / 255) ** p.get("gamma", 1.25) * 0.95
+        x = np.arange(lum.shape[1], dtype=np.float32) / W
+        al = np.clip((0.70 - x) / 0.22, 0, 1)[None, :].repeat(H, 0)
+        _composite(c, lum, al, 0, 0)
+        img = to_img(c)
+        s = fit_size(p["text"], p.get("size", 230), W * 0.40)
+        draw_text(img, p["text"], W * 0.93, H * 0.45, s, anchor="rm")
+        if p.get("sub"):
+            draw_text(img, p["sub"], W * 0.93, H * 0.45 + s * 0.62 * max(1, p["text"].count("\n") + 1) / 1.2, 32, anchor="rm", fnt=INTER, fill=(70, 8, 12))
         return img
     if kind == "black":
         return Image.new("RGB", (W, H), (0, 0, 0))
