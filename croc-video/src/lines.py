@@ -1,0 +1,22 @@
+# id, caption, phonemes (Jamaican-accented IPA for Kokoro), speaker-on-screen
+LINES = [
+ ("l01","Mommy cook curry goat.",            "mˈami kˈuk kˈʌɾi ɡˈuot."),
+ ("l02","Mommy seh, “Nuh touch it, baby.”",  "mˈami sˈɛ,|nˈʊ tˈʊʧ it, bˈeːbi."),
+ ("l03","Mi look pon di pot.",               "mi lˈuk pan di pˈat."),
+ ("l04","Mi look pon Mommy.",                "mi lˈuk pan mˈami."),
+ ("l05","Mi smile.",                         "mi smˈail."),
+ ("l06","Mommy nuh trust di smile.",         "mˈami nʊ ʧɹˈʊs di smˈail."),
+ ("l07","Mommy go a bed.",                   "mˈami ɡˈo a bˈɛd."),
+ ("l08","Lights off.",                       "lˈaits ˈaf."),
+ ("l09","Mi tiptoe.",                        "mi tˈip tˈoː."),
+ ("l10","Mi lift di lid.",                   "mi lˈif di lˈid."),
+ ("l12","Crocodile nuh chew.",               "kɹˈakədail nʊ ʧˈuː."),
+ ("l13","Mi swallow di whole pot.",          "mi swˈala di ˈuol pˈat."),
+ ("l14","Nobody haffi know.",                "nˈobadi hˈafi nˈo."),
+ ("l15","Mawnin. Mommy open di pot.",        "mˈaːnin.|mˈami ˈopm di pˈat."),
+ ("l16","Mommy look pon mi.",                "mˈami lˈuk pan mˈi."),
+ ("l17","Mi seh, “A di dog, Mommy.”",        "mi sˈɛ,|ˈa di dˈɔɡ, mˈami."),
+ ("l18","“Wi nuh have nuh dog.”",            "wi nʊ ˈav nʊ dˈɔɡ."),
+ ("l19","Mommy smile. “Twelve Scotch bonnet, baby.”", "mˈami smˈail.|twˈɛlv skˈaʧ bˈanit, bˈeːbi."),
+ ("l20","BOMBOCLAAT!",                       "bˌʊmbʊklˈaːt!"),
+]
