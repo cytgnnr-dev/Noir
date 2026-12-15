@@ -21,7 +21,7 @@ def place(buf, a, t, g=1.0):
 
 # shout processing for BOMBOCLAAT: pitch up + drive
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/audio/vo/l20.wav', '-af',
-                'rubberband=pitch=1.12:tempo=0.85,volume=2.2,asoftclip=type=tanh,aecho=0.8:0.5:35:0.18', '-ar', str(SR),
+                'volume=1.6,aecho=0.8:0.4:40:0.12', '-ar', str(SR),
                 f'{D}/audio/l20_shout.wav'], check=True)
 
 S = {s['id']: s for s in TL['shots']}
@@ -52,7 +52,7 @@ fxat('whoosh', 'l20', 0.0, 0.35)
 fxat('kettle', 'l20', 0.35, 0.16)
 
 sf.write(f'{D}/audio/vo_raw.wav', vo.astype(np.float32), SR)
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/audio/vo_raw.wav', '-af', 'rubberband=pitch=0.95:formant=preserved', '-ar', str(SR), f'{D}/audio/vo_low.wav'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/audio/vo_raw.wav', '-af', 'anull', '-ar', str(SR), f'{D}/audio/vo_low.wav'], check=True)
 vo2, _ = sf.read(f'{D}/audio/vo_low.wav'); vo = np.zeros(N); vo[:min(N, len(vo2))] = vo2[:N]
 mix = vo + fx
 sf.write(f'{D}/audio/mix_raw.wav', mix.astype(np.float32), SR)

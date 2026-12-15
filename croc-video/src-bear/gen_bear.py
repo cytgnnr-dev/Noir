@@ -2,13 +2,13 @@ import sys,wave,io,json,os,numpy as np,soundfile as sf
 sys.path.insert(0,'/tmp/claude-0/s/181962202635/scratchpad/bear_ru')
 from lines import LINES
 from piper import PiperVoice, SynthesisConfig
-v=sys.argv[1]; out=sys.argv[2]; ls=float(sys.argv[3])
+v=sys.argv[1]; out=sys.argv[2]; ls=float(sys.argv[3]); NW=float(sys.argv[4]) if len(sys.argv)>4 else 0.5
 d=f'/tmp/claude-0/s/181962202635/scratchpad/sherpa/vits-piper-ru_RU-{v}-medium'
 pv=PiperVoice.load(f'{d}/ru_RU-{v}-medium.onnx',config_path=f'{d}/ru_RU-{v}-medium.onnx.json')
 def syn(t,l):
-    b=io.BytesIO()
-    with wave.open(b,'wb') as w: pv.synthesize_wav(t,w,syn_config=SynthesisConfig(length_scale=l,noise_scale=0.6,noise_w_scale=0.7))
-    b.seek(0); a,sr=sf.read(b); 
+    ids=pv.phonemes_to_ids(list(t))
+    a=pv.phoneme_ids_to_audio(ids,SynthesisConfig(length_scale=l,noise_scale=0.55,noise_w_scale=NW)); sr=pv.config.sample_rate
+    a=np.asarray(a,dtype=np.float64).ravel(); a=a/max(1e-9,np.abs(a).max())*0.9
     # trim silence
     nz=np.where(np.abs(a)>0.01)[0]; a=a[max(0,nz[0]-200):nz[-1]+400]; return a,sr
 os.makedirs(out,exist_ok=True)
