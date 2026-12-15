@@ -2,7 +2,7 @@
 
 Layout follows the common "ranking" short-form format: title on top with highlighted keywords,
 ranking list 1-5 that fills in as clips are revealed, the real footage in the middle on a blurred
-copy of itself, word-by-word captions, source credit under the clip.
+copy of itself, source credit under the clip. Sound = original clip audio + music + effects.
 """
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import analysis, sounds, transcribe, tts
+from . import analysis, sounds
 from .config import FONTS_DIR, MUSIC_DIR
 from .media import SR, decode_audio, probe, run, write_wav
 from .sources.common import keywords, search_query
@@ -45,7 +45,6 @@ class Clip:
     rank: int
     path: str
     label: str
-    caption: str
     credit: str
     start: float | None = None
     info: dict = field(default_factory=dict)
@@ -69,10 +68,7 @@ class Part:
 @dataclass
 class Settings:
     target: float = 50.0
-    voiceover: bool = True
-    voice: str = "edge:guy"
     music: str = "piano"           # piano | pulse | none | file name in assets/music
-    speech_captions: bool = True   # transcribe original audio (needs faster-whisper)
     intro: bool = True
     header: str = ""
     ai_moments: bool = True        # let Claude look at the frames to find the actual moment
@@ -82,11 +78,11 @@ def layout(info: dict) -> dict:
     ar = info["width"] / max(1, info["height"])
     if ar < 0.8:  # portrait footage fills the whole frame
         sw = W if ar <= W / H else int(math.ceil(H * ar / 2) * 2)
-        return {"mode": "full", "scale_w": sw, "fw": W, "fh": H, "y": 0, "cap_y": 1470, "credit_y": 1560, "center": 1180}
+        return {"mode": "full", "scale_w": sw, "fw": W, "fh": H, "y": 0, "credit_y": 1560, "center": 1180}
     fh = int(round(W / ar / 2) * 2)
     fh = min(fh, 1040)
     y = FG_TOP if FG_TOP + fh <= 1800 else 1800 - fh
-    return {"mode": "fit", "scale_w": W, "fw": W, "fh": fh, "y": y, "cap_y": y + fh - 28,
+    return {"mode": "fit", "scale_w": W, "fw": W, "fh": fh, "y": y,
             "credit_y": y + fh + 56, "center": y + fh // 2}
 
 
@@ -160,28 +156,15 @@ def _header(text: str, kws: set[str]) -> str:
     return " ".join(out)
 
 
-def _chunks(words: list[tuple]) -> list[list[tuple]]:
-    out, cur = [], []
-    for w in words:
-        if cur and (len(cur) >= 3 or w[1] - cur[-1][2] > 0.45 or re.search(r"[.!?,]$", cur[-1][0])):
-            out.append(cur)
-            cur = []
-        cur.append(w)
-    if cur:
-        out.append(cur)
-    return out
-
-
 def build_ass(path: str, total: float, header: str, topic: str, clips: dict[int, Clip],
               parts: list[Part], seg_start: dict[int, float], seg_end: dict[int, float],
-              cap_words: list[tuple], outro: tuple | None) -> None:
+              outro: tuple | None) -> None:
     kws = set(keywords(topic))
     st = [
         f"Style: Header,{FONT},118,{WHITE},{WHITE},{BLACK},&H80000000,0,0,0,0,100,100,0,0,1,5,3,8,60,60,150,1",
         f"Style: Row,{FONT},128,{WHITE},{WHITE},{BLACK},&H80000000,0,0,0,0,100,100,0,0,1,5,3,4,0,0,0,1",
         f"Style: Label,{FONT},82,{WHITE},{WHITE},{BLACK},&H80000000,0,0,0,0,100,100,0,0,1,4,2,4,0,0,0,1",
         f"Style: Big,{FONT},300,{WHITE},{WHITE},{BLACK},&H90000000,0,0,0,0,100,100,0,0,1,12,6,5,0,0,0,1",
-        f"Style: Cap,{FONT},66,{WHITE},{WHITE},{BLACK},&H80000000,0,0,0,0,100,100,0,0,1,5,2,2,40,40,0,1",
         f"Style: Credit,{FONT_B},40,&H10FFFFFF,{WHITE},&H40000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,1,40,40,0,1",
         f"Style: Tag,{FONT},60,{WHITE},{WHITE},&H003030E0,&H003030E0,0,0,0,0,100,100,2,0,3,12,0,9,0,0,0,1",
         f"Style: Outro,{FONT},92,{WHITE},{WHITE},{BLACK},&H80000000,0,0,0,0,100,100,0,0,1,5,3,5,60,60,0,1",
@@ -209,27 +192,6 @@ def build_ass(path: str, total: float, header: str, topic: str, clips: dict[int,
         if p.kind == "replay":
             L = layout(p.clip.info)
             add(p.t0 + 0.1, p.t0 + p.dur, "Tag", f"{{\\an9\\pos(1040,{L['y'] + 30 if L['mode'] == 'fit' else 960})}}REPLAY 0.5x", 2)
-    # captions
-    def cap_y(t):
-        for p in parts:
-            if p.t0 <= t < p.t0 + p.dur:
-                return layout(p.clip.info)["cap_y"]
-        return 1460
-    chunks = _chunks(cap_words)
-    for ci, ch in enumerate(chunks):
-        end_chunk = ch[-1][2] + 0.25
-        if ci + 1 < len(chunks):
-            end_chunk = min(end_chunk, chunks[ci + 1][0][1])
-        for i, (w, s, e) in enumerate(ch):
-            nxt = ch[i + 1][1] if i + 1 < len(ch) else end_chunk
-            txt = []
-            for j, (w2, _, _) in enumerate(ch):
-                w2 = _esc(w2.upper())
-                if j == i:
-                    txt.append(f"{{\\c{YELLOW}\\fscx112\\fscy112\\t(0,90,\\fscx100\\fscy100)}}{w2}{{\\c{WHITE}\\fscx100\\fscy100}}")
-                else:
-                    txt.append(w2)
-            add(s, nxt, "Cap", f"{{\\an2\\pos(540,{cap_y(s)})}}" + " ".join(txt), 4)
     if outro:
         text, s, e = outro
         add(s, total, "Outro", f"{{\\an5\\pos(540,1640)\\fad(200,0)}}{_esc(text)}", 5)
@@ -276,44 +238,32 @@ def _rms(a: np.ndarray) -> float:
     return float(np.sqrt((a ** 2).mean())) if a.size else 0.0
 
 
-def mix_audio(base_audio: np.ndarray, vo: np.ndarray, sfx: np.ndarray, music: np.ndarray) -> np.ndarray:
+def mix_audio(base_audio: np.ndarray, sfx: np.ndarray, music: np.ndarray) -> np.ndarray:
+    """Original clip sound stays in front; music sits underneath, sound effects on top."""
     n = base_audio.shape[0]
-    for arr in (vo, sfx, music):
-        assert arr.shape[0] >= n
-    vo, sfx, music = vo[:n], sfx[:n], music[:n]
-    if _rms(vo) > 0:
-        vo = vo * (0.14 / _rms(vo))
+    sfx, music = sfx[:n], music[:n]
     if _rms(music) > 0:
         music = music * (0.045 / _rms(music))
-    # ducking mask from the voice
-    env = np.abs(vo[:, 0])
-    k = int(0.05 * SR)
-    env = np.convolve(env, np.ones(k) / k, mode="same")
-    mask = (env > 0.01).astype(np.float32)
-    k2 = int(0.25 * SR)
-    mask = np.clip(np.convolve(mask, np.ones(k2) / k2 * 2, mode="same"), 0, 1)[:, None]
     fade = np.ones((n, 1), np.float32)
     fl = min(n, int(1.5 * SR))
     fade[-fl:, 0] = np.linspace(1, 0, fl)
-    mix = base_audio * 0.85 * (1 - 0.6 * mask) + music * fade * (1 - 0.55 * mask) + vo + sfx * 0.8
+    mix = base_audio * 0.85 + music * fade + sfx * 0.8
     peak = float(np.abs(mix).max() or 1)
     return (mix / max(1.0, peak / 0.98)).astype(np.float32)
 
 
 # ------------------------------------------------------------------ planning
 
-def plan(clips: dict[int, Clip], vo_dur: dict, s: Settings, log) -> tuple[list[Part], float]:
+def plan(clips: dict[int, Clip], s: Settings, log) -> tuple[list[Part], float]:
     intro_len = 0.0
     if s.intro:
-        intro_len = max(2.0, vo_dur.get("hook", 0) + 0.45) if s.voiceover else 2.0
+        intro_len = 2.0
     budget = s.target - intro_len
     weights = {5: 1.0, 4: 1.0, 3: 1.0, 2: 1.1, 1: 1.35}
     wsum = sum(weights[r] for r in clips)
     want, mins = {}, {}
     for r in clips:
-        mins[r] = max(4.0, 0.3 + vo_dur.get(r, 0) + 1.6)
-        if r == 1 and s.voiceover:
-            mins[r] += vo_dur.get("outro", 0) + 0.8
+        mins[r] = 4.0 if r != 1 else 5.0
         want[r] = max(budget * weights[r] / wsum, mins[r])
     # available footage per clip
     avail = {}
@@ -384,14 +334,14 @@ def plan(clips: dict[int, Clip], vo_dur: dict, s: Settings, log) -> tuple[list[P
 # ------------------------------------------------------------------ main entry
 
 def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=print, progress=lambda x: None) -> dict:
-    """items: [{rank, path, label, caption, credit, start}] -> renders job_dir/final.mp4."""
+    """items: [{rank, path, label, credit, start, title}] -> renders job_dir/final.mp4."""
     job_dir = Path(job_dir).resolve()
     job_dir.mkdir(parents=True, exist_ok=True)
     work = job_dir / "work"
     work.mkdir(exist_ok=True)
     clips: dict[int, Clip] = {}
     for it in items:
-        c = Clip(rank=int(it["rank"]), path=it["path"], label=it.get("label") or "", caption=it.get("caption") or "",
+        c = Clip(rank=int(it["rank"]), path=it["path"], label=it.get("label") or "",
                  credit=it.get("credit") or "", start=it.get("start"), title=it.get("title") or "")
         c.info = probe(c.path)
         if c.start is not None and c.start >= c.info["duration"] - 1:
@@ -399,26 +349,9 @@ def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=pr
         clips[c.rank] = c
     if sorted(clips) != [1, 2, 3, 4, 5]:
         raise ValueError("exactly five clips ranked 1-5 are required")
-    query = search_query(topic)
     header = header_text(topic, s.header)
 
-    # 1) voiceover
-    lines = {}
-    if s.voiceover:
-        lines["hook"] = f"Ranking the top five {query}."
-        for r, c in clips.items():
-            word = ["", "one", "two", "three", "four", "five"][r]
-            body = c.caption.strip() or c.label.strip()
-            lines[r] = f"Number {word}." + (f" {body.rstrip('.')}." if body else "")
-        lines["outro"] = "Which one would you rank number one? Comment below."
-    vo_dur, vo_words, vo_files, engine = {}, {}, {}, ""
-    for k, text in lines.items():
-        f = str(work / f"vo_{k}.wav")
-        d, words, engine = tts.synth(text, f, s.voice, log)
-        vo_dur[k], vo_words[k], vo_files[k] = d, words, f
-    if lines:
-        log(f"Voiceover generated with {engine}")
-    progress(0.15)
+    progress(0.05)
 
     # 2) find the actual moment in each clip (AI vision on a contact sheet), else audio analysis
     if s.ai_moments:
@@ -431,7 +364,7 @@ def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=pr
             c.moment = m
 
     # 3) timeline
-    parts, total = plan(clips, vo_dur, s, log)
+    parts, total = plan(clips, s, log)
     log(f"Timeline: {total:.1f}s, {len(parts)} cuts")
     if total < 35:
         log(f"Warning: the selected clips only provide {total:.1f}s of footage (target 35-60s).")
@@ -458,42 +391,7 @@ def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=pr
     # 4) audio tracks
     base_audio = decode_audio(base)
     n = base_audio.shape[0]
-    vo = np.zeros((n + SR, 1), np.float32)
-    words_abs, vo_ranges = [], []
-    outro = None
-    for k in lines:
-        if k == "hook":
-            t = 0.15
-        elif k == "outro":
-            t = total - vo_dur[k] - 0.35
-        else:
-            t = seg_start[k] + 0.3
-        a = decode_audio(vo_files[k], mono=True)
-        _place(vo, a, t)
-        vo_ranges.append((t, t + vo_dur[k]))
-        words_abs += [(w, t + s0, t + e0) for (w, s0, e0) in vo_words[k]]
-        if k == "outro":
-            outro = ("Which one is YOUR #1?", t, t + vo_dur[k])
-    if not s.voiceover:
-        outro = ("Which one is YOUR #1?", total - 2.8, total)
-    # original speech captions (outside the voiceover)
-    if s.speech_captions and transcribe.available():
-        for p in parts:
-            if p.kind != "main":
-                continue
-            try:
-                ws = transcribe.words(p.clip.path, p.src_start, p.dur, log)
-            except Exception as e:
-                log(f"Transcription skipped: {e}")
-                break
-            for w, a0, a1 in ws:
-                t0, t1 = p.t0 + a0, p.t0 + a1
-                if t1 > p.t0 + p.dur:
-                    continue
-                if any(t0 < e + 0.25 and t1 > s0 - 0.25 for s0, e in vo_ranges):
-                    continue
-                words_abs.append((w, t0, t1))
-    words_abs.sort(key=lambda w: w[1])
+    outro = ("Which one is YOUR #1?", total - 2.8, total)
     progress(0.78)
 
     sfx = np.zeros((n + SR * 3, 2), np.float32)
@@ -509,12 +407,11 @@ def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=pr
     music, music_desc = _music(s.music, n / SR + 1)
     if music.shape[0] < n:
         music = np.pad(music, ((0, n - music.shape[0]), (0, 0)))
-    vo2 = np.repeat(vo, 2, axis=1)
-    mix = mix_audio(base_audio, vo2, sfx, music)
+    mix = mix_audio(base_audio, sfx, music)
     write_wav(work / "mix.wav", mix)
 
     # 5) subtitles + final encode
-    build_ass(str(work / "subs.ass"), total, header, topic, clips, parts, seg_start, seg_end, words_abs, outro)
+    build_ass(str(work / "subs.ass"), total, header, topic, clips, parts, seg_start, seg_end, outro)
     fonts = str(FONTS_DIR).replace("\\", "/").replace(":", "\\:")
     out = job_dir / "final.mp4"
     run(
@@ -532,5 +429,5 @@ def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=pr
     if not getattr(make_video, "keep_work", False):
         shutil.rmtree(work, ignore_errors=True)
     return {"duration": round(info["duration"], 2), "width": info["width"], "height": info["height"],
-            "voice_engine": engine if lines else "none", "music": music_desc,
+            "music": music_desc,
             "segments": {r: [round(seg_start[r], 2), round(seg_end[r], 2)] for r in sorted(seg_start)}}

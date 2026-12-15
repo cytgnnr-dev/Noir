@@ -131,7 +131,7 @@ def ai_moment(path: str, dur: float, topic: str, title: str, work_dir: str, log=
 
 def window_from_moment(moment: tuple, clip_dur: float, length: float) -> tuple[float, float]:
     s, e, p = moment
-    start = p - 0.65 * length
-    start = max(start, s - 1.0) if e - s >= length else start
+    # never start before the moment begins (that is where intros/logos are); extend after it instead
+    start = max(p - 0.65 * length, s)
     start = float(min(max(0.0, start), max(0.0, clip_dur - length)))
     return start, p

@@ -8,7 +8,7 @@ Es werden keine Szenen, KI‑Videos oder Animationen erzeugt – das Bildmateria
 1. Thema eingeben (z. B. `Top 5 Craziest Knockouts`)
 2. **FIND VIDEOS** – Suche in allen konfigurierten Quellen, Bewertung, Vorauswahl der 5 besten
 3. Gefundene Clips prüfen (Vorschaubild, Quelle, Aufrufe/Likes, Lizenz, Begründung, Link zum Original)
-4. Fünf Clips auswählen/umsortieren, Label und Sprechertext optional anpassen
+4. Fünf Clips auswählen/umsortieren, Label optional anpassen
 5. **CREATE VIDEO**
 6. Fertiges MP4 + Vorschau + `credits.txt` / `sources.json` (Quellen & Lizenzen)
 
@@ -37,7 +37,7 @@ python app.py             # -> http://127.0.0.1:8000
 
 TikTok und Instagram haben keine öffentliche Such‑API; dort findet die Web‑Suche die Clips, oder du fügst Links direkt ein.
 
-Mit Anthropic‑Zugang bewertet Claude zusätzlich jeden Kandidaten (passt zum Thema? Unterhaltungswert 1–10, Label, Sprechertext nur aus den Metadaten). Ohne Zugang wird nur heuristisch bewertet (Thema‑Relevanz, Engagement, Cliplänge, Ausschlusswörter wie „interview“) – das ist spürbar ungenauer. **Bewertet werden Metadaten, nicht das Bild selbst** – deshalb vor dem Rendern die Clips über „open original“ ansehen.
+Mit Anthropic‑Zugang bewertet Claude zusätzlich jeden Kandidaten (passt zum Thema? Unterhaltungswert 1–10, Label nur aus den Metadaten). Ohne Zugang wird nur heuristisch bewertet (Thema‑Relevanz, Engagement, Cliplänge, Ausschlusswörter wie „interview“) – das ist spürbar ungenauer. **Bewertet werden Metadaten, nicht das Bild selbst** – deshalb vor dem Rendern die Clips über „open original“ ansehen.
 
 ## Rechte – was heruntergeladen wird
 
@@ -56,9 +56,7 @@ Layout nach dem gängigen „Ranking“-Format: Titel oben mit blau hervorgehobe
 * automatische Wahl des spannendsten Ausschnitts je Clip (Audio‑Energie: Jubel, Aufprall, Lachen) – oder eigene Startsekunde
 * dynamischer Zoom (langsamer Push‑in + Punch‑in auf den Höhepunkt), Weißblitz + Whoosh an jedem Schnitt
 * Zeitlupen‑Replay, wenn ein Clip zu kurz ist
-* englischer KI‑Sprecher (ElevenLabs mit Key, sonst Microsoft‑Edge‑Neural‑Stimmen gratis, offline‑Fallback flite)
-* animierte Wort‑für‑Wort‑Untertitel (Sprecher + optional transkribierte Originalsprache via faster‑whisper)
-* Soundeffekte (Whoosh, Hit, Riser vor #1) und Hintergrundmusik, Musik/Originalton werden unter dem Sprecher abgesenkt
+* Ton: Originalton der Clips + Soundeffekte (Whoosh, Hit, Riser vor #1) + Hintergrundmusik – keine KI‑Stimme, keine Untertitel
 * Lautheit auf −14 LUFS (Plattform‑Standard)
 
 Musik: Standard ist selbst erzeugte Musik ohne Rechte Dritter. Eigene, lizenzierte Musik in `assets/music/` legen – sie erscheint dann in der Auswahl.

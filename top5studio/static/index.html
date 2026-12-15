@@ -90,10 +90,7 @@
   <table class="sel" id="selTable"></table>
   <div class="row" style="margin-top:14px">
     <label class="muted">Length <input type="number" id="target" value="50" min="35" max="60" style="width:70px"> s</label>
-    <label class="muted">Voice <select id="voice"></select></label>
     <label class="muted">Music <select id="music"></select></label>
-    <label class="chk"><input type="checkbox" id="vo" checked> AI voiceover</label>
-    <label class="chk"><input type="checkbox" id="speech" checked> captions from original speech</label>
     <label class="chk"><input type="checkbox" id="intro" checked> fast-cut intro</label>
     <label class="chk" title="Claude looks at the frames to find the actual moment (skips intros/logos)"><input type="checkbox" id="aiMoments" checked> AI finds the key moment</label>
   </div>
@@ -142,11 +139,9 @@ async function init() {
   $("#srcBox").innerHTML = '<span class="muted">Sources:</span> ' + st.sources.map(s =>
     `<label class="chk" title="${s.available ? "" : "not configured - see README"}"><input type="checkbox" class="src" value="${s.id}" ${s.available ? "checked" : "disabled"}> ${esc(s.name)}${s.available ? "" : " (not configured)"}</label>`).join("");
   if (!st.ai) { $("#useAi").checked = false; $("#useAi").disabled = true; }
-  $("#voice").innerHTML = st.voices.map(v => `<option value="${v.id}">${esc(v.name)}</option>`).join("");
   $("#music").innerHTML = [["piano","Generated piano (rights-free)"],["pulse","Generated suspense pulse (rights-free)"],["none","No music"]]
     .concat(st.music.map(m => [m, "assets/music: " + m])).map(([v,n]) => `<option value="${esc(v)}">${esc(n)}</option>`).join("");
   if (!st.ai) { $("#aiMoments").checked = false; $("#aiMoments").disabled = true; }
-  if (!st.speech_captions) { $("#speech").checked = false; $("#speech").disabled = true; $("#speech").parentElement.title = "install faster-whisper"; }
 }
 
 async function poll(id, box, onDone) {
@@ -227,7 +222,6 @@ function renderSel(rerender = true) {
       <td class="rk rk${rank}">#${rank}</td>
       <td style="width:34%"><div class="title">${esc(c.title)}</div><div class="meta">${esc(PNAME[c.platform]||c.platform)} · ${esc(c.author)} · ${fmtD(c.duration)}</div></td>
       <td><input type="text" placeholder="label in list" value="${esc(e.label ?? c.label)}" oninput="edit('${id}','label',this.value)"></td>
-      <td><input type="text" placeholder="voiceover line (optional)" value="${esc(e.caption ?? c.caption)}" oninput="edit('${id}','caption',this.value)"></td>
       <td><input type="number" min="0" step="0.5" placeholder="start s" value="${e.start ?? ""}" oninput="edit('${id}','start',this.value)"></td>
       <td>${needs ? `<label class="chk" style="color:${state.perm[id] ? "var(--ok)" : "var(--warn)"}"><input type="checkbox" ${state.perm[id] ? "checked" : ""} onchange="setPerm('${id}',this.checked)"> I have permission from the rights holder</label>`
         : `<span class="badge ${c.reuse === "own" ? "b-own" : "b-free"}">${c.reuse === "own" ? "your file" : "open licence"}</span>`}</td>
@@ -271,18 +265,18 @@ $("#createBtn").onclick = async () => {
   const clips = state.selected.map((id, i) => {
     const c = cand(id), e = state.edits[id] || {};
     const start = e.start === undefined || e.start === "" ? null : parseFloat(e.start);
-    return { candidate: c, rank: 5 - i, permission: !!state.perm[id], label: e.label ?? c.label, caption: e.caption ?? c.caption, start };
+    return { candidate: c, rank: 5 - i, permission: !!state.perm[id], label: e.label ?? c.label, start };
   });
   $("#createBtn").disabled = true; $("#renderErr").textContent = "";
   try {
     const { job } = await api("/api/render", { method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({
-      topic, clips, target: +$("#target").value, voice: $("#voice").value, music: $("#music").value, voiceover: $("#vo").checked,
-      speech_captions: $("#speech").checked, intro: $("#intro").checked, ai_moments: $("#aiMoments").checked, header: $("#header").value }) });
+      topic, clips, target: +$("#target").value, music: $("#music").value,
+      intro: $("#intro").checked, ai_moments: $("#aiMoments").checked, header: $("#header").value }) });
     await poll(job, $("#renderProg"), res => {
       $("#s4").classList.remove("hidden");
       $("#outVideo").src = res.video + "?t=" + Date.now(); $("#outVideo").poster = res.thumb;
       $("#dlLink").href = "/download/" + job; $("#credLink").href = res.credits; $("#srcLink").href = res.sources;
-      $("#outInfo").textContent = `${res.width}x${res.height} · ${res.duration}s · voice: ${res.voice_engine} · music: ${res.music}`;
+      $("#outInfo").textContent = `${res.width}x${res.height} · ${res.duration}s · music: ${res.music}`;
       $("#credits").textContent = res.credits_text;
       $("#s4").scrollIntoView({ behavior: "smooth" });
     });

@@ -4,7 +4,4 @@ python-multipart>=0.0.9
 requests>=2.31
 numpy>=1.26
 yt-dlp>=2024.1.1
-edge-tts>=7.0
 anthropic>=2.0
-# optional: transcribes original clip speech for captions (like the example format)
-faster-whisper>=1.0

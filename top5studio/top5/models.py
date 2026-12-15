@@ -40,7 +40,6 @@ class Candidate:
     reasons: list = field(default_factory=list)
     ai_note: str = ""
     label: str = ""               # short ranking label shown in the list ("went flying")
-    caption: str = ""             # voiceover line for this clip
     local_path: str = ""          # for uploads
     id: str = ""
 

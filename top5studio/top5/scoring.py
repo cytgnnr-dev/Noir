@@ -111,10 +111,9 @@ AI_SCHEMA = {
             "matches_topic": {"type": "boolean"},
             "entertainment": {"type": "integer"},
             "label": {"type": "string"},
-            "caption": {"type": "string"},
             "reason": {"type": "string"},
         },
-        "required": ["id", "matches_topic", "entertainment", "label", "caption", "reason"],
+        "required": ["id", "matches_topic", "entertainment", "label", "reason"],
         "additionalProperties": False}}},
     "required": ["clips"], "additionalProperties": False,
 }
@@ -127,8 +126,7 @@ You cannot see the videos, only this metadata. For every clip decide:
 - entertainment: 1-10, how surprising / funny / impressive the moment likely is for a short-form audience.
 - label: 2-4 word ranking label as shown next to the number in the list (e.g. "went flying", "bicycle kick"),
   lowercase, no emojis, no hashtags.
-- caption: one short voiceover sentence (max 14 words) describing the clip, using ONLY facts from the metadata.
-  Never invent names, places, results or events that are not in the metadata.
+  Use ONLY facts from the metadata; never invent names or events.
 - reason: max 15 words, why you rated it like that.
 
 Clips:
@@ -165,7 +163,6 @@ def ai_review(topic: str, cands: list[Candidate], log=print) -> bool:
         c.matches_topic = bool(r["matches_topic"])
         c.ai_note = (c.ai_note + " | " if c.ai_note else "") + f"AI {r['entertainment']}/10: {r['reason']}"
         c.label = r["label"][:28]
-        c.caption = r["caption"]
         c._ent = max(1, min(10, int(r["entertainment"])))  # type: ignore[attr-defined]
     return True
 

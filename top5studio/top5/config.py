@@ -36,10 +36,7 @@ MUSIC_DIR.mkdir(parents=True, exist_ok=True)
 YOUTUBE_API_KEY = os.environ.get("YOUTUBE_API_KEY", "")
 REDDIT_CLIENT_ID = os.environ.get("REDDIT_CLIENT_ID", "")
 REDDIT_CLIENT_SECRET = os.environ.get("REDDIT_CLIENT_SECRET", "")
-ELEVENLABS_API_KEY = os.environ.get("ELEVENLABS_API_KEY", "")
-ELEVENLABS_VOICE_ID = os.environ.get("ELEVENLABS_VOICE_ID", "")
 CLAUDE_MODEL = os.environ.get("TOP5_CLAUDE_MODEL", "claude-opus-5-5")
-WHISPER_MODEL = os.environ.get("TOP5_WHISPER_MODEL", "base.en")
 
 # Wikimedia (and good API etiquette) require contact info in the User-Agent: set TOP5_CONTACT
 # to your e-mail address or website in .env, otherwise Commons downloads get HTTP 429.
