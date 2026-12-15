@@ -1,0 +1,22 @@
+# id, caption, Cyrillic transliteration read by a native Russian voice (Piper ru_RU ruslan); '|' = split for quotes
+LINES = [
+ ("l01","Babushka cook borscht.",                "Бабушка кук борщ."),
+ ("l02","She say, “No touch, Misha.”",           "Ши сэй.|Ноу тач, Миша."),
+ ("l03","I look at pot.",                         "Ай лук эт пот."),
+ ("l04","I look at Babushka.",                    "Ай лук эт бабушка."),
+ ("l05","I smile.",                               "Ай смайл."),
+ ("l06","Babushka not trust smile.",              "Бабушка нот траст смайл."),
+ ("l07","Babushka go sleep.",                     "Бабушка гоу слип."),
+ ("l08","Lights off.",                            "Лайтс офф."),
+ ("l09","Davai. I tiptoe.",                       "Давай. Ай типтоу."),
+ ("l10","I open lid.",                            "Ай оупен лид."),
+ ("l12","Bear not need spoon.",                   "Бэар нот нид спун."),
+ ("l13","I drink whole pot.",                     "Ай дринк хоул пот."),
+ ("l14","Nobody need to know.",                   "Ноубади нид ту ноу."),
+ ("l15","Morning. Babushka open pot.",            "Морнинг.|Бабушка оупен пот."),
+ ("l16","Babushka look at me.",                   "Бабушка лук эт ми."),
+ ("l17","I say, “Was cat, Babushka.”",            "Ай сэй.|Воз кэт, бабушка."),
+ ("l18","“We not have cat.”",                     "Ви нот хэв кэт."),
+ ("l19","Babushka smile. “Whole jar horseradish.”","Бабушка смайл.|Хоул джар хорсрэдиш."),
+ ("l20","BLYAT!",                                 "Бляяять!"),
+]
