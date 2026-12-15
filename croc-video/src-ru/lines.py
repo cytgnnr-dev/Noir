@@ -1,0 +1,22 @@
+# id, caption, phonemes (heavy Russian-accented English IPA for Kokoro)
+LINES = [
+ ("l01","Babushka cook borscht.",               "bˈabuʃka kˈuk bˈɔrʃʧ."),
+ ("l02","She say, “No touch, malysh.”",         "ʃi sˈej,|nˈo tˈaʧ, malˈɨʃ."),
+ ("l03","I look at pot.",                        "aj lˈuk ɛt pˈɔt."),
+ ("l04","I look at Babushka.",                   "aj lˈuk ɛt bˈabuʃka."),
+ ("l05","I smile.",                              "aj smˈajl."),
+ ("l06","Babushka not trust smile.",             "bˈabuʃka nˈɔt trˈast smˈajl."),
+ ("l07","Babushka go sleep.",                    "bˈabuʃka ɡˈo slˈip."),
+ ("l08","Lights off.",                           "lˈajts ˈɔf."),
+ ("l09","I tiptoe.",                             "aj tˈip tˈo."),
+ ("l10","I open lid.",                           "aj ˈopɛn lˈit."),
+ ("l12","Crocodile not chew.",                   "krˈɔkɔdajl nˈɔt ʧˈu."),
+ ("l13","I swallow whole pot.",                  "aj svˈalɔv xˈol pˈɔt."),
+ ("l14","Nobody need to know.",                  "nˈobɔdi nˈid tu nˈo."),
+ ("l15","Morning. Babushka open pot.",           "mˈɔrnink.|bˈabuʃka ˈopɛn pˈɔt."),
+ ("l16","Babushka look at me.",                  "bˈabuʃka lˈuk ɛt mˈi."),
+ ("l17","I say, “Was dog, Babushka.”",           "aj sˈej,|vˈas dˈɔk, bˈabuʃka."),
+ ("l18","“We not have dog.”",                    "vi nˈɔt xˈɛv dˈɔk."),
+ ("l19","Babushka smile. “Whole jar horseradish.”", "bˈabuʃka smˈajl.|xˈol ʤˈar xˈɔrsɛrɛdiʃ."),
+ ("l20","BLYAT!",                                "bljˈat!"),
+]
