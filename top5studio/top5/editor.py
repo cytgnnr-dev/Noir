@@ -238,6 +238,25 @@ def _rms(a: np.ndarray) -> float:
     return float(np.sqrt((a ** 2).mean())) if a.size else 0.0
 
 
+def level_parts(audio: np.ndarray, parts: list, target: float = 0.18, max_gain: float = 4.0) -> None:
+    """Bring every clip's loud moments (95th percentile of 50 ms frames) to the same level, in place,
+    so a quiet recording is not drowned out by a loud one. Gain is capped at +12 dB to keep noise down."""
+    fr = int(0.05 * SR)
+    for p in parts:
+        a, b = int(p.t0 * SR), min(audio.shape[0], int((p.t0 + p.dur) * SR))
+        seg = audio[a:b]
+        if seg.shape[0] < fr * 4:
+            continue
+        m = seg.mean(1) if seg.ndim > 1 else seg
+        k = m.shape[0] // fr
+        rms = np.sqrt((m[: k * fr].reshape(k, fr) ** 2).mean(1))
+        loud = float(np.percentile(rms, 95))
+        if loud < 1e-4:
+            continue
+        g = min(max_gain, target / loud)
+        audio[a:b] = seg * g
+
+
 def mix_audio(base_audio: np.ndarray, sfx: np.ndarray, music: np.ndarray) -> np.ndarray:
     """Original clip sound stays in front; music sits underneath, sound effects on top."""
     n = base_audio.shape[0]
@@ -391,6 +410,7 @@ def make_video(job_dir: Path, topic: str, items: list[dict], s: Settings, log=pr
     # 4) audio tracks
     base_audio = decode_audio(base)
     n = base_audio.shape[0]
+    level_parts(base_audio, parts)
     outro = ("Which one is YOUR #1?", total - 2.8, total)
     progress(0.78)
 
